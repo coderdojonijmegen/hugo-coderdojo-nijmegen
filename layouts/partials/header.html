@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="{{ .Site.LanguageCode }}">
 <head>
+    <meta charset="utf-8">
     <title>{{ .Title }}</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="mobile-web-app-capable" content="yes">
@@ -20,13 +21,14 @@
 
 </head>
 <body>
+<a class="skip-link" href="#main-content">Ga naar de inhoud</a>
 <header class="{{ if isset .Params "headercolor" }}{{ .Params.headercolor }}{{ else }}teal-background{{ end }}">
-    <menu>
-        <span class="menu-toggle" id="js-menu-toggle">
-            <i></i>
-            <i></i>
-            <i></i>
-        </span>
+    <nav aria-label="Hoofdnavigatie">
+        <button class="menu-toggle" id="js-menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="js-menu" hidden>
+            <svg width="28" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+                <path d="M2 5h24M2 12h24M2 19h24" />
+            </svg>
+        </button>
         <logo>
             <a href="{{ "/" | relURL }}">
                 <img src="{{ "/imgs/logo_coderdojo_nijmegen.png" | relURL }}" alt="logo CoderDojo"/>
@@ -37,6 +39,6 @@
             <li><a href="{{ .URL }}">{{ .Name }}</a></li>
             {{ end }}
         </ul>
-    </menu>
+    </nav>
 </header>
-<main>
+<main id="main-content" tabindex="-1">

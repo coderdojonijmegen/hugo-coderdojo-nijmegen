@@ -78,52 +78,92 @@ ol {
     }
 }
 .toggle {
-    .toggle_header, .toggle_header_open {
-        display: block;
-        clear: both;
+    margin: 10px 0;
+    summary {
         cursor: pointer;
-        margin: 10px;
+        padding: 10px;
     }
-    .toggle_header p, .toggle_header_open p {
+    summary p {
         display: inline;
     }
-    .toggle_header:after {
-        content: " ▶";
+    > div {
+        padding: 0 10px 10px;
     }
-    .toggle_header_open:after {
-        content: " ▼";
+}
+
+.skip-link {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    transform: translateY(-200%);
+    padding: 10px;
+    background: white;
+    color: #222;
+    z-index: 10;
+    &:focus {
+        transform: none;
+    }
+}
+
+:focus-visible {
+    outline: 3px solid #222;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 6px white;
+}
+
+header.teal-background, header.orange-background, header.red-background {
+    nav ul.menu a {
+        color: #222;
+    }
+    nav button.menu-toggle {
+        color: #222;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    header nav ul.menu.menu-collapsible:not(.active) {
+        display: none;
     }
 }
 
 header {
-    menu {
+    nav {
         font-size: larger;
-        span.menu-toggle {
-            position: absolute;
-            top: 10px;
-            right: 10px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        button.menu-toggle {
+            grid-column: 2;
+            grid-row: 1;
+            margin-right: 10px;
             cursor: pointer;
-            padding: 5px;
+            padding: 8px;
+            border: 0;
+            background: transparent;
+            color: white;
             display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            height: 30px;
-            width: 40px;
-            i {
-                background-color: #ffffff;
-                height: 2px;
+            align-items: center;
+            justify-content: center;
+            height: 44px;
+            width: 44px;
+            &[hidden] {
+                display: none;
             }
         }
         logo {
+            grid-column: 1;
+            grid-row: 1;
             display: inline-block;
             padding: 10px;
             img {
+                display: block;
                 width: 150px;
             }
         }
         ul.menu {
+            grid-column: 1 / -1;
             list-style-type: none;
-            display: none;
+            display: block;
             text-align: right;
             li {
                 a {
@@ -141,6 +181,7 @@ header {
 }
 
 main {
+    overflow-wrap: anywhere;
     line-height: 1.6em;
     li {
         padding: 1px;
@@ -256,6 +297,7 @@ main {
         overflow-x: auto;
     }
     .highlight {
+        max-width: 100%;
         padding: 7px 15px 7px 15px;
         border-radius: 7px;
         border: 1px solid #DDD;
@@ -284,8 +326,8 @@ main {
         line-height: 5;
         a {
             padding: 10px;
-            color: white;
             background-color: $teal;
+            color: #222;
             font-size: larger;
             font-weight: bold;
             text-decoration: none;
@@ -331,15 +373,13 @@ main {
         .card-link {
             text-align: center;
             font-size: smaller;
-            a {
-                color: #BBB;
-            }
+            color: #666;
         }
     }
     .dojo {
         border: 1px solid #DDD;
-        padding: 2em;
-        a {
+        > a {
+            padding: 2em;
             text-decoration: none;
             display: block;
         }
@@ -354,7 +394,7 @@ main {
         margin-bottom: 3em;
         .locatie {
             font-size: smaller;
-            color: #888;
+            color: #666;
         }
     }
     .geplandedojo {
@@ -368,8 +408,11 @@ main {
         }
         .locatie {
             font-size: smaller;
-            color: #888;
+            color: #666;
         }
+    }
+    .dojo-summary {
+        margin-top: 10px;
     }
     .dojo:hover, .geplandedojo:hover {
         background-color: #FAFAFA;
@@ -401,7 +444,8 @@ main {
     }
     .search {
         input[type="text"] {
-            width: 50%;
+            width: 100%;
+            max-width: 500px;
             height: 3em;
             padding: 10px;
             border: 1px solid #ddd;
@@ -413,6 +457,10 @@ main {
             padding-left: 20px;
             padding-right: 20px;
             cursor: pointer;
+        }
+        label {
+            display: block;
+            font-weight: bold;
         }
         form {
             margin-right: 5px;
@@ -491,12 +539,12 @@ footer {
 
 @media screen and (min-width: 1200px) {
     header {
-        menu {
+        nav {
             width: $contentWidth;
             margin: 0 auto;
             display: flex;
             justify-content: space-between;
-            span.menu-toggle {
+            button.menu-toggle {
                 display: none;
             }
             logo {
@@ -636,4 +684,67 @@ footer {
     font-style: normal;
     font-weight: normal;
     text-rendering: optimizeLegibility;
+}
+
+// Keep instruction content and code inside the available column at every width.
+.instructie, .instructie-inhoud {
+    min-width: 0;
+}
+
+.instructie-inhoud {
+    max-width: 100%;
+}
+
+
+@import "syntax";
+
+.chroma .lnt, .chroma .ln {
+    color: #666;
+}
+
+.mentor-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em 1.5em;
+    list-style: none;
+    margin: 1em 0;
+}
+
+.team-cloud-active {
+    display: grid;
+    width: fit-content;
+    margin: 1em auto;
+}
+
+.team-cloud-active .mentor-list {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+#mentor-cloud {
+    width: fit-content;
+}
+
+#mentor-cloud-toggle {
+    justify-self: end;
+    min-height: 24px;
+    padding: 0.25em 0.5em;
+    border: 0;
+    border-radius: 3px;
+    background: transparent;
+    color: #666;
+    font: inherit;
+    font-size: 0.8em;
+    text-decoration: underline;
+    cursor: pointer;
+    &:hover {
+        background: #eee;
+        color: #222;
+    }
 }

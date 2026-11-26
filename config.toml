@@ -54,7 +54,7 @@ ignoreLogs = ['error-remote-getjson']
   lineNoStart = 1
   lineNos = true
   lineNumbersInTable = true
-  noClasses = true
+  noClasses = false
   style = "github"
   tabWidth = 4
 

@@ -22,9 +22,13 @@
     {{- end -}}
 {{- end -}}
 
-<div class="og-card"><a href="{{ $json.url }}">
+{{ with $json.url }}
+<div class="og-card"><a href="{{ . }}">
     <img src="{{ $json.image }}" alt="">
-    <h4><img class="favicon" src="{{ $json.icon }}">{{ $json.title }}</h4>
+    <h4><img class="favicon" src="{{ $json.icon }}" alt="">{{ $json.title }}</h4>
     <p>{{ $json.description }}</p>
-    <div class="card-link"><a href="{{ $json.url }}">{{ $json.url }}</a></div>
+    <div class="card-link">{{ $json.url }}</div>
 </a></div>
+{{ else }}
+<p><a href="{{ .Get 0 }}">{{ .Get 0 }}</a></p>
+{{ end }}

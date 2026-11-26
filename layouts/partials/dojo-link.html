@@ -12,11 +12,12 @@
     {{ dateFormat "2006" .wanneer.van }}</span> <span class="locatie">@ {{ .waar }}</span>
             {{ end }}
         </div>
-        <p>{{ .Summary }}
-            {{ if .Truncated }}
-            <br>
-            <a href="{{ .RelPermalink }}">meer…</a>
-            {{ end }}
-        </p>
+        {{/* Truncated summaries can leave div wrappers open. Remove those wrappers
+             and summary links so each card stays self-contained with one link. */}}
+        {{ $summary := .Summary | replaceRE `(?is)</?div\b[^>]*>` "\n" | replaceRE `(?is)</?a\b[^>]*>` "" }}
+        <div class="dojo-summary">{{ $summary | safeHTML }}</div>
+        {{ if .Truncated }}
+        <p>meer...</p>
+        {{ end }}
     </a>
 </div>

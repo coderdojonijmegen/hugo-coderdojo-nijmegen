@@ -1,13 +1,13 @@
-<div class="toggle">
-    <div class="toggle_header">
+<details class="toggle">
+    <summary>
         {{ .Get "kop" }}
-    </div>
-    <div style="display: none;">
+    </summary>
+    <div>
         {{ if .Get "md" }}
             {{ .Inner | markdownify }}
         {{ else }}
             {{ .Inner }}
         {{ end }}
     </div>
-</div>
+</details>
 
