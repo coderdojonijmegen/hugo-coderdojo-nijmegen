@@ -1,7 +1,7 @@
-<!doctype html><html lang=nl-nl><head><title>Löve2D - Shooter</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=mobile-web-app-capable content="yes"><link rel=stylesheet href=/css/style.min.e98c9f5429a1f95e53e217907ac972ceeee75ca00375c71a67be0d052fb982a6.css><link rel=icon href=/imgs/icon-512x512.png><meta property="og:title" content="CoderDojo Nijmegen - Löve2D - Shooter"><meta property="og:type" content="website"><meta property="og:image" content="https://coderdojo-nijmegen.nl/imgs/logo_coderdojo_nijmegen-zwart.png"><meta property="og:url" content="https://coderdojo-nijmegen.nl/instructies/love2d-shooter/"><meta property="og:description" content="We gaan met 2D game &ldquo;framework&rdquo; Löve2D een shooter bouwen."></head><body><header class=teal-background><menu><span class=menu-toggle id=js-menu-toggle><i></i>
-<i></i>
-<i></i>
-</span><logo><a href=/><img src=/imgs/logo_coderdojo_nijmegen.png alt="logo CoderDojo"></a></logo><ul id=js-menu class=menu><li><a href=/nieuws/>nieuws</a></li><li><a href=/dojos/>dojos</a></li><li><a href=/instructies/>instructies</a></li><li><a href=/onderwerpen/>onderwerpen</a></li><li><a href=/meehelpen/>meehelpen</a></li><li><a href=/team/>team</a></li><li><a href=/stichting/>stichting</a></li><li><a href=/zoeken/>zoeken</a></li></ul></menu></header><main><breadcrumbs><ul><li><a href=/>home</a></li><li>/ <a href=/instructies>instructies</a></li><li>/ <a href=/instructies/love2d-shooter>love2d-shooter</a></li></ul></breadcrumbs><h1>Löve2D - Shooter</h1><article class="instructie met-toc"><aside class=toc><header><h2>Inhoud</h2></header><nav id=TableOfContents><ul><li><a href=#wat-leer-je>Wat leer je?</a></li><li><a href=#benodigdheden>Benodigdheden</a></li><li><a href=#stappen>Stappen</a><ul><li><a href=#stap-0-installatie-voorbereidde-code>Stap 0: installatie voorbereidde code</a></li><li><a href=#stap-1-teken-het-vliegtuig-van-de-speler>Stap 1: teken het vliegtuig van de speler</a></li><li><a href=#stap-2-eigenschappen-van-de-speler>Stap 2: eigenschappen van de speler</a></li><li><a href=#stap-3-de-speler-bewegen>Stap 3: de speler bewegen</a></li><li><a href=#stap-4-de-vijand>Stap 4: de vijand</a></li><li><a href=#stap-5-meerdere-vijanden>Stap 5: meerdere vijanden</a></li><li><a href=#stap-6-de-vijand-ontwijken>Stap 6: de vijand ontwijken</a></li><li><a href=#stap-7-schieten>Stap 7: schieten</a></li><li><a href=#stap-8-raken-en-scoren>Stap 8: raken en scoren</a></li><li><a href=#stap-9-opnieuw-starten>Stap 9: opnieuw starten</a></li><li><a href=#voorbereide-functies>Voorbereide functies</a></li><li><a href=#voorbeeld-code>Voorbeeld code</a></li></ul></li><li><a href=#conclusie>Conclusie</a></li><li><a href=#vervolg>Vervolg</a></li></ul></nav></aside><div class=instructie-inhoud><p>We gaan met 2D game &ldquo;framework&rdquo; Löve2D een shooter bouwen.</p><p>We gaan een eenvoudige shooter maken.
+<!doctype html><html lang=nl-nl><head><meta charset=utf-8><title>Löve2D - Shooter</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=mobile-web-app-capable content="yes"><link rel=stylesheet href=/css/style.min.fea81a17112866565c89fa3c48a7b21eac113bedc36050ec436f3e995bdfbc00.css><link rel=icon href=/imgs/icon-512x512.png><meta property="og:title" content="CoderDojo Nijmegen - Löve2D - Shooter"><meta property="og:type" content="website"><meta property="og:image" content="https://coderdojo-nijmegen.nl/imgs/logo_coderdojo_nijmegen-zwart.png"><meta property="og:url" content="https://coderdojo-nijmegen.nl/instructies/love2d-shooter/"><meta property="og:description" content="We gaan met 2D game &ldquo;framework&rdquo; Löve2D een shooter bouwen."></head><body><a class=skip-link href=#main-content>Ga naar de inhoud</a><header class=teal-background><nav aria-label=Hoofdnavigatie><button class=menu-toggle id=js-menu-toggle type=button aria-label=Menu aria-expanded=false aria-controls=js-menu hidden>
+<svg width="28" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M2 5h24M2 12h24M2 19h24"/></svg>
+</button>
+<logo><a href=/><img src=/imgs/logo_coderdojo_nijmegen.png alt="logo CoderDojo"></a></logo><ul id=js-menu class=menu><li><a href=/nieuws/>nieuws</a></li><li><a href=/dojos/>dojos</a></li><li><a href=/instructies/>instructies</a></li><li><a href=/onderwerpen/>onderwerpen</a></li><li><a href=/meehelpen/>meehelpen</a></li><li><a href=/team/>team</a></li><li><a href=/stichting/>stichting</a></li><li><a href=/zoeken/>zoeken</a></li></ul></nav></header><main id=main-content tabindex=-1><breadcrumbs><ul><li><a href=/>home</a></li><li>/ <a href=/instructies>instructies</a></li><li>/ <a href=/instructies/love2d-shooter>love2d-shooter</a></li></ul></breadcrumbs><h1>Löve2D - Shooter</h1><article class="instructie met-toc"><aside class=toc><header><h2>Inhoud</h2></header><nav id=TableOfContents><ul><li><a href=#wat-leer-je>Wat leer je?</a></li><li><a href=#benodigdheden>Benodigdheden</a></li><li><a href=#stappen>Stappen</a><ul><li><a href=#stap-0-installatie-voorbereidde-code>Stap 0: installatie voorbereidde code</a></li><li><a href=#stap-1-teken-het-vliegtuig-van-de-speler>Stap 1: teken het vliegtuig van de speler</a></li><li><a href=#stap-2-eigenschappen-van-de-speler>Stap 2: eigenschappen van de speler</a></li><li><a href=#stap-3-de-speler-bewegen>Stap 3: de speler bewegen</a></li><li><a href=#stap-4-de-vijand>Stap 4: de vijand</a></li><li><a href=#stap-5-meerdere-vijanden>Stap 5: meerdere vijanden</a></li><li><a href=#stap-6-de-vijand-ontwijken>Stap 6: de vijand ontwijken</a></li><li><a href=#stap-7-schieten>Stap 7: schieten</a></li><li><a href=#stap-8-raken-en-scoren>Stap 8: raken en scoren</a></li><li><a href=#stap-9-opnieuw-starten>Stap 9: opnieuw starten</a></li><li><a href=#voorbereide-functies>Voorbereide functies</a></li><li><a href=#voorbeeld-code>Voorbeeld code</a></li></ul></li><li><a href=#conclusie>Conclusie</a></li><li><a href=#vervolg>Vervolg</a></li></ul></nav></aside><div class=instructie-inhoud><p>We gaan met 2D game &ldquo;framework&rdquo; Löve2D een shooter bouwen.</p><p>We gaan een eenvoudige shooter maken.
 Deze instructie is een vertaling en bewerking van een tutorial door >_OSMSTUDIOS.</p><h2 id=wat-leer-je>Wat leer je?</h2><p>Tijdens de Dojo&rsquo;s over Scratch hebben jullie kennis gemaakt met variabelen en functies (blokken). Daar gaan we mee verder.</p><p>In Scratch kun je met drag-and-drop variabelen en functies combineren tot een programma, maar bij de meeste
 programmeertalen wordt het programma in tekst geschreven. Dat is ook het geval bij Löve. We gaan dus typen.</p><p>Omdat we er geen typecursus van willen maken, zijn een aantal functies, net als bij Scratch, al voor jullie gemaakt.
 Je hoeft deze dus niet helemaal zelf meer te maken. Je hoeft ze alleen maar te gebruiken.
@@ -16,99 +16,99 @@ onthouden plek te installeren, bijvoorbeeld in de map</p><pre><code>c:\love\
 Als je twijfelt tussen de 32- of 64-bits versie, kun je voor de zekerheid kiezen voor 32-bits versie of gewoon even
 <a href=https://support.microsoft.com/nl-nl/help/13443/windows-which-operating-system>checken</a> welke versie je hebt.</p><h4 id=mac>Mac</h4><p><a href=https://love2d.org/#download>Download</a> het zip bestand voor Mac en unzip het op de gewenste locatie.</p><h4 id=linux>Linux</h4><p>Voor Ubuntu kun je kiezen voor het toevoegen van de
 <a href=https://launchpad.net/~bartbes/%2Barchive/ubuntu/love-stable>Löve PPA</a>
-of voor de installatie van één van de .deb bestanden.<br>Onderstaand vind je de instructies voor het gebruiken van de AppImage:</p><div class=toggle><div class=toggle_header>Instructies voor het gebruiken van de Löve AppImage</div><div style=display:none><ol><li><p>Download de <a href=https://love2d.org/#download>Löve <code>appimage x86_64</code></a>.
+of voor de installatie van één van de .deb bestanden.<br>Onderstaand vind je de instructies voor het gebruiken van de AppImage:</p><details class=toggle><summary>Instructies voor het gebruiken van de Löve AppImage</summary><div><ol><li><p>Download de <a href=https://love2d.org/#download>Löve <code>appimage x86_64</code></a>.
 Zet deze bijvoorbeeld in je <code>~/Downloads</code> directory.</p></li><li><p>Voer hier vervolgens de volgende commands op uit (vanuit <code>~/Downloads</code>).
-Je <code>.AppImage</code> kan een andere versie/naam hebben dan in het voorbeeld!</p></li></ol><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-bash data-lang=bash><span style=display:flex><span>chmod u+x love-11.4-x86_64.AppImage</span></span></code></pre></td></tr></table></div></div>3. Zorg nu dat je weet waar je `.lua` bestanden staan (zie onderstaande stap 1).
+Je <code>.AppImage</code> kan een andere versie/naam hebben dan in het voorbeeld!</p></li></ol><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>chmod u+x love-11.4-x86_64.AppImage</span></span></code></pre></td></tr></table></div></div>3. Zorg nu dat je weet waar je `.lua` bestanden staan (zie onderstaande stap 1).
 In ons voorbeeld is dit in `~/Documents/love2d-shooter-master/src/`.
-Je voert de code dan op de volgende manier uit:<div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-bash data-lang=bash><span style=display:flex><span>~/Downloads/love-11.4-x86_64.AppImage ~/Documents/love2d-shooter-master/src/</span></span></code></pre></td></tr></table></div></div><p>Let op dat het scherm in eerste instantie zwart is, omdat we nog geen code geschreven hebben.<br>Mocht het niet lukken om de code op deze manier uit te voeren, vraag dan gerust om hulp!</p></div></div><h3 id=tekst-editor>Tekst editor</h3><p>Als je gaat programmeren is het handig om een editor te installeren met meer mogelijkheden dan &lsquo;kladblok&rsquo;.<br>We gebruiken al vaker <a href=https://code.visualstudio.com/>Visual Studio Code</a>, maar als alternatief kun je ook kiezen voor
+Je voert de code dan op de volgende manier uit:<div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>~/Downloads/love-11.4-x86_64.AppImage ~/Documents/love2d-shooter-master/src/</span></span></code></pre></td></tr></table></div></div><p>Let op dat het scherm in eerste instantie zwart is, omdat we nog geen code geschreven hebben.<br>Mocht het niet lukken om de code op deze manier uit te voeren, vraag dan gerust om hulp!</p></div></details><h3 id=tekst-editor>Tekst editor</h3><p>Als je gaat programmeren is het handig om een editor te installeren met meer mogelijkheden dan &lsquo;kladblok&rsquo;.<br>We gebruiken al vaker <a href=https://code.visualstudio.com/>Visual Studio Code</a>, maar als alternatief kun je ook kiezen voor
 <a href=https://notepad-plus-plus.org/download/>Notepad++</a>.</p></details></div><h2 id=stappen>Stappen</h2><p>TIP: de onderstaande stukken code hoef je niet over te typen. Je kunt ze natuurlijk gewoon copy-pasten in je editor.</p><h3 id=stap-0-installatie-voorbereidde-code>Stap 0: installatie voorbereidde code</h3><p>Download the code van GitHub: <a href=https://github.com/coderdojonijmegen/love2d-shooter/archive/master.zip>Löve 2D shooter code</a>
 De zip-file bevat een <code>src/</code> folder. Kopieer de inhoud daarvan naar <code>c:\games\shooter</code>.
 Om de voorbereidde code uit te voeren, druk je op de Windows knop en typ je <code>cmd</code>. Je krijgt dan een zwart venster.
 Typ dan cd <code>c:\games\shooter</code> om naar de folder te gaan waar je de code hebt neergezet. Typ tenslotte <code>c:\love\love.exe .\</code>
 om het programma te starten. Als alles goed gaat, krijg je een zwart venster.</p><h3 id=stap-1-teken-het-vliegtuig-van-de-speler>Stap 1: teken het vliegtuig van de speler</h3><p>In deze stap laden we het plaatje van het vliegtuig van de speler
 en tekenen we het plaatje op het scherm.
-Open <code>main.lua</code> in je tekst editor en type het volgende:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">7
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- variabele om het plaatje in op te slaan</span>
-</span></span><span style=display:flex><span>spelersVliegtuig <span style=color:#0550ae>=</span> <span style=color:#cf222e>nil</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>function</span> <span style=color:#1f2328>love</span><span style=color:#1f2328>.</span><span style=color:#6639ba>load</span><span style=color:#1f2328>(</span>arg<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- laad het plaatje in de variabele</span>
-</span></span><span style=display:flex><span>  spelersVliegtuig <span style=color:#0550ae>=</span> love.graphics<span style=color:#1f2328>.</span>newImage<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;plaatjes/spelersVliegtuig.png&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>En vervolgens om op het scherm te tekenen:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#cf222e>function</span> <span style=color:#1f2328>love</span><span style=color:#1f2328>.</span><span style=color:#6639ba>draw</span><span style=color:#1f2328>(</span>dt<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- teken het plaatje op het scherm</span>
-</span></span><span style=display:flex><span>  love.graphics<span style=color:#1f2328>.</span>draw<span style=color:#1f2328>(</span>spelersVliegtuig<span style=color:#1f2328>,</span> <span style=color:#0550ae>100</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>Start je programmaatje en zie het resultaat:</p><p><img src=images/image9.png alt="scherm met vliegtuig"></p><div class=verdieping><h3 id=x-en-y-as>x en y as</h3><p><img src=images/image6.png alt="assen stelsel in Löve2D"></p><p>In de code hebben we bij het aanroepen van functie <code>love.graphics.draw</code> twee keer het getal <code>100</code> gebruikt.
+Open <code>main.lua</code> in je tekst editor en type het volgende:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- variabele om het plaatje in op te slaan</span>
+</span></span><span class=line><span class=cl><span class=n>spelersVliegtuig</span> <span class=o>=</span> <span class=kc>nil</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=kr>function</span> <span class=nc>love</span><span class=p>.</span><span class=nf>load</span><span class=p>(</span><span class=n>arg</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>  <span class=c1>-- laad het plaatje in de variabele</span>
+</span></span><span class=line><span class=cl>  <span class=n>spelersVliegtuig</span> <span class=o>=</span> <span class=n>love.graphics</span><span class=p>.</span><span class=n>newImage</span><span class=p>(</span><span class=s1>&#39;plaatjes/spelersVliegtuig.png&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>En vervolgens om op het scherm te tekenen:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=kr>function</span> <span class=nc>love</span><span class=p>.</span><span class=nf>draw</span><span class=p>(</span><span class=n>dt</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>  <span class=c1>-- teken het plaatje op het scherm</span>
+</span></span><span class=line><span class=cl>  <span class=n>love.graphics</span><span class=p>.</span><span class=n>draw</span><span class=p>(</span><span class=n>spelersVliegtuig</span><span class=p>,</span> <span class=mi>100</span><span class=p>,</span> <span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>Start je programmaatje en zie het resultaat:</p><p><img src=images/image9.png alt="scherm met vliegtuig"></p><div class=verdieping><h3 id=x-en-y-as>x en y as</h3><p><img src=images/image6.png alt="assen stelsel in Löve2D"></p><p>In de code hebben we bij het aanroepen van functie <code>love.graphics.draw</code> twee keer het getal <code>100</code> gebruikt.
 Dit getal gebruiken we om de positie van het plaatje in het scherm te bepalen. Daarbij is positie <code>(0,0)</code> links bovenin. Bij <code>(100,100)</code> is
 het plaatje dus 100 stappen naar beneden en 100 naar rechts verschoven ten opzichte van <code>(0,0)</code>.
 Voor de horizontale positie wordt vaak variabele naam <code>x</code> gebruikt en voor de verticale positie <code>y</code>.
 Een handige manier van opschrijven is <code>(x, y)</code>, bijvoorbeeld <code>(50, 30)</code> als <code>x = 50</code> en <code>y = 30</code>.</p><p>In Scratch komen <code>x</code> en <code>y</code> waarden voor de plaats van een Sprite ook terug.
 Hieronder staat Scratch op <code>x = 31</code> en <code>y = -36</code></p><p><img src=images/image8.png alt="x en y in Scratch"></p></div><h3 id=stap-2-eigenschappen-van-de-speler>Stap 2: eigenschappen van de speler</h3><p>Het vliegtuig van de speler staat nu nog stil op positie <code>(100,100)</code>, maar zal natuurlijk van links naar rechts gaan bewegen
 als we wat verder zijn. Je zou kunnen zeggen dat de speler een aantal eigenschappen heeft:</p><ul><li>het plaatje</li><li>de positie</li></ul><p>Om die informatie bij elkaar te houden, vervangen we variabele <code>spelersVliegtuig</code> door een nieuwe variabele waarin
-meerdere eigenschappen opgeslagen kunnen worden. Deze variabele noemen we <code>speler</code>:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">7
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- variabele om eigenschappen van de speler in op te slaan</span>
-</span></span><span style=display:flex><span>speler <span style=color:#0550ae>=</span> <span style=color:#1f2328>{</span> x <span style=color:#0550ae>=</span> <span style=color:#0550ae>200</span><span style=color:#1f2328>,</span> y <span style=color:#0550ae>=</span> <span style=color:#0550ae>560</span><span style=color:#1f2328>,</span> plaatje <span style=color:#0550ae>=</span> <span style=color:#cf222e>nil</span> <span style=color:#1f2328>}</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>function</span> <span style=color:#1f2328>love</span><span style=color:#1f2328>.</span><span style=color:#6639ba>load</span><span style=color:#1f2328>(</span>arg<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- laad het plaatje in eigenschap plaatje van de variabele speler</span>
-</span></span><span style=display:flex><span>  speler.plaatje <span style=color:#0550ae>=</span> love.graphics<span style=color:#1f2328>.</span>newImage<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;plaatjes/spelersVliegtuig.png&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>Het tekenen van het plaatje moet ook aangepast worden,
-zodat we de eigenschappen van de nieuwe variabele <code>speler</code> gebruiken:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#cf222e>function</span> <span style=color:#1f2328>love</span><span style=color:#1f2328>.</span><span style=color:#6639ba>draw</span><span style=color:#1f2328>(</span>dt<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- teken het plaatje op het scherm</span>
-</span></span><span style=display:flex><span>  love.graphics<span style=color:#1f2328>.</span>draw<span style=color:#1f2328>(</span>speler.plaatje<span style=color:#1f2328>,</span> speler.x<span style=color:#1f2328>,</span> speler.y<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>Start het programma opnieuw op, en je zal zien dat het vliegtuig nu onderin het venster staat.
+meerdere eigenschappen opgeslagen kunnen worden. Deze variabele noemen we <code>speler</code>:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- variabele om eigenschappen van de speler in op te slaan</span>
+</span></span><span class=line><span class=cl><span class=n>speler</span> <span class=o>=</span> <span class=p>{</span> <span class=n>x</span> <span class=o>=</span> <span class=mi>200</span><span class=p>,</span> <span class=n>y</span> <span class=o>=</span> <span class=mi>560</span><span class=p>,</span> <span class=n>plaatje</span> <span class=o>=</span> <span class=kc>nil</span> <span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=kr>function</span> <span class=nc>love</span><span class=p>.</span><span class=nf>load</span><span class=p>(</span><span class=n>arg</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>  <span class=c1>-- laad het plaatje in eigenschap plaatje van de variabele speler</span>
+</span></span><span class=line><span class=cl>  <span class=n>speler.plaatje</span> <span class=o>=</span> <span class=n>love.graphics</span><span class=p>.</span><span class=n>newImage</span><span class=p>(</span><span class=s1>&#39;plaatjes/spelersVliegtuig.png&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>Het tekenen van het plaatje moet ook aangepast worden,
+zodat we de eigenschappen van de nieuwe variabele <code>speler</code> gebruiken:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=kr>function</span> <span class=nc>love</span><span class=p>.</span><span class=nf>draw</span><span class=p>(</span><span class=n>dt</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>  <span class=c1>-- teken het plaatje op het scherm</span>
+</span></span><span class=line><span class=cl>  <span class=n>love.graphics</span><span class=p>.</span><span class=n>draw</span><span class=p>(</span><span class=n>speler.plaatje</span><span class=p>,</span> <span class=n>speler.x</span><span class=p>,</span> <span class=n>speler.y</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>Start het programma opnieuw op, en je zal zien dat het vliegtuig nu onderin het venster staat.
 De wijzigingen die je hebt gemaakt zorgen dat we het plaatje later kunnen laten bewegen.</p><h3 id=stap-3-de-speler-bewegen>Stap 3: de speler bewegen</h3><p>Je programma toont nu alleen een stilstaand plaatje. Dat is natuurlijk niet erg interessant. In deze stap ga je het plaatje laten bewegen.</p><h4 id=bewegen-met-pijltjes>Bewegen met pijltjes</h4><p>Om het plaatje horizontaal te laten bewegen, moet de <code>speler.x</code> eigenschap worden aangepast. De waarde van <code>speler.x</code>
 moet kleiner worden om naar links te bewegen en groter om naar rechts te bewegen. Je kunt dit ook eenvoudig uitproberen
 door de waarde <code>200</code> in de code groter of kleiner te maken en je programma te starten.</p><p>Om het plaatje te laten bewegen terwijl het programma draait, moet het programma gaan reageren op toetsen van je
-toetsenbord. De pijl naar links zorgt voor een beweging naar links en de pijl naar rechts zorgt voor een beweging naar rechts:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">12
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">13
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">14
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#cf222e>function</span> <span style=color:#1f2328>love</span><span style=color:#1f2328>.</span><span style=color:#6639ba>update</span><span style=color:#1f2328>(</span>dt<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- als pijltje naar links wordt ingedrukt</span>
-</span></span><span style=display:flex><span>  <span style=color:#cf222e>if</span> love.keyboard<span style=color:#1f2328>.</span>isDown<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;left&#39;</span><span style=color:#1f2328>)</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	<span style=color:#57606a>-- dan doe een stap naar links</span>
-</span></span><span style=display:flex><span>	speler.x <span style=color:#0550ae>=</span> speler.x <span style=color:#0550ae>-</span> <span style=color:#0550ae>1</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- als pijltje naar rechts wordt ingedrukt</span>
-</span></span><span style=display:flex><span>  <span style=color:#cf222e>elseif</span> love.keyboard<span style=color:#1f2328>.</span>isDown<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;right&#39;</span><span style=color:#1f2328>)</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	<span style=color:#57606a>-- dan doe een stap naar rechts</span>
-</span></span><span style=display:flex><span>	speler.x <span style=color:#0550ae>=</span> speler.x <span style=color:#0550ae>+</span> <span style=color:#0550ae>1</span>
-</span></span><span style=display:flex><span>  <span style=color:#cf222e>end</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>Als je voor het eerst dit soort code leest ziet het bovenstaande voorbeeld er ingewikkeld uit.
+toetsenbord. De pijl naar links zorgt voor een beweging naar links en de pijl naar rechts zorgt voor een beweging naar rechts:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=kr>function</span> <span class=nc>love</span><span class=p>.</span><span class=nf>update</span><span class=p>(</span><span class=n>dt</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>  <span class=c1>-- als pijltje naar links wordt ingedrukt</span>
+</span></span><span class=line><span class=cl>  <span class=kr>if</span> <span class=n>love.keyboard</span><span class=p>.</span><span class=n>isDown</span><span class=p>(</span><span class=s1>&#39;left&#39;</span><span class=p>)</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=c1>-- dan doe een stap naar links</span>
+</span></span><span class=line><span class=cl>	<span class=n>speler.x</span> <span class=o>=</span> <span class=n>speler.x</span> <span class=o>-</span> <span class=mi>1</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- als pijltje naar rechts wordt ingedrukt</span>
+</span></span><span class=line><span class=cl>  <span class=kr>elseif</span> <span class=n>love.keyboard</span><span class=p>.</span><span class=n>isDown</span><span class=p>(</span><span class=s1>&#39;right&#39;</span><span class=p>)</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=c1>-- dan doe een stap naar rechts</span>
+</span></span><span class=line><span class=cl>	<span class=n>speler.x</span> <span class=o>=</span> <span class=n>speler.x</span> <span class=o>+</span> <span class=mi>1</span>
+</span></span><span class=line><span class=cl>  <span class=kr>end</span>
+</span></span><span class=line><span class=cl><span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>Als je voor het eerst dit soort code leest ziet het bovenstaande voorbeeld er ingewikkeld uit.
 Maar: vergelijk het eens met het bewegen via pijltjes in Scratch. <code>love.update(dt)</code> wordt steeds opnieuw uitgevoerd en is daarom vergelijkbaar met
 de <code>herhaal</code> loop in Scratch. <code>if ... then</code> is gelijk aan de <code>als ... dan</code> keuze in Scratch.
 In Scratch zou dit er ongeveer als volgt hebben uitgezien:</p><div class=scratch>wanneer groene vlag wordt aangeklikt
@@ -126,50 +126,50 @@ Wat gebeurt er als je bijvoorbeeld het pijltje naar rechts lang ingedrukt houdt?
 moeten we voorkomen dat het verder beweegt als het aan de randen
 van het venster komt. Aan de linker kant is dat makkelijk:
 beweeg niet verder als <code>speler.x</code> gelijk is aan <code>0</code>.
-In code ziet dat er als volgt uit:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- als pijltje naar links ingedrukt</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>if</span> love.keyboard<span style=color:#1f2328>.</span>isDown<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;left&#39;</span><span style=color:#1f2328>)</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- en linker rand is nog niet bereikt</span>
-</span></span><span style=display:flex><span>  <span style=color:#cf222e>if</span> speler.x <span style=color:#0550ae>&gt;</span> <span style=color:#0550ae>0</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	<span style=color:#57606a>-- dan doe een stap naar links</span>
-</span></span><span style=display:flex><span>	speler.x <span style=color:#0550ae>=</span> speler.x <span style=color:#0550ae>-</span> <span style=color:#0550ae>1</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>Aan de rechter zijde is dat lastiger.
+In code ziet dat er als volgt uit:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- als pijltje naar links ingedrukt</span>
+</span></span><span class=line><span class=cl><span class=kr>if</span> <span class=n>love.keyboard</span><span class=p>.</span><span class=n>isDown</span><span class=p>(</span><span class=s1>&#39;left&#39;</span><span class=p>)</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- en linker rand is nog niet bereikt</span>
+</span></span><span class=line><span class=cl>  <span class=kr>if</span> <span class=n>speler.x</span> <span class=o>&gt;</span> <span class=mi>0</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=c1>-- dan doe een stap naar links</span>
+</span></span><span class=line><span class=cl>	<span class=n>speler.x</span> <span class=o>=</span> <span class=n>speler.x</span> <span class=o>-</span> <span class=mi>1</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>Aan de rechter zijde is dat lastiger.
 Daar hangt de maximale <code>x</code> af van de breedte van het venster. De maximale waarde
 voor <code>x</code> is gelijk aan de breedte van het venster, of <code>xRechterRand()</code>.
-Let op: <code>xRechterRand</code> is een van de kant en klare functies!</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- als pijltje naar rechts ingedrukt</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>elseif</span> love.keyboard<span style=color:#1f2328>.</span>isDown<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;right&#39;</span><span style=color:#1f2328>)</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- en de rechter rand is nog niet bereikt</span>
-</span></span><span style=display:flex><span>  <span style=color:#cf222e>if</span> speler.x <span style=color:#0550ae>&lt;</span> xRechterRand<span style=color:#1f2328>()</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	<span style=color:#57606a>-- dan doe een stap naar rechts</span>
-</span></span><span style=display:flex><span>	speler.x <span style=color:#0550ae>=</span> speler.x <span style=color:#0550ae>+</span> <span style=color:#0550ae>1</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#cf222e>end</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>Pas de code die je eerder bij stap 3 (bewegen met pijltjes) hebt geschreven aan, zodat je stopt bij de rand. Controleer
+Let op: <code>xRechterRand</code> is een van de kant en klare functies!</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- als pijltje naar rechts ingedrukt</span>
+</span></span><span class=line><span class=cl><span class=kr>elseif</span> <span class=n>love.keyboard</span><span class=p>.</span><span class=n>isDown</span><span class=p>(</span><span class=s1>&#39;right&#39;</span><span class=p>)</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- en de rechter rand is nog niet bereikt</span>
+</span></span><span class=line><span class=cl>  <span class=kr>if</span> <span class=n>speler.x</span> <span class=o>&lt;</span> <span class=n>xRechterRand</span><span class=p>()</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=c1>-- dan doe een stap naar rechts</span>
+</span></span><span class=line><span class=cl>	<span class=n>speler.x</span> <span class=o>=</span> <span class=n>speler.x</span> <span class=o>+</span> <span class=mi>1</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=kr>end</span>
+</span></span><span class=line><span class=cl><span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>Pas de code die je eerder bij stap 3 (bewegen met pijltjes) hebt geschreven aan, zodat je stopt bij de rand. Controleer
 ook of het plaatje nu niet aan de rechterkant verdwijnt. Voor de duidelijkheid hebben we de Scratch code ook
 aangepast en bijgevoegd:</p><div class=scratch>wanneer groene vlag wordt aangeklikt
 herhaal
@@ -186,94 +186,94 @@ end
 end</div><h3 id=stap-4-de-vijand>Stap 4: de vijand</h3><p>Het spel draait natuurlijk niet alleen om het heen en weer bewegen van een vliegtuigje.
 Er zijn ook vijanden. In deze stap gaan we die vijanden maken.</p><p>We beginnen met het tekenen van één vijand.
 Daarvoor voegen we één regel toe (bijna bovenaan je code) en we voegen
-een regel code toe aan de <code>love.load()</code> en <code>love.draw()</code> functies:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">12
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">13
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">14
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">15
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">16
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">17
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- variabelen om eigenschappen van de speler en vijand in op te slaan</span>
-</span></span><span style=display:flex><span>speler <span style=color:#0550ae>=</span> <span style=color:#1f2328>{</span> x <span style=color:#0550ae>=</span> <span style=color:#0550ae>200</span><span style=color:#1f2328>,</span> y <span style=color:#0550ae>=</span> <span style=color:#0550ae>560</span><span style=color:#1f2328>,</span> plaatje <span style=color:#0550ae>=</span> <span style=color:#cf222e>nil</span> <span style=color:#1f2328>}</span>
-</span></span><span style=display:flex><span>vijand <span style=color:#0550ae>=</span> <span style=color:#1f2328>{</span> x <span style=color:#0550ae>=</span> <span style=color:#0550ae>200</span><span style=color:#1f2328>,</span> y <span style=color:#0550ae>=</span> <span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> plaatje <span style=color:#0550ae>=</span> <span style=color:#cf222e>nil</span> <span style=color:#1f2328>}</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>function</span> <span style=color:#1f2328>love</span><span style=color:#1f2328>.</span><span style=color:#6639ba>load</span><span style=color:#1f2328>(</span>arg<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- laad het plaatje in eigenschap plaatje van de variabele speler</span>
-</span></span><span style=display:flex><span>  speler.plaatje <span style=color:#0550ae>=</span> love.graphics<span style=color:#1f2328>.</span>newImage<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;plaatjes/spelersVliegtuig.png&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>  vijand.plaatje <span style=color:#0550ae>=</span> love.graphics<span style=color:#1f2328>.</span>newImage<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;plaatjes/vijandsVliegtuig.png&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>function</span> <span style=color:#1f2328>love</span><span style=color:#1f2328>.</span><span style=color:#6639ba>draw</span><span style=color:#1f2328>(</span>dt<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- teken het plaatje op het scherm</span>
-</span></span><span style=display:flex><span>  love.graphics<span style=color:#1f2328>.</span>draw<span style=color:#1f2328>(</span>speler.plaatje<span style=color:#1f2328>,</span> speler.x<span style=color:#1f2328>,</span> speler.y<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>  love.graphics<span style=color:#1f2328>.</span>draw<span style=color:#1f2328>(</span>vijand.plaatje<span style=color:#1f2328>,</span> vijand.x<span style=color:#1f2328>,</span> vijand.y<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>Probeer bovenstaande code uit.</p><p>Er is nu één vijand en deze staat recht tegenover de speler. Een stilstaande vijand is niet zo interessant, dus we laten
-&rsquo;m naar de speler bewegen. Dat kan vrij eenvoudig door het volgende aan de code toe te voegen aan je <code>love.update(dt)</code> functie:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#cf222e>function</span> <span style=color:#1f2328>love</span><span style=color:#1f2328>.</span><span style=color:#6639ba>update</span><span style=color:#1f2328>(</span>dt<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- laat de vijand een stapje naar beneden doen </span>
-</span></span><span style=display:flex><span>  vijand.y <span style=color:#0550ae>=</span> vijand.y <span style=color:#0550ae>+</span> <span style=color:#0550ae>1</span></span></span></code></pre></td></tr></table></div></div><p>Bovenstaande code werkt hetzelfde als het verplaatsen van de speler.
+een regel code toe aan de <code>love.load()</code> en <code>love.draw()</code> functies:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=lnt>17
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- variabelen om eigenschappen van de speler en vijand in op te slaan</span>
+</span></span><span class=line><span class=cl><span class=n>speler</span> <span class=o>=</span> <span class=p>{</span> <span class=n>x</span> <span class=o>=</span> <span class=mi>200</span><span class=p>,</span> <span class=n>y</span> <span class=o>=</span> <span class=mi>560</span><span class=p>,</span> <span class=n>plaatje</span> <span class=o>=</span> <span class=kc>nil</span> <span class=p>}</span>
+</span></span><span class=line><span class=cl><span class=n>vijand</span> <span class=o>=</span> <span class=p>{</span> <span class=n>x</span> <span class=o>=</span> <span class=mi>200</span><span class=p>,</span> <span class=n>y</span> <span class=o>=</span> <span class=mi>0</span><span class=p>,</span> <span class=n>plaatje</span> <span class=o>=</span> <span class=kc>nil</span> <span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=kr>function</span> <span class=nc>love</span><span class=p>.</span><span class=nf>load</span><span class=p>(</span><span class=n>arg</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- laad het plaatje in eigenschap plaatje van de variabele speler</span>
+</span></span><span class=line><span class=cl>  <span class=n>speler.plaatje</span> <span class=o>=</span> <span class=n>love.graphics</span><span class=p>.</span><span class=n>newImage</span><span class=p>(</span><span class=s1>&#39;plaatjes/spelersVliegtuig.png&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>  <span class=n>vijand.plaatje</span> <span class=o>=</span> <span class=n>love.graphics</span><span class=p>.</span><span class=n>newImage</span><span class=p>(</span><span class=s1>&#39;plaatjes/vijandsVliegtuig.png&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=kr>end</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=kr>function</span> <span class=nc>love</span><span class=p>.</span><span class=nf>draw</span><span class=p>(</span><span class=n>dt</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- teken het plaatje op het scherm</span>
+</span></span><span class=line><span class=cl>  <span class=n>love.graphics</span><span class=p>.</span><span class=n>draw</span><span class=p>(</span><span class=n>speler.plaatje</span><span class=p>,</span> <span class=n>speler.x</span><span class=p>,</span> <span class=n>speler.y</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>  <span class=n>love.graphics</span><span class=p>.</span><span class=n>draw</span><span class=p>(</span><span class=n>vijand.plaatje</span><span class=p>,</span> <span class=n>vijand.x</span><span class=p>,</span> <span class=n>vijand.y</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>Probeer bovenstaande code uit.</p><p>Er is nu één vijand en deze staat recht tegenover de speler. Een stilstaande vijand is niet zo interessant, dus we laten
+&rsquo;m naar de speler bewegen. Dat kan vrij eenvoudig door het volgende aan de code toe te voegen aan je <code>love.update(dt)</code> functie:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=kr>function</span> <span class=nc>love</span><span class=p>.</span><span class=nf>update</span><span class=p>(</span><span class=n>dt</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- laat de vijand een stapje naar beneden doen </span>
+</span></span><span class=line><span class=cl>  <span class=n>vijand.y</span> <span class=o>=</span> <span class=n>vijand.y</span> <span class=o>+</span> <span class=mi>1</span></span></span></code></pre></td></tr></table></div></div><p>Bovenstaande code werkt hetzelfde als het verplaatsen van de speler.
 Nu bewegen we echter verticaal, van boven naar beneden.
 Daarom moeten we de <code>y</code>-positie in plaats van de <code>x</code>-positie veranderen.
 De positie van de vijand wordt steeds met <code>1</code> stapje naar
 beneden verzet. Zo beweegt de vijand naar de speler toe.</p><p>Om het plaatje van buiten het venster tevoorschijn te laten komen,
 moet de <code>y</code>-positie aangepast worden naar <code>-100</code>.
-Pas de code bovenin je script aan door <code>y = 0</code> te veranderen naar <code>y = -100</code>:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span>vijand <span style=color:#0550ae>=</span> <span style=color:#1f2328>{</span> x <span style=color:#0550ae>=</span> <span style=color:#0550ae>200</span><span style=color:#1f2328>,</span> y <span style=color:#0550ae>=</span> <span style=color:#0550ae>-</span><span style=color:#0550ae>100</span><span style=color:#1f2328>,</span> plaatje <span style=color:#0550ae>=</span> <span style=color:#cf222e>nil</span> <span style=color:#1f2328>}</span></span></span></code></pre></td></tr></table></div></div><p>Onder aan het scherm vliegt de vijand het venster uit en is dan verdwenen. Het is natuurlijk leuker als er aan de
+Pas de code bovenin je script aan door <code>y = 0</code> te veranderen naar <code>y = -100</code>:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=n>vijand</span> <span class=o>=</span> <span class=p>{</span> <span class=n>x</span> <span class=o>=</span> <span class=mi>200</span><span class=p>,</span> <span class=n>y</span> <span class=o>=</span> <span class=o>-</span><span class=mi>100</span><span class=p>,</span> <span class=n>plaatje</span> <span class=o>=</span> <span class=kc>nil</span> <span class=p>}</span></span></span></code></pre></td></tr></table></div></div><p>Onder aan het scherm vliegt de vijand het venster uit en is dan verdwenen. Het is natuurlijk leuker als er aan de
 bovenkant een nieuwe vijand verschijnt. Daarvoor moet je, net als bij het bewegend maken van de vijand,
-onderstaande code toevoegen aan <code>love.update(dt)</code>:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">7
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- als de vijand de onderrand heeft bereikt</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>if</span> vijand.y <span style=color:#0550ae>&gt;</span> yOnderRand<span style=color:#1f2328>()</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- verplaats het dan uit het zicht boven het venster</span>
-</span></span><span style=display:flex><span>  vijand.y <span style=color:#0550ae>=</span> <span style=color:#0550ae>-</span><span style=color:#0550ae>100</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>Om je te helpen met het begrijpen van de code: het verplaatsen van de vijand in Scratch zou er ongeveer zo uitzien:</p><div class=scratch>verander y met (1)
+onderstaande code toevoegen aan <code>love.update(dt)</code>:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- als de vijand de onderrand heeft bereikt</span>
+</span></span><span class=line><span class=cl><span class=kr>if</span> <span class=n>vijand.y</span> <span class=o>&gt;</span> <span class=n>yOnderRand</span><span class=p>()</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- verplaats het dan uit het zicht boven het venster</span>
+</span></span><span class=line><span class=cl>  <span class=n>vijand.y</span> <span class=o>=</span> <span class=o>-</span><span class=mi>100</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>Om je te helpen met het begrijpen van de code: het verplaatsen van de vijand in Scratch zou er ongeveer zo uitzien:</p><div class=scratch>verander y met (1)
 als &lt;(y-positie) > (180)> dan
 maak y (-200)
 end</div><p>Om het nog interessanter te maken, zou het leuk zijn als de vijand niet steeds op dezelfde plaats van boven naar
 beneden beweegt. De waarde van <code>vijand.x</code> (horizontale positie) zou iedere keer anders moeten zijn.
-Gebruik daarvoor de functie <code>xWillekeurig()</code>:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- als de vijand de onderrand heeft bereikt</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>if</span> vijand.y <span style=color:#0550ae>&gt;</span> yOnderRand<span style=color:#1f2328>()</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- verplaats het dan uit het zicht boven het venster</span>
-</span></span><span style=display:flex><span>  vijand.y <span style=color:#0550ae>=</span> <span style=color:#0550ae>-</span><span style=color:#0550ae>100</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- en zet de horizontale positie naar een willekeurige waarde</span>
-</span></span><span style=display:flex><span>  vijand.x <span style=color:#0550ae>=</span> xWillekeurig<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>Wat je in Scratch zou doen:</p><div class=scratch>verander y met (1)
+Gebruik daarvoor de functie <code>xWillekeurig()</code>:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- als de vijand de onderrand heeft bereikt</span>
+</span></span><span class=line><span class=cl><span class=kr>if</span> <span class=n>vijand.y</span> <span class=o>&gt;</span> <span class=n>yOnderRand</span><span class=p>()</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- verplaats het dan uit het zicht boven het venster</span>
+</span></span><span class=line><span class=cl>  <span class=n>vijand.y</span> <span class=o>=</span> <span class=o>-</span><span class=mi>100</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- en zet de horizontale positie naar een willekeurige waarde</span>
+</span></span><span class=line><span class=cl>  <span class=n>vijand.x</span> <span class=o>=</span> <span class=n>xWillekeurig</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>Wat je in Scratch zou doen:</p><div class=scratch>verander y met (1)
 als &lt;(y-positie) > (180)> dan
 maak y (-200)
 maak x (willekeurig getal tussen (-240) en (240))
@@ -281,261 +281,261 @@ end</div><h3 id=stap-5-meerdere-vijanden>Stap 5: meerdere vijanden</h3><p>We heb
 Het wordt veel spannender met meerdere vijanden.
 Daarvoor moeten we het één en ander aanpassen, de code die je eerder hebt geschreven voor één vijand, gaan we vervangen
 met code voor meerdere vijanden. Je moet hier en daar dus code verwijderen!</p><p>Allereerst hebben we een lijst met vijanden nodig, die voegen we bovenaan de code toe, bij <code>speler</code>.
-Variabelen staan vaak bovenaan in code:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- variabelen om eigenschappen van de speler in op te slaan</span>
-</span></span><span style=display:flex><span>speler <span style=color:#0550ae>=</span> <span style=color:#1f2328>{</span> x <span style=color:#0550ae>=</span> <span style=color:#0550ae>200</span><span style=color:#1f2328>,</span> y <span style=color:#0550ae>=</span> <span style=color:#0550ae>560</span><span style=color:#1f2328>,</span> plaatje <span style=color:#0550ae>=</span> <span style=color:#cf222e>nil</span> <span style=color:#1f2328>}</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a>-- lijst om vijanden in op te slaan</span>
-</span></span><span style=display:flex><span>vijanden <span style=color:#0550ae>=</span> <span style=color:#1f2328>{}</span></span></span></code></pre></td></tr></table></div></div><p>Een andere variabele die we nodig hebben is het plaatje van de vijand. Eerder deden we dat in de functie <code>love.draw(dt)</code>
+Variabelen staan vaak bovenaan in code:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- variabelen om eigenschappen van de speler in op te slaan</span>
+</span></span><span class=line><span class=cl><span class=n>speler</span> <span class=o>=</span> <span class=p>{</span> <span class=n>x</span> <span class=o>=</span> <span class=mi>200</span><span class=p>,</span> <span class=n>y</span> <span class=o>=</span> <span class=mi>560</span><span class=p>,</span> <span class=n>plaatje</span> <span class=o>=</span> <span class=kc>nil</span> <span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1>-- lijst om vijanden in op te slaan</span>
+</span></span><span class=line><span class=cl><span class=n>vijanden</span> <span class=o>=</span> <span class=p>{}</span></span></span></code></pre></td></tr></table></div></div><p>Een andere variabele die we nodig hebben is het plaatje van de vijand. Eerder deden we dat in de functie <code>love.draw(dt)</code>
 met <code>speler.plaatje</code>. Die regel mag nu verwijderd worden en in plaats daarvan zetten we bij de variabelen
-<code>speler</code> en <code>vijanden</code> ook het plaatje voor de vijand:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- laad het plaatje van de vijand</span>
-</span></span><span style=display:flex><span>vijandPlaatje <span style=color:#0550ae>=</span> love.graphics<span style=color:#1f2328>.</span>newImage<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;plaatjes/vijandsVliegtuig.png&#39;</span><span style=color:#1f2328>)</span></span></span></code></pre></td></tr></table></div></div><p>De vijanden moeten ook getekend worden, zorg ervoor dat jouw <code>love.draw(dt)</code> functie eruit ziet zoals hieronder:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">9
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#cf222e>function</span> <span style=color:#1f2328>love</span><span style=color:#1f2328>.</span><span style=color:#6639ba>draw</span><span style=color:#1f2328>(</span>dt<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- teken het plaatje op het scherm</span>
-</span></span><span style=display:flex><span>  love.graphics<span style=color:#1f2328>.</span>draw<span style=color:#1f2328>(</span>speler.plaatje<span style=color:#1f2328>,</span> speler.x<span style=color:#1f2328>,</span> speler.y<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- teken de vijanden in de lijst</span>
-</span></span><span style=display:flex><span>  tekenVijanden<span style=color:#1f2328>(</span>vijanden<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>Er worden alleen vijanden getekend die bestaan, daarom moeten vijanden ook aangemaakt worden:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#cf222e>function</span> <span style=color:#1f2328>love</span><span style=color:#1f2328>.</span><span style=color:#6639ba>update</span><span style=color:#1f2328>(</span>dt<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  maakNieuweVijand<span style=color:#1f2328>(</span>vijanden<span style=color:#1f2328>)</span></span></span></code></pre></td></tr></table></div></div><p>In de vorige stap hebben we de vijand laten bewegen. Deze code moeten we nu voor iedere vijand in de lijst uitvoeren:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">12
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">13
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">14
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">15
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">16
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">17
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">18
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#cf222e>function</span> <span style=color:#1f2328>love</span><span style=color:#1f2328>.</span><span style=color:#6639ba>update</span><span style=color:#1f2328>(</span>dt<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  maakNieuweVijand<span style=color:#1f2328>(</span>vijanden<span style=color:#1f2328>)</span> 
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- voor elke vijand in de lijst  </span>
-</span></span><span style=display:flex><span>  <span style=color:#cf222e>for</span> index<span style=color:#1f2328>,</span> vijand <span style=color:#cf222e>in</span> ipairs<span style=color:#1f2328>(</span>vijanden<span style=color:#1f2328>)</span> <span style=color:#cf222e>do</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	<span style=color:#57606a>-- laat de vijand een stapje naar beneden doen  </span>
-</span></span><span style=display:flex><span>	vijand.y <span style=color:#0550ae>=</span> vijand.y <span style=color:#0550ae>+</span> <span style=color:#0550ae>2</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	<span style=color:#57606a>-- als de vijand de onderrand heeft bereikt</span>
-</span></span><span style=display:flex><span>	<span style=color:#cf222e>if</span> vijand.y <span style=color:#0550ae>&gt;</span> yOnderRand<span style=color:#1f2328>()</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	  <span style=color:#57606a>-- verwijder de vijand</span>
-</span></span><span style=display:flex><span>	  table.remove<span style=color:#1f2328>(</span>vijanden<span style=color:#1f2328>,</span> index<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	<span style=color:#cf222e>end</span>
-</span></span><span style=display:flex><span>  <span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>Het maken en verwijderen van vijanden zoals we dat hierboven doen is in Scratch heel lastig. We geven daarom geen
+<code>speler</code> en <code>vijanden</code> ook het plaatje voor de vijand:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- laad het plaatje van de vijand</span>
+</span></span><span class=line><span class=cl><span class=n>vijandPlaatje</span> <span class=o>=</span> <span class=n>love.graphics</span><span class=p>.</span><span class=n>newImage</span><span class=p>(</span><span class=s1>&#39;plaatjes/vijandsVliegtuig.png&#39;</span><span class=p>)</span></span></span></code></pre></td></tr></table></div></div><p>De vijanden moeten ook getekend worden, zorg ervoor dat jouw <code>love.draw(dt)</code> functie eruit ziet zoals hieronder:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span><span class=lnt>8
+</span><span class=lnt>9
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=kr>function</span> <span class=nc>love</span><span class=p>.</span><span class=nf>draw</span><span class=p>(</span><span class=n>dt</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- teken het plaatje op het scherm</span>
+</span></span><span class=line><span class=cl>  <span class=n>love.graphics</span><span class=p>.</span><span class=n>draw</span><span class=p>(</span><span class=n>speler.plaatje</span><span class=p>,</span> <span class=n>speler.x</span><span class=p>,</span> <span class=n>speler.y</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- teken de vijanden in de lijst</span>
+</span></span><span class=line><span class=cl>  <span class=n>tekenVijanden</span><span class=p>(</span><span class=n>vijanden</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>Er worden alleen vijanden getekend die bestaan, daarom moeten vijanden ook aangemaakt worden:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=kr>function</span> <span class=nc>love</span><span class=p>.</span><span class=nf>update</span><span class=p>(</span><span class=n>dt</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=n>maakNieuweVijand</span><span class=p>(</span><span class=n>vijanden</span><span class=p>)</span></span></span></code></pre></td></tr></table></div></div><p>In de vorige stap hebben we de vijand laten bewegen. Deze code moeten we nu voor iedere vijand in de lijst uitvoeren:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=lnt>17
+</span><span class=lnt>18
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=kr>function</span> <span class=nc>love</span><span class=p>.</span><span class=nf>update</span><span class=p>(</span><span class=n>dt</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=n>maakNieuweVijand</span><span class=p>(</span><span class=n>vijanden</span><span class=p>)</span> 
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- voor elke vijand in de lijst  </span>
+</span></span><span class=line><span class=cl>  <span class=kr>for</span> <span class=n>index</span><span class=p>,</span> <span class=n>vijand</span> <span class=kr>in</span> <span class=n>ipairs</span><span class=p>(</span><span class=n>vijanden</span><span class=p>)</span> <span class=kr>do</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=c1>-- laat de vijand een stapje naar beneden doen  </span>
+</span></span><span class=line><span class=cl>	<span class=n>vijand.y</span> <span class=o>=</span> <span class=n>vijand.y</span> <span class=o>+</span> <span class=mi>2</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=c1>-- als de vijand de onderrand heeft bereikt</span>
+</span></span><span class=line><span class=cl>	<span class=kr>if</span> <span class=n>vijand.y</span> <span class=o>&gt;</span> <span class=n>yOnderRand</span><span class=p>()</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	  <span class=c1>-- verwijder de vijand</span>
+</span></span><span class=line><span class=cl>	  <span class=n>table.remove</span><span class=p>(</span><span class=n>vijanden</span><span class=p>,</span> <span class=n>index</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=kr>end</span>
+</span></span><span class=line><span class=cl>  <span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>Het maken en verwijderen van vijanden zoals we dat hierboven doen is in Scratch heel lastig. We geven daarom geen
 voorbeeld van het bovenstaande in Scratch. Waar het kan doen we dat wel.</p><p>Voer het programma uit. Als het goed is ziet het eruit als in onderstaande plaatje:</p><p><img src=images/image3.png alt="scherm met vijandelijke vliegtuigen"></p><h3 id=stap-6-de-vijand-ontwijken>Stap 6: de vijand ontwijken</h3><p>Als de speler een vijand raakt, is het spel afgelopen. Om te zien of de speler een vijand geraakt heeft, hebben we
-functie <code>spelerHeeftVijandGeraakt()</code>.</p><p>Als het resultaat van de functie waar (<code>true</code>) is, dan moet het spel gestopt worden.</p><p>Voeg daarvoor de volgende code toe aan functie <code>love.update(dt)</code>:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">7
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- als de speler een vijand geraakt heeft</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>if</span> spelerHeeftVijandGeraakt<span style=color:#1f2328>()</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- is het spel afgelopen</span>
-</span></span><span style=display:flex><span>  spelIsAfgelopen <span style=color:#0550ae>=</span> <span style=color:#cf222e>true</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>In Scratch zou het er zo uitzien:</p><div class=scratch>als &lt;raak ik [Vijand v]?> dan
+functie <code>spelerHeeftVijandGeraakt()</code>.</p><p>Als het resultaat van de functie waar (<code>true</code>) is, dan moet het spel gestopt worden.</p><p>Voeg daarvoor de volgende code toe aan functie <code>love.update(dt)</code>:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- als de speler een vijand geraakt heeft</span>
+</span></span><span class=line><span class=cl><span class=kr>if</span> <span class=n>spelerHeeftVijandGeraakt</span><span class=p>()</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- is het spel afgelopen</span>
+</span></span><span class=line><span class=cl>  <span class=n>spelIsAfgelopen</span> <span class=o>=</span> <span class=kc>true</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>In Scratch zou het er zo uitzien:</p><div class=scratch>als &lt;raak ik [Vijand v]?> dan
 maak[spelIsAfgelopen v] (1)
 end</div><p>In variabele <code>spelIsAfgelopen</code> wordt bijgehouden of het spel nog loopt of al is afgelopen. Als het is afgelopen,
 wordt de speler niet langer getekend. Pas daarvoor de functie <code>love.draw(dt)</code> aan door het tekenen van de speler
-binnen een <code>if</code> statement te plaatsen:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">9
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#cf222e>function</span> <span style=color:#1f2328>love</span><span style=color:#1f2328>.</span><span style=color:#6639ba>draw</span><span style=color:#1f2328>(</span>dt<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- als het spel nog niet is afgelopen</span>
-</span></span><span style=display:flex><span>  <span style=color:#cf222e>if</span> spelIsAfgelopen <span style=color:#0550ae>==</span> <span style=color:#cf222e>false</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	<span style=color:#57606a>-- teken het plaatje op het scherm</span>
-</span></span><span style=display:flex><span>	love.graphics<span style=color:#1f2328>.</span>draw<span style=color:#1f2328>(</span>speler.plaatje<span style=color:#1f2328>,</span> speler.x<span style=color:#1f2328>,</span> speler.y<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>In Scratch zou het er zo uitzien:</p><div class=scratch>als &lt;(spelIsAfgelopen) = (0)> dan
+binnen een <code>if</code> statement te plaatsen:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span><span class=lnt>8
+</span><span class=lnt>9
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=kr>function</span> <span class=nc>love</span><span class=p>.</span><span class=nf>draw</span><span class=p>(</span><span class=n>dt</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- als het spel nog niet is afgelopen</span>
+</span></span><span class=line><span class=cl>  <span class=kr>if</span> <span class=n>spelIsAfgelopen</span> <span class=o>==</span> <span class=kc>false</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=c1>-- teken het plaatje op het scherm</span>
+</span></span><span class=line><span class=cl>	<span class=n>love.graphics</span><span class=p>.</span><span class=n>draw</span><span class=p>(</span><span class=n>speler.plaatje</span><span class=p>,</span> <span class=n>speler.x</span><span class=p>,</span> <span class=n>speler.y</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>In Scratch zou het er zo uitzien:</p><div class=scratch>als &lt;(spelIsAfgelopen) = (0)> dan
 verschijn
-end</div><p>Vergeet niet om bovenaan het bestand de variabele toe te voegen:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span>spelIsAfgelopen <span style=color:#0550ae>=</span> <span style=color:#cf222e>false</span></span></span></code></pre></td></tr></table></div></div><p>Als je nu het spel speelt, wordt het spelersvliegtuig niet meer getekend als je een vijand hebt geraakt.</p><h3 id=stap-7-schieten>Stap 7: schieten</h3><p>De stap schieten lijkt op een combinatie van stappen 4 en 5.</p><p>Er moet een lijst worden toegevoegd voor de kogels:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">8
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- variabelen om eigenschappen van de speler in op te slaan</span>
-</span></span><span style=display:flex><span>speler <span style=color:#0550ae>=</span> <span style=color:#1f2328>{</span> x <span style=color:#0550ae>=</span> spelerX<span style=color:#1f2328>,</span> y <span style=color:#0550ae>=</span> spelerY<span style=color:#1f2328>,</span> plaatje <span style=color:#0550ae>=</span> <span style=color:#cf222e>nil</span> <span style=color:#1f2328>}</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a>-- lijst om vijanden in op te slaan</span>
-</span></span><span style=display:flex><span>vijanden <span style=color:#0550ae>=</span> <span style=color:#1f2328>{}</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a>-- lijst om kogels in op te slaan</span>
-</span></span><span style=display:flex><span>kogels <span style=color:#0550ae>=</span> <span style=color:#1f2328>{}</span></span></span></code></pre></td></tr></table></div></div><p>Het plaatje van de kogel moet worden geladen:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- laad het plaatje van de vijand</span>
-</span></span><span style=display:flex><span>vijandPlaatje <span style=color:#0550ae>=</span> love.graphics<span style=color:#1f2328>.</span>newImage<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;plaatjes/vijandsVliegtuig.png&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a>-- laad het plaatje van de kogel</span>
-</span></span><span style=display:flex><span>kogelPlaatje <span style=color:#0550ae>=</span> love.graphics<span style=color:#1f2328>.</span>newImage<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;plaatjes/kogel.png&#39;</span><span style=color:#1f2328>)</span></span></span></code></pre></td></tr></table></div></div><p>En het plaatje moet worden getekend, dat doe je in de <code>love.draw(dt)</code> functie:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- teken de kogels in de lijst</span>
-</span></span><span style=display:flex><span>tekenKogels<span style=color:#1f2328>(</span>kogels<span style=color:#1f2328>)</span></span></span></code></pre></td></tr></table></div></div><p>In tegenstelling tot de vijanden, worden nieuwe kogels alleen aangemaakt als de speler de spatiebalk indrukt.
-In de <code>love.update(dt)</code> functie voeg je het volgende toe:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#cf222e>if</span> spelIsAfgelopen <span style=color:#0550ae>==</span> <span style=color:#cf222e>false</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	<span style=color:#57606a>-- als de spatiebalk wordt ingedrukt</span>
-</span></span><span style=display:flex><span>	<span style=color:#cf222e>if</span> love.keyboard<span style=color:#1f2328>.</span>isDown<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;space&#39;</span><span style=color:#1f2328>)</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	  <span style=color:#57606a>-- schiet dan</span>
-</span></span><span style=display:flex><span>	  maakNieuweKogel<span style=color:#1f2328>(</span>kogels<span style=color:#1f2328>,</span> speler<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	<span style=color:#cf222e>end</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	maakNieuweVijand<span style=color:#1f2328>(</span>vijanden<span style=color:#1f2328>)</span>  </span></span></code></pre></td></tr></table></div></div><p>Als je de code tot nu toe uitprobeert, krijg je wel kogels te zien, maar die bewegen niet.
+end</div><p>Vergeet niet om bovenaan het bestand de variabele toe te voegen:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=n>spelIsAfgelopen</span> <span class=o>=</span> <span class=kc>false</span></span></span></code></pre></td></tr></table></div></div><p>Als je nu het spel speelt, wordt het spelersvliegtuig niet meer getekend als je een vijand hebt geraakt.</p><h3 id=stap-7-schieten>Stap 7: schieten</h3><p>De stap schieten lijkt op een combinatie van stappen 4 en 5.</p><p>Er moet een lijst worden toegevoegd voor de kogels:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span><span class=lnt>8
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- variabelen om eigenschappen van de speler in op te slaan</span>
+</span></span><span class=line><span class=cl><span class=n>speler</span> <span class=o>=</span> <span class=p>{</span> <span class=n>x</span> <span class=o>=</span> <span class=n>spelerX</span><span class=p>,</span> <span class=n>y</span> <span class=o>=</span> <span class=n>spelerY</span><span class=p>,</span> <span class=n>plaatje</span> <span class=o>=</span> <span class=kc>nil</span> <span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1>-- lijst om vijanden in op te slaan</span>
+</span></span><span class=line><span class=cl><span class=n>vijanden</span> <span class=o>=</span> <span class=p>{}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1>-- lijst om kogels in op te slaan</span>
+</span></span><span class=line><span class=cl><span class=n>kogels</span> <span class=o>=</span> <span class=p>{}</span></span></span></code></pre></td></tr></table></div></div><p>Het plaatje van de kogel moet worden geladen:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- laad het plaatje van de vijand</span>
+</span></span><span class=line><span class=cl><span class=n>vijandPlaatje</span> <span class=o>=</span> <span class=n>love.graphics</span><span class=p>.</span><span class=n>newImage</span><span class=p>(</span><span class=s1>&#39;plaatjes/vijandsVliegtuig.png&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1>-- laad het plaatje van de kogel</span>
+</span></span><span class=line><span class=cl><span class=n>kogelPlaatje</span> <span class=o>=</span> <span class=n>love.graphics</span><span class=p>.</span><span class=n>newImage</span><span class=p>(</span><span class=s1>&#39;plaatjes/kogel.png&#39;</span><span class=p>)</span></span></span></code></pre></td></tr></table></div></div><p>En het plaatje moet worden getekend, dat doe je in de <code>love.draw(dt)</code> functie:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- teken de kogels in de lijst</span>
+</span></span><span class=line><span class=cl><span class=n>tekenKogels</span><span class=p>(</span><span class=n>kogels</span><span class=p>)</span></span></span></code></pre></td></tr></table></div></div><p>In tegenstelling tot de vijanden, worden nieuwe kogels alleen aangemaakt als de speler de spatiebalk indrukt.
+In de <code>love.update(dt)</code> functie voeg je het volgende toe:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=kr>if</span> <span class=n>spelIsAfgelopen</span> <span class=o>==</span> <span class=kc>false</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=c1>-- als de spatiebalk wordt ingedrukt</span>
+</span></span><span class=line><span class=cl>	<span class=kr>if</span> <span class=n>love.keyboard</span><span class=p>.</span><span class=n>isDown</span><span class=p>(</span><span class=s1>&#39;space&#39;</span><span class=p>)</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	  <span class=c1>-- schiet dan</span>
+</span></span><span class=line><span class=cl>	  <span class=n>maakNieuweKogel</span><span class=p>(</span><span class=n>kogels</span><span class=p>,</span> <span class=n>speler</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=kr>end</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=n>maakNieuweVijand</span><span class=p>(</span><span class=n>vijanden</span><span class=p>)</span>  </span></span></code></pre></td></tr></table></div></div><p>Als je de code tot nu toe uitprobeert, krijg je wel kogels te zien, maar die bewegen niet.
 Dit ziet eruit als het plaatje hieronder.</p><p><img src=images/image12.png alt="scherm met vijandelijke vliegtuigen en kogels"></p><p>Aan de <code>love.update(dt)</code> functie moet extra code worden toegevoegd om de kogels te laten bewegen.
 Elke kogel in de lijst laten we telkens vier stappen omhoog gaan.
-Als een kogel uit beeld verdwijnt, halen we de kogel ook uit de lijst:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">12
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">13
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">14
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">15
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">16
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">17
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">18
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">19
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">20
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">21
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#cf222e>if</span> spelIsAfgelopen <span style=color:#0550ae>==</span> <span style=color:#cf222e>false</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>	<span style=color:#57606a>-- als de spatiebalk wordt ingedrukt</span>
-</span></span><span style=display:flex><span>	<span style=color:#cf222e>if</span> love.keyboard<span style=color:#1f2328>.</span>isDown<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;space&#39;</span><span style=color:#1f2328>)</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>		<span style=color:#57606a>-- schiet dan</span>
-</span></span><span style=display:flex><span>		maakNieuweKogel<span style=color:#1f2328>(</span>kogels<span style=color:#1f2328>,</span> speler<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>	<span style=color:#cf222e>end</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	<span style=color:#57606a>-- voor elke kogel in de lijst</span>
-</span></span><span style=display:flex><span>	<span style=color:#cf222e>for</span> index<span style=color:#1f2328>,</span> kogel <span style=color:#cf222e>in</span> ipairs<span style=color:#1f2328>(</span>kogels<span style=color:#1f2328>)</span> <span style=color:#cf222e>do</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>		<span style=color:#57606a>-- beweeg de kogel naar boven</span>
-</span></span><span style=display:flex><span>		kogel.y <span style=color:#0550ae>=</span> kogel.y <span style=color:#0550ae>-</span> <span style=color:#1f2328>(</span><span style=color:#0550ae>2</span> <span style=color:#0550ae>*</span> stapGrootte<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>		<span style=color:#57606a>-- als de kogel de bovenrand heeft bereikt</span>
-</span></span><span style=display:flex><span>		<span style=color:#cf222e>if</span> kogel.y <span style=color:#0550ae>&lt;</span> <span style=color:#0550ae>-</span><span style=color:#0550ae>20</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>			<span style=color:#57606a>-- verwijder het uit de lijst</span>
-</span></span><span style=display:flex><span>			table.remove<span style=color:#1f2328>(</span>kogels<span style=color:#1f2328>,</span> index<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>		<span style=color:#cf222e>end</span>
-</span></span><span style=display:flex><span>	<span style=color:#cf222e>end</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	maakNieuweVijand<span style=color:#1f2328>(</span>vijanden<span style=color:#1f2328>)</span>  </span></span></code></pre></td></tr></table></div></div><p>Dat ziet er beter uit!</p><p><img src=images/image15.png alt="scherm met vijandelijke vliegtuigen en bewegende kogels"></p><h3 id=stap-8-raken-en-scoren>Stap 8: raken en scoren</h3><p>De vijanden vliegen, je kunt je vliegtuig besturen en je kan schieten.
+Als een kogel uit beeld verdwijnt, halen we de kogel ook uit de lijst:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=lnt>17
+</span><span class=lnt>18
+</span><span class=lnt>19
+</span><span class=lnt>20
+</span><span class=lnt>21
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=kr>if</span> <span class=n>spelIsAfgelopen</span> <span class=o>==</span> <span class=kc>false</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>	<span class=c1>-- als de spatiebalk wordt ingedrukt</span>
+</span></span><span class=line><span class=cl>	<span class=kr>if</span> <span class=n>love.keyboard</span><span class=p>.</span><span class=n>isDown</span><span class=p>(</span><span class=s1>&#39;space&#39;</span><span class=p>)</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>		<span class=c1>-- schiet dan</span>
+</span></span><span class=line><span class=cl>		<span class=n>maakNieuweKogel</span><span class=p>(</span><span class=n>kogels</span><span class=p>,</span> <span class=n>speler</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>	<span class=kr>end</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=c1>-- voor elke kogel in de lijst</span>
+</span></span><span class=line><span class=cl>	<span class=kr>for</span> <span class=n>index</span><span class=p>,</span> <span class=n>kogel</span> <span class=kr>in</span> <span class=n>ipairs</span><span class=p>(</span><span class=n>kogels</span><span class=p>)</span> <span class=kr>do</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>		<span class=c1>-- beweeg de kogel naar boven</span>
+</span></span><span class=line><span class=cl>		<span class=n>kogel.y</span> <span class=o>=</span> <span class=n>kogel.y</span> <span class=o>-</span> <span class=p>(</span><span class=mi>2</span> <span class=o>*</span> <span class=n>stapGrootte</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>		<span class=c1>-- als de kogel de bovenrand heeft bereikt</span>
+</span></span><span class=line><span class=cl>		<span class=kr>if</span> <span class=n>kogel.y</span> <span class=o>&lt;</span> <span class=o>-</span><span class=mi>20</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>			<span class=c1>-- verwijder het uit de lijst</span>
+</span></span><span class=line><span class=cl>			<span class=n>table.remove</span><span class=p>(</span><span class=n>kogels</span><span class=p>,</span> <span class=n>index</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>		<span class=kr>end</span>
+</span></span><span class=line><span class=cl>	<span class=kr>end</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=n>maakNieuweVijand</span><span class=p>(</span><span class=n>vijanden</span><span class=p>)</span>  </span></span></code></pre></td></tr></table></div></div><p>Dat ziet er beter uit!</p><p><img src=images/image15.png alt="scherm met vijandelijke vliegtuigen en bewegende kogels"></p><h3 id=stap-8-raken-en-scoren>Stap 8: raken en scoren</h3><p>De vijanden vliegen, je kunt je vliegtuig besturen en je kan schieten.
 Maar je schoten raken nog niets en de
 vijanden vliegen door. Daar gaan we in deze stap wat aan doen.</p><p>Functie <code>kogelHeeftVijandGeraakt()</code> laat ons weten of een kogel een vijand geraakt heeft.
-Ook verwijdert deze functie de geraakte vijand en de kogel:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">7
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- als de kogel een vijand geraakt heeft</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>if</span> kogelHeeftVijandGeraakt<span style=color:#1f2328>()</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>  <span style=color:#57606a>-- heb je een punt gescoord</span>
-</span></span><span style=display:flex><span>  score <span style=color:#0550ae>=</span> score <span style=color:#0550ae>+</span> <span style=color:#0550ae>1</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>Voeg bovenstaande code toe aan <code>love.update(dt)</code>. Om de score in op te slaan, moet je ook nog een variabele
-aanmaken boven aan het bestand:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span>score <span style=color:#0550ae>=</span> <span style=color:#0550ae>0</span></span></span></code></pre></td></tr></table></div></div><p>In Scratch ziet het er zo uit:</p><div class=scratch>maak [score v] (0)
+Ook verwijdert deze functie de geraakte vijand en de kogel:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- als de kogel een vijand geraakt heeft</span>
+</span></span><span class=line><span class=cl><span class=kr>if</span> <span class=n>kogelHeeftVijandGeraakt</span><span class=p>()</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=c1>-- heb je een punt gescoord</span>
+</span></span><span class=line><span class=cl>  <span class=n>score</span> <span class=o>=</span> <span class=n>score</span> <span class=o>+</span> <span class=mi>1</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>Voeg bovenstaande code toe aan <code>love.update(dt)</code>. Om de score in op te slaan, moet je ook nog een variabele
+aanmaken boven aan het bestand:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=n>score</span> <span class=o>=</span> <span class=mi>0</span></span></span></code></pre></td></tr></table></div></div><p>In Scratch ziet het er zo uit:</p><div class=scratch>maak [score v] (0)
 als &lt;raak ik [Kogel v]?> dan
 verander [score v] met (1)
 end</div><p>We willen natuurlijk de score kunnen zien.
-Voeg daarvoor in <code>love.draw(dt)</code> het volgende toe:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- zet de tekstkleur op wit</span>
-</span></span><span style=display:flex><span>love.graphics<span style=color:#1f2328>.</span>setColor<span style=color:#1f2328>(</span><span style=color:#0550ae>255</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>255</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>255</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a>-- en druk de score af</span>
-</span></span><span style=display:flex><span>love.graphics<span style=color:#1f2328>.</span>print<span style=color:#1f2328>(</span><span style=color:#0a3069>&#34;SCORE: &#34;</span> <span style=color:#0550ae>..</span> tostring<span style=color:#1f2328>(</span>score<span style=color:#1f2328>),</span> <span style=color:#0550ae>400</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>10</span><span style=color:#1f2328>)</span></span></span></code></pre></td></tr></table></div></div><h3 id=stap-9-opnieuw-starten>Stap 9: opnieuw starten</h3><p>Mocht je een vijand aanraken, dan is het spel afgelopen, maar dan wil je natuurlijk wel opnieuw kunnen beginnen.
-Daarvoor gaan we code toevoegen aan <code>love.update(dt)</code>:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-lua data-lang=lua><span style=display:flex><span><span style=color:#57606a>-- als de o van opnieuw wordt ingedrukt</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>if</span> love.keyboard<span style=color:#1f2328>.</span>isDown<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;o&#39;</span><span style=color:#1f2328>)</span> <span style=color:#cf222e>then</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>	<span style=color:#57606a>-- wordt het spel opnieuw gestart</span>
-</span></span><span style=display:flex><span>	kogels <span style=color:#0550ae>=</span> <span style=color:#1f2328>{}</span>
-</span></span><span style=display:flex><span>	vijanden <span style=color:#0550ae>=</span> <span style=color:#1f2328>{}</span>
-</span></span><span style=display:flex><span>	score <span style=color:#0550ae>=</span> <span style=color:#0550ae>0</span>
-</span></span><span style=display:flex><span>	spelIsAfgelopen <span style=color:#0550ae>=</span> <span style=color:#cf222e>false</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>end</span></span></span></code></pre></td></tr></table></div></div><p>Als je op de toets <code>o</code> drukt begint je spel opnieuw. Het spel is nu klaar!</p><h3 id=voorbereide-functies>Voorbereide functies</h3><p>Bij het maken van het spelletje heb je gebruik gemaakt van een aantal voorbereide functies. Als je je nu afvraagt hoe
+Voeg daarvoor in <code>love.draw(dt)</code> het volgende toe:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- zet de tekstkleur op wit</span>
+</span></span><span class=line><span class=cl><span class=n>love.graphics</span><span class=p>.</span><span class=n>setColor</span><span class=p>(</span><span class=mi>255</span><span class=p>,</span> <span class=mi>255</span><span class=p>,</span> <span class=mi>255</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1>-- en druk de score af</span>
+</span></span><span class=line><span class=cl><span class=n>love.graphics</span><span class=p>.</span><span class=n>print</span><span class=p>(</span><span class=s2>&#34;SCORE: &#34;</span> <span class=o>..</span> <span class=n>tostring</span><span class=p>(</span><span class=n>score</span><span class=p>),</span> <span class=mi>400</span><span class=p>,</span> <span class=mi>10</span><span class=p>)</span></span></span></code></pre></td></tr></table></div></div><h3 id=stap-9-opnieuw-starten>Stap 9: opnieuw starten</h3><p>Mocht je een vijand aanraken, dan is het spel afgelopen, maar dan wil je natuurlijk wel opnieuw kunnen beginnen.
+Daarvoor gaan we code toevoegen aan <code>love.update(dt)</code>:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-lua data-lang=lua><span class=line><span class=cl><span class=c1>-- als de o van opnieuw wordt ingedrukt</span>
+</span></span><span class=line><span class=cl><span class=kr>if</span> <span class=n>love.keyboard</span><span class=p>.</span><span class=n>isDown</span><span class=p>(</span><span class=s1>&#39;o&#39;</span><span class=p>)</span> <span class=kr>then</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>	<span class=c1>-- wordt het spel opnieuw gestart</span>
+</span></span><span class=line><span class=cl>	<span class=n>kogels</span> <span class=o>=</span> <span class=p>{}</span>
+</span></span><span class=line><span class=cl>	<span class=n>vijanden</span> <span class=o>=</span> <span class=p>{}</span>
+</span></span><span class=line><span class=cl>	<span class=n>score</span> <span class=o>=</span> <span class=mi>0</span>
+</span></span><span class=line><span class=cl>	<span class=n>spelIsAfgelopen</span> <span class=o>=</span> <span class=kc>false</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=kr>end</span></span></span></code></pre></td></tr></table></div></div><p>Als je op de toets <code>o</code> drukt begint je spel opnieuw. Het spel is nu klaar!</p><h3 id=voorbereide-functies>Voorbereide functies</h3><p>Bij het maken van het spelletje heb je gebruik gemaakt van een aantal voorbereide functies. Als je je nu afvraagt hoe
 die functies zijn gemaakt, dan kun je eens kijken in het bestand <a href=src/functies.lua>functies.lua</a>.</p><h3 id=voorbeeld-code>Voorbeeld code</h3><p>Mocht je nu ook nog een voorbeeld van de volledige code willen bekijken, dan kan je eens kijken in
 <a href=src/voorbeeld.lua>voorbeeld.lua</a>.</p><h2 id=conclusie>Conclusie</h2><p>Het spelletje is af en je hebt geleerd hoe je een 2D shooter kunt maken met Löve.</p><h2 id=vervolg>Vervolg</h2><p>Als je meer wilt maken met Löve, dan zijn er meerdere instructies (in het Engels: tutorials) op het internet te vinden.
 Helaas zijn die wel vrijwel allemaal Engelstalig.</p><p>Een overzicht vind je op site van Löve zelf: <a href=https://love2d.org/wiki/Category:Tutorials>https://love2d.org/wiki/Category:Tutorials</a>.</p><div class=section id=licentie><h1>Licentie</h1><p>Deze instructies worden, net als alle andere instructies van CoderDojo Nijmegen,

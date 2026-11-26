@@ -1,7 +1,7 @@
-<!doctype html><html lang=nl-nl><head><title>Python - Turtle</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=mobile-web-app-capable content="yes"><link rel=stylesheet href=/css/style.min.e98c9f5429a1f95e53e217907ac972ceeee75ca00375c71a67be0d052fb982a6.css><link rel=icon href=/imgs/icon-512x512.png><meta property="og:title" content="CoderDojo Nijmegen - Python - Turtle"><meta property="og:type" content="website"><meta property="og:image" content="https://coderdojo-nijmegen.nl/imgs/logo_coderdojo_nijmegen-zwart.png"><meta property="og:url" content="https://coderdojo-nijmegen.nl/instructies/python-turtle/"><meta property="og:description" content="Deze keer gaan we tekenen met Python Turtle."></head><body><header class=teal-background><menu><span class=menu-toggle id=js-menu-toggle><i></i>
-<i></i>
-<i></i>
-</span><logo><a href=/><img src=/imgs/logo_coderdojo_nijmegen.png alt="logo CoderDojo"></a></logo><ul id=js-menu class=menu><li><a href=/nieuws/>nieuws</a></li><li><a href=/dojos/>dojos</a></li><li><a href=/instructies/>instructies</a></li><li><a href=/onderwerpen/>onderwerpen</a></li><li><a href=/meehelpen/>meehelpen</a></li><li><a href=/team/>team</a></li><li><a href=/stichting/>stichting</a></li><li><a href=/zoeken/>zoeken</a></li></ul></menu></header><main><breadcrumbs><ul><li><a href=/>home</a></li><li>/ <a href=/instructies>instructies</a></li><li>/ <a href=/instructies/python-turtle>python-turtle</a></li></ul></breadcrumbs><h1>Python - Turtle</h1><article class="instructie met-toc"><aside class=toc><header><h2>Inhoud</h2></header><nav id=TableOfContents><ul><li><a href=#commandos>Commando&rsquo;s</a><ul><li><a href=#python-interpreter>Python Interpreter</a></li><li><a href=#tekenen>Tekenen</a></li><li><a href=#dikkere-lijnen>Dikkere lijnen</a></li><li><a href=#draaien>Draaien</a></li><li><a href=#kleur>Kleur</a></li><li><a href=#opnieuw-beginnen>Opnieuw beginnen</a></li></ul></li><li><a href=#opdrachten>Opdrachten</a><ul><li><a href=#opdracht-1-a>Opdracht 1-A</a></li><li><a href=#opdracht-1-b>Opdracht 1-B</a></li><li><a href=#opdracht-1-c>Opdracht 1-C</a></li></ul></li><li><a href=#kleuren-overzicht>Kleuren overzicht</a></li></ul><ul><li><a href=#variabelen-en-loops>Variabelen en loops</a><ul><li><a href=#variabelen>Variabelen</a></li><li><a href=#herhaling>Herhaling</a></li></ul></li><li><a href=#figuren-tekenen>Figuren tekenen</a><ul><li><a href=#veelhoek>Veelhoek</a></li><li><a href=#ster>Ster</a></li></ul></li><li><a href=#opdrachten-1>Opdrachten</a><ul><li><a href=#opdracht-2-a>Opdracht 2-A</a></li><li><a href=#opdracht-2-b>Opdracht 2-B</a></li><li><a href=#opdracht-2-c>Opdracht 2-C</a></li></ul></li></ul><ul><li><a href=#meer-turtle-commandos>Meer turtle commando&rsquo;s</a><ul><li><a href=#veelhoeken-functie>Veelhoeken functie</a></li><li><a href=#vormen-en-stempels>Vormen en stempels</a></li><li><a href=#turtle-posities>Turtle posities</a></li><li><a href=#turtle-draaien>Turtle draaien</a></li><li><a href=#inkleuren>Inkleuren</a></li><li><a href=#tekst-en-turtle-verbergen>Tekst en turtle verbergen</a></li></ul></li><li><a href=#opdrachten-2>Opdrachten</a><ul><li><a href=#opdracht-3-a>Opdracht 3-A</a></li><li><a href=#opdracht-3-b>Opdracht 3-B</a></li><li><a href=#opdracht-3-c>Opdracht 3-C</a></li></ul></li><li><a href=#antwoorden>Antwoorden</a></li></ul></nav></aside><div class=instructie-inhoud><p>Deze keer gaan we tekenen met Python Turtle.</p><h1 id=turtle-introductie>Turtle introductie</h1><h2 id=commandos>Commando&rsquo;s</h2><h3 id=python-interpreter>Python Interpreter</h3><p>Start Thonny.</p><p>Type onderin (je hoeft de &#187;> niet te typen):</p><pre><code>&gt;&gt;&gt; from turtle import *
+<!doctype html><html lang=nl-nl><head><meta charset=utf-8><title>Python - Turtle</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=mobile-web-app-capable content="yes"><link rel=stylesheet href=/css/style.min.fea81a17112866565c89fa3c48a7b21eac113bedc36050ec436f3e995bdfbc00.css><link rel=icon href=/imgs/icon-512x512.png><meta property="og:title" content="CoderDojo Nijmegen - Python - Turtle"><meta property="og:type" content="website"><meta property="og:image" content="https://coderdojo-nijmegen.nl/imgs/logo_coderdojo_nijmegen-zwart.png"><meta property="og:url" content="https://coderdojo-nijmegen.nl/instructies/python-turtle/"><meta property="og:description" content="Deze keer gaan we tekenen met Python Turtle."></head><body><a class=skip-link href=#main-content>Ga naar de inhoud</a><header class=teal-background><nav aria-label=Hoofdnavigatie><button class=menu-toggle id=js-menu-toggle type=button aria-label=Menu aria-expanded=false aria-controls=js-menu hidden>
+<svg width="28" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M2 5h24M2 12h24M2 19h24"/></svg>
+</button>
+<logo><a href=/><img src=/imgs/logo_coderdojo_nijmegen.png alt="logo CoderDojo"></a></logo><ul id=js-menu class=menu><li><a href=/nieuws/>nieuws</a></li><li><a href=/dojos/>dojos</a></li><li><a href=/instructies/>instructies</a></li><li><a href=/onderwerpen/>onderwerpen</a></li><li><a href=/meehelpen/>meehelpen</a></li><li><a href=/team/>team</a></li><li><a href=/stichting/>stichting</a></li><li><a href=/zoeken/>zoeken</a></li></ul></nav></header><main id=main-content tabindex=-1><breadcrumbs><ul><li><a href=/>home</a></li><li>/ <a href=/instructies>instructies</a></li><li>/ <a href=/instructies/python-turtle>python-turtle</a></li></ul></breadcrumbs><h1>Python - Turtle</h1><article class="instructie met-toc"><aside class=toc><header><h2>Inhoud</h2></header><nav id=TableOfContents><ul><li><a href=#commandos>Commando&rsquo;s</a><ul><li><a href=#python-interpreter>Python Interpreter</a></li><li><a href=#tekenen>Tekenen</a></li><li><a href=#dikkere-lijnen>Dikkere lijnen</a></li><li><a href=#draaien>Draaien</a></li><li><a href=#kleur>Kleur</a></li><li><a href=#opnieuw-beginnen>Opnieuw beginnen</a></li></ul></li><li><a href=#opdrachten>Opdrachten</a><ul><li><a href=#opdracht-1-a>Opdracht 1-A</a></li><li><a href=#opdracht-1-b>Opdracht 1-B</a></li><li><a href=#opdracht-1-c>Opdracht 1-C</a></li></ul></li><li><a href=#kleuren-overzicht>Kleuren overzicht</a></li></ul><ul><li><a href=#variabelen-en-loops>Variabelen en loops</a><ul><li><a href=#variabelen>Variabelen</a></li><li><a href=#herhaling>Herhaling</a></li></ul></li><li><a href=#figuren-tekenen>Figuren tekenen</a><ul><li><a href=#veelhoek>Veelhoek</a></li><li><a href=#ster>Ster</a></li></ul></li><li><a href=#opdrachten-1>Opdrachten</a><ul><li><a href=#opdracht-2-a>Opdracht 2-A</a></li><li><a href=#opdracht-2-b>Opdracht 2-B</a></li><li><a href=#opdracht-2-c>Opdracht 2-C</a></li></ul></li></ul><ul><li><a href=#meer-turtle-commandos>Meer turtle commando&rsquo;s</a><ul><li><a href=#veelhoeken-functie>Veelhoeken functie</a></li><li><a href=#vormen-en-stempels>Vormen en stempels</a></li><li><a href=#turtle-posities>Turtle posities</a></li><li><a href=#turtle-draaien>Turtle draaien</a></li><li><a href=#inkleuren>Inkleuren</a></li><li><a href=#tekst-en-turtle-verbergen>Tekst en turtle verbergen</a></li></ul></li><li><a href=#opdrachten-2>Opdrachten</a><ul><li><a href=#opdracht-3-a>Opdracht 3-A</a></li><li><a href=#opdracht-3-b>Opdracht 3-B</a></li><li><a href=#opdracht-3-c>Opdracht 3-C</a></li></ul></li><li><a href=#antwoorden>Antwoorden</a></li></ul></nav></aside><div class=instructie-inhoud><p>Deze keer gaan we tekenen met Python Turtle.</p><h1 id=turtle-introductie>Turtle introductie</h1><h2 id=commandos>Commando&rsquo;s</h2><h3 id=python-interpreter>Python Interpreter</h3><p>Start Thonny.</p><p>Type onderin (je hoeft de &#187;> niet te typen):</p><pre><code>&gt;&gt;&gt; from turtle import *
 </code></pre><p>Hiermee geef je Python de opdracht om de turtle te gebruiken.</p><h3 id=tekenen>Tekenen</h3><p>Je turtle kan voor je tekenen door hem opdrachten te geven. Type het volgende:</p><pre><code>&gt;&gt;&gt; forward(100)
 </code></pre><p>Met dit commando gaat je turtle 100 stapjes vooruit. Als dat nog niet gebeurd
 was, moet nu een scherm zijn geopend, waarin je de de turtle en een lijn kan
@@ -212,707 +212,707 @@ commando&rsquo;s ken je nog niet? Snap je waar ze voor bedoeld zijn?</p><pre><co
 &gt;&gt;&gt; hideturtle()
 </code></pre><p><em>Tip:</em> hideturtle() is ook een handig commando bij het stempelen. Om de turtle
 weer te tonen gebruik je showturtle().</p><h2 id=opdrachten-2>Opdrachten</h2><p>Probeer de onderstaande tekeningen na te maken, of bedenk je eigen tekeningen.</p><h3 id=opdracht-3-a>Opdracht 3-A</h3><p><em>Schildpadden in een zandbak</em></p><p><img src=images/o3a.png alt=schildpadjes></p><h3 id=opdracht-3-b>Opdracht 3-B</h3><p><em>Een analoge klok.</em></p><p><img src=images/o3b.png alt="analoge klok"></p><p>Challenge: als je de wijzers een bepaalde stand in wil laten nemen,
-kan je hiervoor de volgende functies gebruiken:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">9
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-python data-lang=python><span style=display:flex><span><span style=color:#cf222e>def</span> <span style=color:#6639ba>uren_naar_hoek</span><span style=color:#1f2328>(</span>uren<span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>    <span style=color:#0a3069>&#34;&#34;&#34;Geeft de hoek voor de wijzer die &#34;uren&#34; aan moet geven. &#34;&#34;&#34;</span>
-</span></span><span style=display:flex><span>    <span style=color:#cf222e>return</span> <span style=color:#0550ae>-</span> <span style=color:#1f2328>(</span>uren <span style=color:#0550ae>/</span> <span style=color:#0550ae>12.0</span><span style=color:#1f2328>)</span> <span style=color:#0550ae>*</span> <span style=color:#0550ae>360</span> <span style=color:#0550ae>+</span> <span style=color:#0550ae>90</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>def</span> <span style=color:#6639ba>minuten_naar_hoek</span><span style=color:#1f2328>(</span>minuten<span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>    <span style=color:#0a3069>&#34;&#34;&#34;Geeft de hoek voor de wijzer die &#34;minuten&#34; aan moet geven. &#34;&#34;&#34;</span>
-</span></span><span style=display:flex><span>    <span style=color:#cf222e>return</span> <span style=color:#0550ae>-</span> <span style=color:#1f2328>(</span>minuten <span style=color:#0550ae>/</span> <span style=color:#0550ae>60.0</span><span style=color:#1f2328>)</span> <span style=color:#0550ae>*</span> <span style=color:#0550ae>360</span> <span style=color:#0550ae>+</span> <span style=color:#0550ae>90</span>
-</span></span><span style=display:flex><span>    </span></span></code></pre></td></tr></table></div></div><p>De hoek kan je vervolgens aan setheading() geven.</p><h3 id=opdracht-3-c>Opdracht 3-C</h3><p><em>Een ruiten drie speelkaart. <sup>Maar: er klopt iets niet helemaal!</sup></em></p><p><img src=images/o3c.png alt="ruiten drie"></p><p>De kaart bevat twee vormen die meerdere keren herhaald worden: de ruit en het getal drie.
+kan je hiervoor de volgende functies gebruiken:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span><span class=lnt>8
+</span><span class=lnt>9
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=k>def</span> <span class=nf>uren_naar_hoek</span><span class=p>(</span><span class=n>uren</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=s2>&#34;&#34;&#34;Geeft de hoek voor de wijzer die &#34;uren&#34; aan moet geven. &#34;&#34;&#34;</span>
+</span></span><span class=line><span class=cl>    <span class=k>return</span> <span class=o>-</span> <span class=p>(</span><span class=n>uren</span> <span class=o>/</span> <span class=mf>12.0</span><span class=p>)</span> <span class=o>*</span> <span class=mi>360</span> <span class=o>+</span> <span class=mi>90</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>def</span> <span class=nf>minuten_naar_hoek</span><span class=p>(</span><span class=n>minuten</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=s2>&#34;&#34;&#34;Geeft de hoek voor de wijzer die &#34;minuten&#34; aan moet geven. &#34;&#34;&#34;</span>
+</span></span><span class=line><span class=cl>    <span class=k>return</span> <span class=o>-</span> <span class=p>(</span><span class=n>minuten</span> <span class=o>/</span> <span class=mf>60.0</span><span class=p>)</span> <span class=o>*</span> <span class=mi>360</span> <span class=o>+</span> <span class=mi>90</span>
+</span></span><span class=line><span class=cl>    </span></span></code></pre></td></tr></table></div></div><p>De hoek kan je vervolgens aan setheading() geven.</p><h3 id=opdracht-3-c>Opdracht 3-C</h3><p><em>Een ruiten drie speelkaart. <sup>Maar: er klopt iets niet helemaal!</sup></em></p><p><img src=images/o3c.png alt="ruiten drie"></p><p>De kaart bevat twee vormen die meerdere keren herhaald worden: de ruit en het getal drie.
 Als je bekend bent met functies, kan het handig zijn om deze hier te gebruiken.
 Daarnaast kan je natuurlijk ook een ruiten een kaart maken,
-als je de circle() functie nog lastig vindt.</p><h2 id=antwoorden>Antwoorden</h2><div class=toggle><div class=toggle_header>Mocht je er niet uitkomen, dan kun je hier klikken voor antwoorden.</div><div style=display:none>Let op: de volgende lijn ontbreekt aan de bovenkant van deze voorbeelduitwerkingen:<div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-python data-lang=python><span style=display:flex><span>    <span style=color:#cf222e>from</span> <span style=color:#24292e>turtle</span> <span style=color:#cf222e>import</span> <span style=color:#0550ae>*</span>
-</span></span><span style=display:flex><span>    </span></span></code></pre></td></tr></table></div></div><h2>Deel 1</h2><h3>Opdracht 1-A</h3><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-python data-lang=python><span style=display:flex><span>    bgcolor<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;black&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;green&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    width<span style=color:#1f2328>(</span><span style=color:#0550ae>5</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span></span></span></code></pre></td></tr></table></div></div><h3>Opdracht 1-B</h3><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">12
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">13
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">14
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">15
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">16
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">17
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">18
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">19
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">20
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">21
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">22
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">23
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">24
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">25
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-python data-lang=python><span style=display:flex><span>    bgcolor<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;black&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;yellow&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    width<span style=color:#1f2328>(</span><span style=color:#0550ae>3</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    left<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>50</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>200</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>200</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>50</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    
-</span></span><span style=display:flex><span>    color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;lightblue&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    width<span style=color:#1f2328>(</span><span style=color:#0550ae>1</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>45</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span></span></span></code></pre></td></tr></table></div></div><h3>Opdracht 1-C</h3><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">12
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">13
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">14
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">15
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">16
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">17
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">18
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">19
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">20
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">21
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-python data-lang=python><span style=display:flex><span>    bgcolor<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;black&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;darkkhaki&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    width<span style=color:#1f2328>(</span><span style=color:#0550ae>5</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>200</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>200</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    
-</span></span><span style=display:flex><span>    color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;red&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    width<span style=color:#1f2328>(</span><span style=color:#0550ae>2</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>45</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    
-</span></span><span style=display:flex><span>    color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;darkkhaki&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>45</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span></span></span></code></pre></td></tr></table></div></div><h2>Deel 2</h2><h3>Opdracht 2-A</h3>Tip: 12 x 150 = 1800, en 1800 / 360 = 5.
-Omdat 1800 deelbaar is door 360, komen de hoeken precies goed uit voor een ster.<div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">7
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-python data-lang=python><span style=display:flex><span>    bgcolor<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;black&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;lightblue&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    width<span style=color:#1f2328>(</span><span style=color:#0550ae>3</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    
-</span></span><span style=display:flex><span>    <span style=color:#cf222e>for</span> i <span style=color:#0550ae>in</span> <span style=color:#6639ba>range</span><span style=color:#1f2328>(</span><span style=color:#0550ae>12</span><span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>        forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>        right<span style=color:#1f2328>(</span><span style=color:#0550ae>150</span><span style=color:#1f2328>)</span></span></span></code></pre></td></tr></table></div></div><h3>Opdracht 2-B</h3><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">8
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-python data-lang=python><span style=display:flex><span>    bgcolor<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;black&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;lightblue&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    width<span style=color:#1f2328>(</span><span style=color:#0550ae>3</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    <span style=color:#cf222e>for</span> i <span style=color:#0550ae>in</span> <span style=color:#6639ba>range</span><span style=color:#1f2328>(</span><span style=color:#0550ae>4</span><span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>        <span style=color:#cf222e>for</span> j <span style=color:#0550ae>in</span> <span style=color:#6639ba>range</span><span style=color:#1f2328>(</span><span style=color:#0550ae>3</span><span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>            forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>            right<span style=color:#1f2328>(</span><span style=color:#0550ae>120</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>        right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span></span></span></code></pre></td></tr></table></div></div><h3>Opdracht 2-C</h3>Tip: In plaats van 360 en 1 kan je ook andere getallen kiezen.
-Zorg dat deze keer elkaar 360 zijn.<div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-python data-lang=python><span style=display:flex><span>    bgcolor<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;black&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;lightblue&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    width<span style=color:#1f2328>(</span><span style=color:#0550ae>3</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    <span style=color:#cf222e>for</span> i <span style=color:#0550ae>in</span> <span style=color:#6639ba>range</span><span style=color:#1f2328>(</span><span style=color:#0550ae>360</span><span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>        forward<span style=color:#1f2328>(</span><span style=color:#0550ae>2</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>        right<span style=color:#1f2328>(</span><span style=color:#0550ae>1</span><span style=color:#1f2328>)</span></span></span></code></pre></td></tr></table></div></div><h2>Deel 3</h2><h3>Opdracht 3-A</h3>In deze voorbeelduitwerking staan 2 stempels.
-Je kan er zelf nog een paar toevoegen als je wil!<div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">12
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">13
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">14
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">15
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">16
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">17
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">18
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">19
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">20
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">21
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">22
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">23
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">24
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-python data-lang=python><span style=display:flex><span>    bgcolor<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;black&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;yellow&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    width<span style=color:#1f2328>(</span><span style=color:#0550ae>5</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    fillcolor<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;lightyellow&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    begin_fill<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>,</span><span style=color:#0550ae>200</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span><span style=color:#0550ae>200</span><span style=color:#1f2328>,</span><span style=color:#0550ae>200</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span><span style=color:#0550ae>200</span><span style=color:#1f2328>,</span><span style=color:#0550ae>0</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>,</span><span style=color:#0550ae>0</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    end_fill<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span><span style=color:#0550ae>50</span><span style=color:#1f2328>,</span><span style=color:#0550ae>50</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    shape<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;turtle&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;green&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    stempel1 <span style=color:#0550ae>=</span> stamp<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span><span style=color:#0550ae>84</span><span style=color:#1f2328>,</span><span style=color:#0550ae>129</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>120</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    shape<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;turtle&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;blue&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    stempel2 <span style=color:#0550ae>=</span> stamp<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    </span></span></code></pre></td></tr></table></div></div><h3>Opdracht 3-B</h3><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">12
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">13
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">14
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">15
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">16
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">17
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">18
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">19
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">20
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">21
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">22
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">23
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">24
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">25
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">26
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">27
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">28
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">29
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">30
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">31
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">32
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">33
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">34
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">35
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">36
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">37
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">38
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">39
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">40
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">41
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">42
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">43
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">44
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">45
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">46
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">47
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">48
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">49
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">50
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">51
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">52
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">53
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">54
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-python data-lang=python><span style=display:flex><span><span style=color:#cf222e>def</span> <span style=color:#6639ba>uren_naar_hoek</span><span style=color:#1f2328>(</span>uren<span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>    <span style=color:#0a3069>&#34;&#34;&#34;Geeft de hoek voor de wijzer die &#34;uren&#34; aan moet geven. &#34;&#34;&#34;</span>
-</span></span><span style=display:flex><span>    <span style=color:#cf222e>return</span> <span style=color:#0550ae>-</span> <span style=color:#1f2328>(</span>uren <span style=color:#0550ae>/</span> <span style=color:#0550ae>12.0</span><span style=color:#1f2328>)</span> <span style=color:#0550ae>*</span> <span style=color:#0550ae>360</span> <span style=color:#0550ae>+</span> <span style=color:#0550ae>90</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>def</span> <span style=color:#6639ba>minuten_naar_hoek</span><span style=color:#1f2328>(</span>minuten<span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>    <span style=color:#0a3069>&#34;&#34;&#34;Geeft de hoek voor de wijzer die &#34;minuten&#34; aan moet geven. &#34;&#34;&#34;</span>
-</span></span><span style=display:flex><span>    <span style=color:#cf222e>return</span> <span style=color:#0550ae>-</span> <span style=color:#1f2328>(</span>minuten <span style=color:#0550ae>/</span> <span style=color:#0550ae>60.0</span><span style=color:#1f2328>)</span> <span style=color:#0550ae>*</span> <span style=color:#0550ae>360</span> <span style=color:#0550ae>+</span> <span style=color:#0550ae>90</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># De radius van de circel voor de klok.</span>
-</span></span><span style=display:flex><span>radius <span style=color:#0550ae>=</span> <span style=color:#0550ae>100</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># Voer hier de beoogde tijd in. Je kan de hoeken natuurlijk ook op gevoel kiezen! </span>
-</span></span><span style=display:flex><span>minuten <span style=color:#0550ae>=</span> <span style=color:#0550ae>45</span>  <span style=color:#57606a># 45 / 60</span>
-</span></span><span style=display:flex><span>uren    <span style=color:#0550ae>=</span> <span style=color:#0550ae>12</span>  <span style=color:#57606a># 12 / 12</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># Maak de omgeving in orde.</span>
-</span></span><span style=display:flex><span>speed<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;fastest&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>bgcolor<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;white&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;black&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># Start met het tekenen van een circel en een twaalfhoek.</span>
-</span></span><span style=display:flex><span>width<span style=color:#1f2328>(</span><span style=color:#0550ae>5</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>setpos<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>-</span>radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>circle<span style=color:#1f2328>(</span>radius<span style=color:#1f2328>,</span> <span style=color:#0550ae>360</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>360</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>circle<span style=color:#1f2328>(</span>radius<span style=color:#1f2328>,</span> <span style=color:#0550ae>360</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>12</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># Vervolgens tekenen we de kleine wijzer, op basis van &#34;uren&#34;.</span>
-</span></span><span style=display:flex><span>setpos<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>0</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>setheading<span style=color:#1f2328>(</span>minuten_naar_hoek<span style=color:#1f2328>(</span>minuten<span style=color:#1f2328>))</span>
-</span></span><span style=display:flex><span>pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>forward<span style=color:#1f2328>(</span><span style=color:#0550ae>.8</span> <span style=color:#0550ae>*</span> radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>stempel0 <span style=color:#0550ae>=</span> stamp<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># De grote wijzer tekenen we op een soortgelijke manier.</span>
-</span></span><span style=display:flex><span>setpos<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>0</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>setheading<span style=color:#1f2328>(</span>uren_naar_hoek<span style=color:#1f2328>(</span>uren<span style=color:#1f2328>))</span>
-</span></span><span style=display:flex><span>pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>forward<span style=color:#1f2328>(</span><span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>stempel1 <span style=color:#0550ae>=</span> stamp<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># Challenges:</span>
-</span></span><span style=display:flex><span><span style=color:#57606a># - voeg een secondewijzer toe;</span>
-</span></span><span style=display:flex><span><span style=color:#57606a># - voeg (enkele) getallen toe;</span>
-</span></span><span style=display:flex><span><span style=color:#57606a># - voeg streepjes voor uren aan de buitenrand toe.</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>done<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    </span></span></code></pre></td></tr></table></div></div><h3>Opdracht 3-C</h3><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">12
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">13
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">14
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">15
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">16
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">17
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">18
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">19
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">20
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">21
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">22
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">23
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">24
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">25
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">26
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">27
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">28
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">29
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">30
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">31
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">32
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">33
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">34
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">35
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">36
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">37
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">38
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">39
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">40
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">41
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">42
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">43
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">44
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">45
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">46
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">47
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">48
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">49
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">50
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">51
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">52
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">53
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">54
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">55
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">56
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">57
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">58
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">59
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">60
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">61
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">62
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">63
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">64
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">65
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">66
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">67
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">68
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">69
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">70
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">71
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">72
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">73
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">74
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">75
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">76
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">77
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">78
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">79
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">80
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">81
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">82
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">83
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-python data-lang=python><span style=display:flex><span>speed<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;fastest&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>def</span> <span style=color:#6639ba>teken_ruit</span><span style=color:#1f2328>(</span>midden_x<span style=color:#1f2328>,</span> midden_y<span style=color:#1f2328>,</span> radius<span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>    <span style=color:#0a3069>&#34;&#34;&#34;Teken een ruit met radius: radius. &#34;&#34;&#34;</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x<span style=color:#1f2328>,</span> midden_y<span style=color:#0550ae>-</span>radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setheading<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    begin_fill<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    circle<span style=color:#1f2328>(</span>radius<span style=color:#1f2328>,</span> <span style=color:#0550ae>360</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>4</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    end_fill<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>def</span> <span style=color:#6639ba>teken_drie</span><span style=color:#1f2328>(</span>midden_x<span style=color:#1f2328>,</span> midden_y<span style=color:#1f2328>,</span> radius<span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>    <span style=color:#0a3069>&#34;&#34;&#34;
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    Teken een drie met hoogte: 2 * diameter, breedte: diameter.
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    Van belang: circle draait linksom.
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    &#34;&#34;&#34;</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x<span style=color:#1f2328>,</span> midden_y<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setheading<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    circle<span style=color:#1f2328>(</span>radius<span style=color:#1f2328>,</span> <span style=color:#0550ae>270</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x<span style=color:#0550ae>-</span>radius<span style=color:#1f2328>,</span> midden_y<span style=color:#0550ae>-</span>radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setheading<span style=color:#1f2328>(</span><span style=color:#0550ae>270</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    circle<span style=color:#1f2328>(</span>radius<span style=color:#1f2328>,</span> <span style=color:#0550ae>270</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># De hoogte en breedte van de kaart.</span>
-</span></span><span style=display:flex><span>hoogte <span style=color:#0550ae>=</span> <span style=color:#0550ae>400</span>
-</span></span><span style=display:flex><span>breedte <span style=color:#0550ae>=</span> <span style=color:#0550ae>250</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># De radius van de ruiten op de kaart.</span>
-</span></span><span style=display:flex><span>ruit_radius_groot <span style=color:#0550ae>=</span> <span style=color:#0550ae>40</span>
-</span></span><span style=display:flex><span>ruit_radius_klein <span style=color:#0550ae>=</span> <span style=color:#0550ae>10</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># De radius van de circels van de drie op de kaart.</span>
-</span></span><span style=display:flex><span>drie_radius <span style=color:#0550ae>=</span> <span style=color:#0550ae>10</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># Teken de omtrek van de kaart.</span>
-</span></span><span style=display:flex><span>penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>setpos<span style=color:#1f2328>(</span><span style=color:#0550ae>-</span><span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> breedte<span style=color:#1f2328>,</span> <span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> hoogte<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>for</span> i <span style=color:#0550ae>in</span> <span style=color:#6639ba>range</span><span style=color:#1f2328>(</span><span style=color:#0550ae>2</span><span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span>breedte<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span>hoogte<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># Vanaf hier kleuren we alles rood.</span>
-</span></span><span style=display:flex><span>color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;red&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>fillcolor<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;red&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># De ruit in het midden:</span>
-</span></span><span style=display:flex><span>teken_ruit<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> ruit_radius_groot<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span><span style=color:#57606a># De ruit aan de bovenkant, op een afstand van 20 van de ruit in het midden:</span>
-</span></span><span style=display:flex><span>teken_ruit<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>,</span>  <span style=color:#0550ae>2</span> <span style=color:#0550ae>*</span> ruit_radius_groot <span style=color:#0550ae>+</span> <span style=color:#0550ae>20</span><span style=color:#1f2328>,</span> ruit_radius_groot<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span><span style=color:#57606a># De ruit aan de onderkant, op een afstand van 20 van de ruit in het midden:</span>
-</span></span><span style=display:flex><span>teken_ruit<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>-</span><span style=color:#0550ae>2</span> <span style=color:#0550ae>*</span> ruit_radius_groot <span style=color:#0550ae>-</span> <span style=color:#0550ae>20</span><span style=color:#1f2328>,</span> ruit_radius_groot<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># Het getal drie in de hoek linksboven.</span>
-</span></span><span style=display:flex><span><span style=color:#57606a># De afstanden tot de omtrek kan je eventueel nog op &#39;drie_radius&#39; afstemmen.</span>
-</span></span><span style=display:flex><span>width<span style=color:#1f2328>(</span><span style=color:#0550ae>5</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>teken_drie<span style=color:#1f2328>(</span><span style=color:#0550ae>-</span><span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> breedte <span style=color:#0550ae>+</span> <span style=color:#0550ae>15</span><span style=color:#1f2328>,</span>  <span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> hoogte <span style=color:#0550ae>-</span> <span style=color:#0550ae>25</span><span style=color:#1f2328>,</span> drie_radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>teken_drie<span style=color:#1f2328>(</span> <span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> breedte <span style=color:#0550ae>-</span> <span style=color:#0550ae>15</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>-</span><span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> hoogte <span style=color:#0550ae>+</span> <span style=color:#0550ae>25</span><span style=color:#1f2328>,</span> drie_radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># Extra: de kleine ruiten onder- en boven de getallen:</span>
-</span></span><span style=display:flex><span>teken_ruit<span style=color:#1f2328>(</span><span style=color:#0550ae>-</span><span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> breedte <span style=color:#0550ae>+</span> <span style=color:#0550ae>15</span><span style=color:#1f2328>,</span>  <span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> hoogte <span style=color:#0550ae>-</span> <span style=color:#0550ae>65</span><span style=color:#1f2328>,</span> ruit_radius_klein<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>teken_ruit<span style=color:#1f2328>(</span> <span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> breedte <span style=color:#0550ae>-</span> <span style=color:#0550ae>15</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>-</span><span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> hoogte <span style=color:#0550ae>+</span> <span style=color:#0550ae>65</span><span style=color:#1f2328>,</span> ruit_radius_klein<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>setpos<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>0</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>done<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    </span></span></code></pre></td></tr></table></div></div><h3>Extra: getallen 0, 1, 2, 3, 4 tekenen.</h3><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">  1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">  2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">  3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">  4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">  5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">  6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">  7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">  8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">  9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 11
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 12
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 13
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 14
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 15
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 16
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 17
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 18
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 19
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 20
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 21
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 22
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 23
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 24
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 25
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 26
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 27
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 28
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 29
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 30
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 31
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 32
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 33
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 34
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 35
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 36
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 37
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 38
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 39
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 40
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 41
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 42
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 43
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 44
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 45
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 46
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 47
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 48
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 49
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 50
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 51
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 52
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 53
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 54
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 55
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 56
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 57
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 58
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 59
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 60
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 61
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 62
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 63
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 64
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 65
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 66
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 67
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 68
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 69
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 70
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 71
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 72
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 73
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 74
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 75
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 76
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 77
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 78
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 79
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 80
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 81
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 82
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 83
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 84
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 85
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 86
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 87
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 88
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 89
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 90
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 91
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 92
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 93
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 94
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 95
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 96
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 97
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 98
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 99
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">100
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">101
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">102
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">103
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-python data-lang=python><span style=display:flex><span>speed<span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;fastest&#39;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>def</span> <span style=color:#6639ba>teken_nul</span><span style=color:#1f2328>(</span>midden_x<span style=color:#1f2328>,</span> midden_y<span style=color:#1f2328>,</span> radius<span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>    <span style=color:#0a3069>&#34;&#34;&#34;
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    Teken een nul met hoogte: 2 * diameter, breedte: diameter.
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    &#34;&#34;&#34;</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x <span style=color:#0550ae>+</span> radius<span style=color:#1f2328>,</span> midden_y <span style=color:#0550ae>+</span> radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setheading<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    circle<span style=color:#1f2328>(</span>radius<span style=color:#1f2328>,</span> <span style=color:#0550ae>180</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>2</span> <span style=color:#0550ae>*</span> radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    circle<span style=color:#1f2328>(</span>radius<span style=color:#1f2328>,</span> <span style=color:#0550ae>180</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>2</span> <span style=color:#0550ae>*</span> radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>def</span> <span style=color:#6639ba>teken_een</span><span style=color:#1f2328>(</span>midden_x<span style=color:#1f2328>,</span> midden_y<span style=color:#1f2328>,</span> lengte<span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>    <span style=color:#0a3069>&#34;&#34;&#34;
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    Teken een (simpele) een met hoogte: lengte, breedte: width.
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    &#34;&#34;&#34;</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x<span style=color:#1f2328>,</span> midden_y <span style=color:#0550ae>+</span> <span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> lengte<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setheading<span style=color:#1f2328>(</span><span style=color:#0550ae>270</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span>lengte<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>def</span> <span style=color:#6639ba>teken_twee</span><span style=color:#1f2328>(</span>midden_x<span style=color:#1f2328>,</span> midden_y<span style=color:#1f2328>,</span> radius<span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>    <span style=color:#0a3069>&#34;&#34;&#34;
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    Teken een tween met hoogte: 2 * diameter, breedte: diameter.
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    &#34;&#34;&#34;</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x <span style=color:#0550ae>+</span> radius<span style=color:#1f2328>,</span> midden_y <span style=color:#0550ae>+</span> radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setheading<span style=color:#1f2328>(</span><span style=color:#0550ae>90</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    circle<span style=color:#1f2328>(</span>radius<span style=color:#1f2328>,</span> <span style=color:#0550ae>180</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x <span style=color:#0550ae>+</span> radius<span style=color:#1f2328>,</span> midden_y <span style=color:#0550ae>+</span> radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x <span style=color:#0550ae>-</span> radius<span style=color:#1f2328>,</span> midden_y <span style=color:#0550ae>-</span> <span style=color:#0550ae>2</span> <span style=color:#0550ae>*</span> radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setheading<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>2</span> <span style=color:#0550ae>*</span> radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>def</span> <span style=color:#6639ba>teken_drie</span><span style=color:#1f2328>(</span>midden_x<span style=color:#1f2328>,</span> midden_y<span style=color:#1f2328>,</span> radius<span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>    <span style=color:#0a3069>&#34;&#34;&#34;
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    Teken een drie met hoogte: 2 * diameter, breedte: diameter.
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    Van belang: circle draait linksom.
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    &#34;&#34;&#34;</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x<span style=color:#1f2328>,</span> midden_y<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setheading<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    circle<span style=color:#1f2328>(</span>radius<span style=color:#1f2328>,</span> <span style=color:#0550ae>270</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x<span style=color:#0550ae>-</span>radius<span style=color:#1f2328>,</span> midden_y<span style=color:#0550ae>-</span>radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setheading<span style=color:#1f2328>(</span><span style=color:#0550ae>270</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    circle<span style=color:#1f2328>(</span>radius<span style=color:#1f2328>,</span> <span style=color:#0550ae>270</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>def</span> <span style=color:#6639ba>teken_vier</span><span style=color:#1f2328>(</span>midden_x<span style=color:#1f2328>,</span> midden_y<span style=color:#1f2328>,</span> hoogte<span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>    <span style=color:#0a3069>&#34;&#34;&#34;
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    Teken een vier met hoogte: 2 * diameter, breedte: diameter
-</span></span></span><span style=display:flex><span><span style=color:#0a3069>    &#34;&#34;&#34;</span>
-</span></span><span style=display:flex><span>    breedte <span style=color:#0550ae>=</span> <span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> hoogte
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x <span style=color:#0550ae>+</span> <span style=color:#0550ae>.25</span> <span style=color:#0550ae>*</span> breedte<span style=color:#1f2328>,</span> midden_y <span style=color:#0550ae>-</span> <span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> hoogte<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>    pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x <span style=color:#0550ae>+</span> <span style=color:#0550ae>.25</span> <span style=color:#0550ae>*</span> breedte<span style=color:#1f2328>,</span> midden_y <span style=color:#0550ae>+</span> <span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> hoogte<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x <span style=color:#0550ae>-</span>  <span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> breedte<span style=color:#1f2328>,</span> midden_y<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    setpos<span style=color:#1f2328>(</span>midden_x <span style=color:#0550ae>+</span>  <span style=color:#0550ae>.5</span> <span style=color:#0550ae>*</span> breedte<span style=color:#1f2328>,</span> midden_y<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#57606a># Stel vast hoe groot de getallen moeten worden.</span>
-</span></span><span style=display:flex><span>radius <span style=color:#0550ae>=</span> <span style=color:#0550ae>50</span>
-</span></span><span style=display:flex><span>getal_hoogte <span style=color:#0550ae>=</span> <span style=color:#0550ae>4</span> <span style=color:#0550ae>*</span> radius
-</span></span><span style=display:flex><span>getal_breedte <span style=color:#0550ae>=</span> <span style=color:#0550ae>2</span> <span style=color:#0550ae>*</span> radius
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>teken_nul<span style=color:#1f2328>(</span><span style=color:#0550ae>-</span><span style=color:#0550ae>200</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>teken_een<span style=color:#1f2328>(</span><span style=color:#0550ae>-</span><span style=color:#0550ae>100</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> getal_hoogte<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>teken_twee<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>teken_drie<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> radius<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>teken_vier<span style=color:#1f2328>(</span><span style=color:#0550ae>200</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> getal_hoogte<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>done<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    </span></span></code></pre></td></tr></table></div></div></div></div><div class=section id=licentie><h1>Licentie</h1><p>Deze instructies worden, net als alle andere instructies van CoderDojo Nijmegen,
+als je de circle() functie nog lastig vindt.</p><h2 id=antwoorden>Antwoorden</h2><details class=toggle><summary>Mocht je er niet uitkomen, dan kun je hier klikken voor antwoorden.</summary><div>Let op: de volgende lijn ontbreekt aan de bovenkant van deze voorbeelduitwerkingen:<div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl>    <span class=kn>from</span> <span class=nn>turtle</span> <span class=kn>import</span> <span class=o>*</span>
+</span></span><span class=line><span class=cl>    </span></span></code></pre></td></tr></table></div></div><h2>Deel 1</h2><h3>Opdracht 1-A</h3><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl>    <span class=n>bgcolor</span><span class=p>(</span><span class=s1>&#39;black&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>color</span><span class=p>(</span><span class=s1>&#39;green&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>width</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span></span></span></code></pre></td></tr></table></div></div><h3>Opdracht 1-B</h3><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=lnt>17
+</span><span class=lnt>18
+</span><span class=lnt>19
+</span><span class=lnt>20
+</span><span class=lnt>21
+</span><span class=lnt>22
+</span><span class=lnt>23
+</span><span class=lnt>24
+</span><span class=lnt>25
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl>    <span class=n>bgcolor</span><span class=p>(</span><span class=s1>&#39;black&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>color</span><span class=p>(</span><span class=s1>&#39;yellow&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>width</span><span class=p>(</span><span class=mi>3</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>left</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>50</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>200</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>200</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>50</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    
+</span></span><span class=line><span class=cl>    <span class=n>color</span><span class=p>(</span><span class=s1>&#39;lightblue&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>width</span><span class=p>(</span><span class=mi>1</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>45</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span></span></span></code></pre></td></tr></table></div></div><h3>Opdracht 1-C</h3><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=lnt>17
+</span><span class=lnt>18
+</span><span class=lnt>19
+</span><span class=lnt>20
+</span><span class=lnt>21
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl>    <span class=n>bgcolor</span><span class=p>(</span><span class=s1>&#39;black&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>color</span><span class=p>(</span><span class=s1>&#39;darkkhaki&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>width</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>200</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>200</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    
+</span></span><span class=line><span class=cl>    <span class=n>color</span><span class=p>(</span><span class=s1>&#39;red&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>width</span><span class=p>(</span><span class=mi>2</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>45</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    
+</span></span><span class=line><span class=cl>    <span class=n>color</span><span class=p>(</span><span class=s1>&#39;darkkhaki&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>45</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span></span></span></code></pre></td></tr></table></div></div><h2>Deel 2</h2><h3>Opdracht 2-A</h3>Tip: 12 x 150 = 1800, en 1800 / 360 = 5.
+Omdat 1800 deelbaar is door 360, komen de hoeken precies goed uit voor een ster.<div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl>    <span class=n>bgcolor</span><span class=p>(</span><span class=s1>&#39;black&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>color</span><span class=p>(</span><span class=s1>&#39;lightblue&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>width</span><span class=p>(</span><span class=mi>3</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    
+</span></span><span class=line><span class=cl>    <span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>12</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>        <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>        <span class=n>right</span><span class=p>(</span><span class=mi>150</span><span class=p>)</span></span></span></code></pre></td></tr></table></div></div><h3>Opdracht 2-B</h3><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span><span class=lnt>8
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl>    <span class=n>bgcolor</span><span class=p>(</span><span class=s1>&#39;black&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>color</span><span class=p>(</span><span class=s1>&#39;lightblue&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>width</span><span class=p>(</span><span class=mi>3</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>4</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>        <span class=k>for</span> <span class=n>j</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>3</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>            <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>            <span class=n>right</span><span class=p>(</span><span class=mi>120</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>        <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span></span></span></code></pre></td></tr></table></div></div><h3>Opdracht 2-C</h3>Tip: In plaats van 360 en 1 kan je ook andere getallen kiezen.
+Zorg dat deze keer elkaar 360 zijn.<div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl>    <span class=n>bgcolor</span><span class=p>(</span><span class=s1>&#39;black&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>color</span><span class=p>(</span><span class=s1>&#39;lightblue&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>width</span><span class=p>(</span><span class=mi>3</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>360</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>        <span class=n>forward</span><span class=p>(</span><span class=mi>2</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>        <span class=n>right</span><span class=p>(</span><span class=mi>1</span><span class=p>)</span></span></span></code></pre></td></tr></table></div></div><h2>Deel 3</h2><h3>Opdracht 3-A</h3>In deze voorbeelduitwerking staan 2 stempels.
+Je kan er zelf nog een paar toevoegen als je wil!<div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=lnt>17
+</span><span class=lnt>18
+</span><span class=lnt>19
+</span><span class=lnt>20
+</span><span class=lnt>21
+</span><span class=lnt>22
+</span><span class=lnt>23
+</span><span class=lnt>24
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl>    <span class=n>bgcolor</span><span class=p>(</span><span class=s1>&#39;black&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>color</span><span class=p>(</span><span class=s1>&#39;yellow&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>width</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>fillcolor</span><span class=p>(</span><span class=s1>&#39;lightyellow&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>begin_fill</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span><span class=mi>200</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=mi>200</span><span class=p>,</span><span class=mi>200</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=mi>200</span><span class=p>,</span><span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span><span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>end_fill</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=mi>50</span><span class=p>,</span><span class=mi>50</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>shape</span><span class=p>(</span><span class=s1>&#39;turtle&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>color</span><span class=p>(</span><span class=s1>&#39;green&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>stempel1</span> <span class=o>=</span> <span class=n>stamp</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=mi>84</span><span class=p>,</span><span class=mi>129</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>120</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>shape</span><span class=p>(</span><span class=s1>&#39;turtle&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>color</span><span class=p>(</span><span class=s1>&#39;blue&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>stempel2</span> <span class=o>=</span> <span class=n>stamp</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    </span></span></code></pre></td></tr></table></div></div><h3>Opdracht 3-B</h3><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=lnt>17
+</span><span class=lnt>18
+</span><span class=lnt>19
+</span><span class=lnt>20
+</span><span class=lnt>21
+</span><span class=lnt>22
+</span><span class=lnt>23
+</span><span class=lnt>24
+</span><span class=lnt>25
+</span><span class=lnt>26
+</span><span class=lnt>27
+</span><span class=lnt>28
+</span><span class=lnt>29
+</span><span class=lnt>30
+</span><span class=lnt>31
+</span><span class=lnt>32
+</span><span class=lnt>33
+</span><span class=lnt>34
+</span><span class=lnt>35
+</span><span class=lnt>36
+</span><span class=lnt>37
+</span><span class=lnt>38
+</span><span class=lnt>39
+</span><span class=lnt>40
+</span><span class=lnt>41
+</span><span class=lnt>42
+</span><span class=lnt>43
+</span><span class=lnt>44
+</span><span class=lnt>45
+</span><span class=lnt>46
+</span><span class=lnt>47
+</span><span class=lnt>48
+</span><span class=lnt>49
+</span><span class=lnt>50
+</span><span class=lnt>51
+</span><span class=lnt>52
+</span><span class=lnt>53
+</span><span class=lnt>54
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=k>def</span> <span class=nf>uren_naar_hoek</span><span class=p>(</span><span class=n>uren</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=s2>&#34;&#34;&#34;Geeft de hoek voor de wijzer die &#34;uren&#34; aan moet geven. &#34;&#34;&#34;</span>
+</span></span><span class=line><span class=cl>    <span class=k>return</span> <span class=o>-</span> <span class=p>(</span><span class=n>uren</span> <span class=o>/</span> <span class=mf>12.0</span><span class=p>)</span> <span class=o>*</span> <span class=mi>360</span> <span class=o>+</span> <span class=mi>90</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>def</span> <span class=nf>minuten_naar_hoek</span><span class=p>(</span><span class=n>minuten</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=s2>&#34;&#34;&#34;Geeft de hoek voor de wijzer die &#34;minuten&#34; aan moet geven. &#34;&#34;&#34;</span>
+</span></span><span class=line><span class=cl>    <span class=k>return</span> <span class=o>-</span> <span class=p>(</span><span class=n>minuten</span> <span class=o>/</span> <span class=mf>60.0</span><span class=p>)</span> <span class=o>*</span> <span class=mi>360</span> <span class=o>+</span> <span class=mi>90</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># De radius van de circel voor de klok.</span>
+</span></span><span class=line><span class=cl><span class=n>radius</span> <span class=o>=</span> <span class=mi>100</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Voer hier de beoogde tijd in. Je kan de hoeken natuurlijk ook op gevoel kiezen! </span>
+</span></span><span class=line><span class=cl><span class=n>minuten</span> <span class=o>=</span> <span class=mi>45</span>  <span class=c1># 45 / 60</span>
+</span></span><span class=line><span class=cl><span class=n>uren</span>    <span class=o>=</span> <span class=mi>12</span>  <span class=c1># 12 / 12</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Maak de omgeving in orde.</span>
+</span></span><span class=line><span class=cl><span class=n>speed</span><span class=p>(</span><span class=s1>&#39;fastest&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>bgcolor</span><span class=p>(</span><span class=s1>&#39;white&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>color</span><span class=p>(</span><span class=s1>&#39;black&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Start met het tekenen van een circel en een twaalfhoek.</span>
+</span></span><span class=line><span class=cl><span class=n>width</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>setpos</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=o>-</span><span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>circle</span><span class=p>(</span><span class=n>radius</span><span class=p>,</span> <span class=mi>360</span><span class=p>,</span> <span class=mi>360</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>circle</span><span class=p>(</span><span class=n>radius</span><span class=p>,</span> <span class=mi>360</span><span class=p>,</span> <span class=mi>12</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Vervolgens tekenen we de kleine wijzer, op basis van &#34;uren&#34;.</span>
+</span></span><span class=line><span class=cl><span class=n>setpos</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>setheading</span><span class=p>(</span><span class=n>minuten_naar_hoek</span><span class=p>(</span><span class=n>minuten</span><span class=p>))</span>
+</span></span><span class=line><span class=cl><span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>forward</span><span class=p>(</span><span class=mf>.8</span> <span class=o>*</span> <span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>stempel0</span> <span class=o>=</span> <span class=n>stamp</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># De grote wijzer tekenen we op een soortgelijke manier.</span>
+</span></span><span class=line><span class=cl><span class=n>setpos</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>setheading</span><span class=p>(</span><span class=n>uren_naar_hoek</span><span class=p>(</span><span class=n>uren</span><span class=p>))</span>
+</span></span><span class=line><span class=cl><span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>forward</span><span class=p>(</span><span class=mf>.5</span> <span class=o>*</span> <span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>stempel1</span> <span class=o>=</span> <span class=n>stamp</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Challenges:</span>
+</span></span><span class=line><span class=cl><span class=c1># - voeg een secondewijzer toe;</span>
+</span></span><span class=line><span class=cl><span class=c1># - voeg (enkele) getallen toe;</span>
+</span></span><span class=line><span class=cl><span class=c1># - voeg streepjes voor uren aan de buitenrand toe.</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>done</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    </span></span></code></pre></td></tr></table></div></div><h3>Opdracht 3-C</h3><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=lnt>17
+</span><span class=lnt>18
+</span><span class=lnt>19
+</span><span class=lnt>20
+</span><span class=lnt>21
+</span><span class=lnt>22
+</span><span class=lnt>23
+</span><span class=lnt>24
+</span><span class=lnt>25
+</span><span class=lnt>26
+</span><span class=lnt>27
+</span><span class=lnt>28
+</span><span class=lnt>29
+</span><span class=lnt>30
+</span><span class=lnt>31
+</span><span class=lnt>32
+</span><span class=lnt>33
+</span><span class=lnt>34
+</span><span class=lnt>35
+</span><span class=lnt>36
+</span><span class=lnt>37
+</span><span class=lnt>38
+</span><span class=lnt>39
+</span><span class=lnt>40
+</span><span class=lnt>41
+</span><span class=lnt>42
+</span><span class=lnt>43
+</span><span class=lnt>44
+</span><span class=lnt>45
+</span><span class=lnt>46
+</span><span class=lnt>47
+</span><span class=lnt>48
+</span><span class=lnt>49
+</span><span class=lnt>50
+</span><span class=lnt>51
+</span><span class=lnt>52
+</span><span class=lnt>53
+</span><span class=lnt>54
+</span><span class=lnt>55
+</span><span class=lnt>56
+</span><span class=lnt>57
+</span><span class=lnt>58
+</span><span class=lnt>59
+</span><span class=lnt>60
+</span><span class=lnt>61
+</span><span class=lnt>62
+</span><span class=lnt>63
+</span><span class=lnt>64
+</span><span class=lnt>65
+</span><span class=lnt>66
+</span><span class=lnt>67
+</span><span class=lnt>68
+</span><span class=lnt>69
+</span><span class=lnt>70
+</span><span class=lnt>71
+</span><span class=lnt>72
+</span><span class=lnt>73
+</span><span class=lnt>74
+</span><span class=lnt>75
+</span><span class=lnt>76
+</span><span class=lnt>77
+</span><span class=lnt>78
+</span><span class=lnt>79
+</span><span class=lnt>80
+</span><span class=lnt>81
+</span><span class=lnt>82
+</span><span class=lnt>83
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=n>speed</span><span class=p>(</span><span class=s1>&#39;fastest&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>def</span> <span class=nf>teken_ruit</span><span class=p>(</span><span class=n>midden_x</span><span class=p>,</span> <span class=n>midden_y</span><span class=p>,</span> <span class=n>radius</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=s2>&#34;&#34;&#34;Teken een ruit met radius: radius. &#34;&#34;&#34;</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span><span class=p>,</span> <span class=n>midden_y</span><span class=o>-</span><span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setheading</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>begin_fill</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>circle</span><span class=p>(</span><span class=n>radius</span><span class=p>,</span> <span class=mi>360</span><span class=p>,</span> <span class=mi>4</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>end_fill</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>def</span> <span class=nf>teken_drie</span><span class=p>(</span><span class=n>midden_x</span><span class=p>,</span> <span class=n>midden_y</span><span class=p>,</span> <span class=n>radius</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=s2>&#34;&#34;&#34;
+</span></span></span><span class=line><span class=cl><span class=s2>    Teken een drie met hoogte: 2 * diameter, breedte: diameter.
+</span></span></span><span class=line><span class=cl><span class=s2>    Van belang: circle draait linksom.
+</span></span></span><span class=line><span class=cl><span class=s2>    &#34;&#34;&#34;</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span><span class=p>,</span> <span class=n>midden_y</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setheading</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>circle</span><span class=p>(</span><span class=n>radius</span><span class=p>,</span> <span class=mi>270</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span><span class=o>-</span><span class=n>radius</span><span class=p>,</span> <span class=n>midden_y</span><span class=o>-</span><span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setheading</span><span class=p>(</span><span class=mi>270</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>circle</span><span class=p>(</span><span class=n>radius</span><span class=p>,</span> <span class=mi>270</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># De hoogte en breedte van de kaart.</span>
+</span></span><span class=line><span class=cl><span class=n>hoogte</span> <span class=o>=</span> <span class=mi>400</span>
+</span></span><span class=line><span class=cl><span class=n>breedte</span> <span class=o>=</span> <span class=mi>250</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># De radius van de ruiten op de kaart.</span>
+</span></span><span class=line><span class=cl><span class=n>ruit_radius_groot</span> <span class=o>=</span> <span class=mi>40</span>
+</span></span><span class=line><span class=cl><span class=n>ruit_radius_klein</span> <span class=o>=</span> <span class=mi>10</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># De radius van de circels van de drie op de kaart.</span>
+</span></span><span class=line><span class=cl><span class=n>drie_radius</span> <span class=o>=</span> <span class=mi>10</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Teken de omtrek van de kaart.</span>
+</span></span><span class=line><span class=cl><span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>setpos</span><span class=p>(</span><span class=o>-</span><span class=mf>.5</span> <span class=o>*</span> <span class=n>breedte</span><span class=p>,</span> <span class=mf>.5</span> <span class=o>*</span> <span class=n>hoogte</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>2</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=n>breedte</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=n>hoogte</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Vanaf hier kleuren we alles rood.</span>
+</span></span><span class=line><span class=cl><span class=n>color</span><span class=p>(</span><span class=s1>&#39;red&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>fillcolor</span><span class=p>(</span><span class=s1>&#39;red&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># De ruit in het midden:</span>
+</span></span><span class=line><span class=cl><span class=n>teken_ruit</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>0</span><span class=p>,</span> <span class=n>ruit_radius_groot</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=c1># De ruit aan de bovenkant, op een afstand van 20 van de ruit in het midden:</span>
+</span></span><span class=line><span class=cl><span class=n>teken_ruit</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span>  <span class=mi>2</span> <span class=o>*</span> <span class=n>ruit_radius_groot</span> <span class=o>+</span> <span class=mi>20</span><span class=p>,</span> <span class=n>ruit_radius_groot</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=c1># De ruit aan de onderkant, op een afstand van 20 van de ruit in het midden:</span>
+</span></span><span class=line><span class=cl><span class=n>teken_ruit</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=o>-</span><span class=mi>2</span> <span class=o>*</span> <span class=n>ruit_radius_groot</span> <span class=o>-</span> <span class=mi>20</span><span class=p>,</span> <span class=n>ruit_radius_groot</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Het getal drie in de hoek linksboven.</span>
+</span></span><span class=line><span class=cl><span class=c1># De afstanden tot de omtrek kan je eventueel nog op &#39;drie_radius&#39; afstemmen.</span>
+</span></span><span class=line><span class=cl><span class=n>width</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>teken_drie</span><span class=p>(</span><span class=o>-</span><span class=mf>.5</span> <span class=o>*</span> <span class=n>breedte</span> <span class=o>+</span> <span class=mi>15</span><span class=p>,</span>  <span class=mf>.5</span> <span class=o>*</span> <span class=n>hoogte</span> <span class=o>-</span> <span class=mi>25</span><span class=p>,</span> <span class=n>drie_radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>teken_drie</span><span class=p>(</span> <span class=mf>.5</span> <span class=o>*</span> <span class=n>breedte</span> <span class=o>-</span> <span class=mi>15</span><span class=p>,</span> <span class=o>-</span><span class=mf>.5</span> <span class=o>*</span> <span class=n>hoogte</span> <span class=o>+</span> <span class=mi>25</span><span class=p>,</span> <span class=n>drie_radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Extra: de kleine ruiten onder- en boven de getallen:</span>
+</span></span><span class=line><span class=cl><span class=n>teken_ruit</span><span class=p>(</span><span class=o>-</span><span class=mf>.5</span> <span class=o>*</span> <span class=n>breedte</span> <span class=o>+</span> <span class=mi>15</span><span class=p>,</span>  <span class=mf>.5</span> <span class=o>*</span> <span class=n>hoogte</span> <span class=o>-</span> <span class=mi>65</span><span class=p>,</span> <span class=n>ruit_radius_klein</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>teken_ruit</span><span class=p>(</span> <span class=mf>.5</span> <span class=o>*</span> <span class=n>breedte</span> <span class=o>-</span> <span class=mi>15</span><span class=p>,</span> <span class=o>-</span><span class=mf>.5</span> <span class=o>*</span> <span class=n>hoogte</span> <span class=o>+</span> <span class=mi>65</span><span class=p>,</span> <span class=n>ruit_radius_klein</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>setpos</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>done</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    </span></span></code></pre></td></tr></table></div></div><h3>Extra: getallen 0, 1, 2, 3, 4 tekenen.</h3><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>  1
+</span><span class=lnt>  2
+</span><span class=lnt>  3
+</span><span class=lnt>  4
+</span><span class=lnt>  5
+</span><span class=lnt>  6
+</span><span class=lnt>  7
+</span><span class=lnt>  8
+</span><span class=lnt>  9
+</span><span class=lnt> 10
+</span><span class=lnt> 11
+</span><span class=lnt> 12
+</span><span class=lnt> 13
+</span><span class=lnt> 14
+</span><span class=lnt> 15
+</span><span class=lnt> 16
+</span><span class=lnt> 17
+</span><span class=lnt> 18
+</span><span class=lnt> 19
+</span><span class=lnt> 20
+</span><span class=lnt> 21
+</span><span class=lnt> 22
+</span><span class=lnt> 23
+</span><span class=lnt> 24
+</span><span class=lnt> 25
+</span><span class=lnt> 26
+</span><span class=lnt> 27
+</span><span class=lnt> 28
+</span><span class=lnt> 29
+</span><span class=lnt> 30
+</span><span class=lnt> 31
+</span><span class=lnt> 32
+</span><span class=lnt> 33
+</span><span class=lnt> 34
+</span><span class=lnt> 35
+</span><span class=lnt> 36
+</span><span class=lnt> 37
+</span><span class=lnt> 38
+</span><span class=lnt> 39
+</span><span class=lnt> 40
+</span><span class=lnt> 41
+</span><span class=lnt> 42
+</span><span class=lnt> 43
+</span><span class=lnt> 44
+</span><span class=lnt> 45
+</span><span class=lnt> 46
+</span><span class=lnt> 47
+</span><span class=lnt> 48
+</span><span class=lnt> 49
+</span><span class=lnt> 50
+</span><span class=lnt> 51
+</span><span class=lnt> 52
+</span><span class=lnt> 53
+</span><span class=lnt> 54
+</span><span class=lnt> 55
+</span><span class=lnt> 56
+</span><span class=lnt> 57
+</span><span class=lnt> 58
+</span><span class=lnt> 59
+</span><span class=lnt> 60
+</span><span class=lnt> 61
+</span><span class=lnt> 62
+</span><span class=lnt> 63
+</span><span class=lnt> 64
+</span><span class=lnt> 65
+</span><span class=lnt> 66
+</span><span class=lnt> 67
+</span><span class=lnt> 68
+</span><span class=lnt> 69
+</span><span class=lnt> 70
+</span><span class=lnt> 71
+</span><span class=lnt> 72
+</span><span class=lnt> 73
+</span><span class=lnt> 74
+</span><span class=lnt> 75
+</span><span class=lnt> 76
+</span><span class=lnt> 77
+</span><span class=lnt> 78
+</span><span class=lnt> 79
+</span><span class=lnt> 80
+</span><span class=lnt> 81
+</span><span class=lnt> 82
+</span><span class=lnt> 83
+</span><span class=lnt> 84
+</span><span class=lnt> 85
+</span><span class=lnt> 86
+</span><span class=lnt> 87
+</span><span class=lnt> 88
+</span><span class=lnt> 89
+</span><span class=lnt> 90
+</span><span class=lnt> 91
+</span><span class=lnt> 92
+</span><span class=lnt> 93
+</span><span class=lnt> 94
+</span><span class=lnt> 95
+</span><span class=lnt> 96
+</span><span class=lnt> 97
+</span><span class=lnt> 98
+</span><span class=lnt> 99
+</span><span class=lnt>100
+</span><span class=lnt>101
+</span><span class=lnt>102
+</span><span class=lnt>103
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=n>speed</span><span class=p>(</span><span class=s1>&#39;fastest&#39;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>def</span> <span class=nf>teken_nul</span><span class=p>(</span><span class=n>midden_x</span><span class=p>,</span> <span class=n>midden_y</span><span class=p>,</span> <span class=n>radius</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=s2>&#34;&#34;&#34;
+</span></span></span><span class=line><span class=cl><span class=s2>    Teken een nul met hoogte: 2 * diameter, breedte: diameter.
+</span></span></span><span class=line><span class=cl><span class=s2>    &#34;&#34;&#34;</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span> <span class=o>+</span> <span class=n>radius</span><span class=p>,</span> <span class=n>midden_y</span> <span class=o>+</span> <span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setheading</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>circle</span><span class=p>(</span><span class=n>radius</span><span class=p>,</span> <span class=mi>180</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>2</span> <span class=o>*</span> <span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>circle</span><span class=p>(</span><span class=n>radius</span><span class=p>,</span> <span class=mi>180</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>2</span> <span class=o>*</span> <span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>def</span> <span class=nf>teken_een</span><span class=p>(</span><span class=n>midden_x</span><span class=p>,</span> <span class=n>midden_y</span><span class=p>,</span> <span class=n>lengte</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=s2>&#34;&#34;&#34;
+</span></span></span><span class=line><span class=cl><span class=s2>    Teken een (simpele) een met hoogte: lengte, breedte: width.
+</span></span></span><span class=line><span class=cl><span class=s2>    &#34;&#34;&#34;</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span><span class=p>,</span> <span class=n>midden_y</span> <span class=o>+</span> <span class=mf>.5</span> <span class=o>*</span> <span class=n>lengte</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setheading</span><span class=p>(</span><span class=mi>270</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=n>lengte</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>def</span> <span class=nf>teken_twee</span><span class=p>(</span><span class=n>midden_x</span><span class=p>,</span> <span class=n>midden_y</span><span class=p>,</span> <span class=n>radius</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=s2>&#34;&#34;&#34;
+</span></span></span><span class=line><span class=cl><span class=s2>    Teken een tween met hoogte: 2 * diameter, breedte: diameter.
+</span></span></span><span class=line><span class=cl><span class=s2>    &#34;&#34;&#34;</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span> <span class=o>+</span> <span class=n>radius</span><span class=p>,</span> <span class=n>midden_y</span> <span class=o>+</span> <span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setheading</span><span class=p>(</span><span class=mi>90</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>circle</span><span class=p>(</span><span class=n>radius</span><span class=p>,</span> <span class=mi>180</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span> <span class=o>+</span> <span class=n>radius</span><span class=p>,</span> <span class=n>midden_y</span> <span class=o>+</span> <span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span> <span class=o>-</span> <span class=n>radius</span><span class=p>,</span> <span class=n>midden_y</span> <span class=o>-</span> <span class=mi>2</span> <span class=o>*</span> <span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setheading</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>2</span> <span class=o>*</span> <span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>def</span> <span class=nf>teken_drie</span><span class=p>(</span><span class=n>midden_x</span><span class=p>,</span> <span class=n>midden_y</span><span class=p>,</span> <span class=n>radius</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=s2>&#34;&#34;&#34;
+</span></span></span><span class=line><span class=cl><span class=s2>    Teken een drie met hoogte: 2 * diameter, breedte: diameter.
+</span></span></span><span class=line><span class=cl><span class=s2>    Van belang: circle draait linksom.
+</span></span></span><span class=line><span class=cl><span class=s2>    &#34;&#34;&#34;</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span><span class=p>,</span> <span class=n>midden_y</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setheading</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>circle</span><span class=p>(</span><span class=n>radius</span><span class=p>,</span> <span class=mi>270</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span><span class=o>-</span><span class=n>radius</span><span class=p>,</span> <span class=n>midden_y</span><span class=o>-</span><span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setheading</span><span class=p>(</span><span class=mi>270</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>circle</span><span class=p>(</span><span class=n>radius</span><span class=p>,</span> <span class=mi>270</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>def</span> <span class=nf>teken_vier</span><span class=p>(</span><span class=n>midden_x</span><span class=p>,</span> <span class=n>midden_y</span><span class=p>,</span> <span class=n>hoogte</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=s2>&#34;&#34;&#34;
+</span></span></span><span class=line><span class=cl><span class=s2>    Teken een vier met hoogte: 2 * diameter, breedte: diameter
+</span></span></span><span class=line><span class=cl><span class=s2>    &#34;&#34;&#34;</span>
+</span></span><span class=line><span class=cl>    <span class=n>breedte</span> <span class=o>=</span> <span class=mf>.5</span> <span class=o>*</span> <span class=n>hoogte</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span> <span class=o>+</span> <span class=mf>.25</span> <span class=o>*</span> <span class=n>breedte</span><span class=p>,</span> <span class=n>midden_y</span> <span class=o>-</span> <span class=mf>.5</span> <span class=o>*</span> <span class=n>hoogte</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span> <span class=o>+</span> <span class=mf>.25</span> <span class=o>*</span> <span class=n>breedte</span><span class=p>,</span> <span class=n>midden_y</span> <span class=o>+</span> <span class=mf>.5</span> <span class=o>*</span> <span class=n>hoogte</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span> <span class=o>-</span>  <span class=mf>.5</span> <span class=o>*</span> <span class=n>breedte</span><span class=p>,</span> <span class=n>midden_y</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>setpos</span><span class=p>(</span><span class=n>midden_x</span> <span class=o>+</span>  <span class=mf>.5</span> <span class=o>*</span> <span class=n>breedte</span><span class=p>,</span> <span class=n>midden_y</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Stel vast hoe groot de getallen moeten worden.</span>
+</span></span><span class=line><span class=cl><span class=n>radius</span> <span class=o>=</span> <span class=mi>50</span>
+</span></span><span class=line><span class=cl><span class=n>getal_hoogte</span> <span class=o>=</span> <span class=mi>4</span> <span class=o>*</span> <span class=n>radius</span>
+</span></span><span class=line><span class=cl><span class=n>getal_breedte</span> <span class=o>=</span> <span class=mi>2</span> <span class=o>*</span> <span class=n>radius</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>teken_nul</span><span class=p>(</span><span class=o>-</span><span class=mi>200</span><span class=p>,</span> <span class=mi>0</span><span class=p>,</span> <span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>teken_een</span><span class=p>(</span><span class=o>-</span><span class=mi>100</span><span class=p>,</span> <span class=mi>0</span><span class=p>,</span> <span class=n>getal_hoogte</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>teken_twee</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>0</span><span class=p>,</span> <span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>teken_drie</span><span class=p>(</span><span class=mi>100</span><span class=p>,</span> <span class=mi>0</span><span class=p>,</span> <span class=n>radius</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>teken_vier</span><span class=p>(</span><span class=mi>200</span><span class=p>,</span> <span class=mi>0</span><span class=p>,</span> <span class=n>getal_hoogte</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>done</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    </span></span></code></pre></td></tr></table></div></div></div></details><div class=section id=licentie><h1>Licentie</h1><p>Deze instructies worden, net als alle andere instructies van CoderDojo Nijmegen,
 aangeboden onder een <a class="reference external" href=http://creativecommons.org/licenses/by-nc-sa/4.0/>Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licentie</a>.</p><a rel=license href=http://creativecommons.org/licenses/by-nc-sa/4.0/><img alt="Creative Commons License" style=border-width:0 src=/imgs/CreativeCommons.png></a></div></div></article></main><footer><div id=colofon><div><p>Stichting CoderDojo Nijmegen</p>Nijhoffstraat 5<br>6524 AT Nijmegen<br><br><a href=/privacy>privacybeleid</a></div><div><img src=/imgs/coderdojo-nijmegen-anbi.png alt="ANBI logo"></div><div><p>hosting door:</p><a href=https://github.com/coderdojonijmegen/ target=_blank rel="noopener noreferrer"><img src=/imgs/GitHub_Logo_White.png alt="Hosting door GitHub Pages"></a></div><div><p>gesteund door:</p><a href=http://www.stitpro.nl/ target=_blank rel="noopener noreferrer"><img src=/imgs/stitpro-bw.png alt="Stitpro logo"></a></div></div><div class=copyright>CoderDojo Nijmegen &copy; 2026</div><div class=social><a href=https://www.facebook.com/pages/CoderDojo-Nijmegen/400380873445793 target=_blank rel="noopener noreferrer"><img src=/imgs/facebook.png alt=Facebook></a>
 <a href=https://twitter.com/CoderDojo024 target=_blank rel="noopener noreferrer"><img src=/imgs/twitter.png alt=Twitter></a>
 <a href=https://www.linkedin.com/company/stichting-coderdojo-nijmegen/ target=_blank rel="noopener noreferrer"><img src=/imgs/linkedin.png alt=LinkedIn></a>

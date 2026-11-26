@@ -1,241 +1,241 @@
-<!doctype html><html lang=nl-nl><head><title>Python - Art</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=mobile-web-app-capable content="yes"><link rel=stylesheet href=/css/style.min.e98c9f5429a1f95e53e217907ac972ceeee75ca00375c71a67be0d052fb982a6.css><link rel=icon href=/imgs/icon-512x512.png><meta property="og:title" content="CoderDojo Nijmegen - Python - Art"><meta property="og:type" content="website"><meta property="og:image" content="https://coderdojo-nijmegen.nl/imgs/logo_coderdojo_nijmegen-zwart.png"><meta property="og:url" content="https://coderdojo-nijmegen.nl/instructies/python-art/"><meta property="og:description" content="We gaan kunst maken met Python Turtle."></head><body><header class=teal-background><menu><span class=menu-toggle id=js-menu-toggle><i></i>
-<i></i>
-<i></i>
-</span><logo><a href=/><img src=/imgs/logo_coderdojo_nijmegen.png alt="logo CoderDojo"></a></logo><ul id=js-menu class=menu><li><a href=/nieuws/>nieuws</a></li><li><a href=/dojos/>dojos</a></li><li><a href=/instructies/>instructies</a></li><li><a href=/onderwerpen/>onderwerpen</a></li><li><a href=/meehelpen/>meehelpen</a></li><li><a href=/team/>team</a></li><li><a href=/stichting/>stichting</a></li><li><a href=/zoeken/>zoeken</a></li></ul></menu></header><main><breadcrumbs><ul><li><a href=/>home</a></li><li>/ <a href=/instructies>instructies</a></li><li>/ <a href=/instructies/python-art>python-art</a></li></ul></breadcrumbs><h1>Python - Art</h1><article class="instructie met-toc"><aside class=toc><header><h2>Inhoud</h2></header><nav id=TableOfContents><ul><li><a href=#introductie>Introductie</a></li><li><a href=#lijnen>Lijnen</a></li><li><a href=#polygonen>Polygonen</a><ul><li><a href=#een-driehoek-tekenen>Een driehoek tekenen</a></li><li><a href=#tekenen-met-herhalingen>Tekenen met herhalingen</a></li><li><a href=#tekenen-met-een-functie>Tekenen met een functie</a></li></ul></li><li><a href=#cirkels>Cirkels</a></li><li><a href=#lissajous>Lissajous</a><ul><li><a href=#sinus>Sinus</a></li><li><a href=#lissajous-1>Lissajous</a></li></ul></li><li><a href=#tot-slot>Tot slot</a></li></ul></nav></aside><div class=instructie-inhoud><p>We gaan kunst maken met Python Turtle.</p><h2 id=introductie>Introductie</h2><p>We gebruiken voor deze instructies Thonny, een eenvoudige editor voor Python scripts.<br>Je kunt deze <a href=https://thonny.org/>hier</a> downloaden en vervolgens installeren.</p><p>In Thonny kun je op twee manieren code uitvoeren.</p><ol><li>Door de code die je hebt geschreven - je <em>script</em> - uit te voeren in de <em>editor</em>, dit is het bovenste deel van Thonny. Uitvoeren van je script doe je door op de groene startknop te klikken of de F5-toets in te drukken. De eerste keer dat je dit doet vraagt Thonny je om het script op de computer op te slaan.</li><li>In de <em>shell</em>, het onderste deel van Thonny. Hier kun je je code regel voor regel uitproberen door na het typen van een regel op Enter te drukken. Tip: regels code die je eerder in de shell hebt getypt kun je opnieuw gebruiken door pijltje omhoog te gebruiken.</li></ol><p>Mocht je nog geen ervaring hebben met Thonny en Turtle, kijk dan ook eens naar onze
-<a href=/instructies/python-turtle/>Python Turtle</a> instructies.</p><p>Je kunt ook kunst maken met Scratch. Kijk daarvoor naar de <a href=/instructies/scratch-art/>Scratch Art</a> instructies.</p><p>In deze instructie behandelen we kunst met lijnen, cirkels, polygonen (zoals een driehoek en vierkant) en een lissajous.</p><h2 id=lijnen>Lijnen</h2><p>We beginnen eenvoudig met het tekenen van een enkele lijn:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code class=language-python data-lang=python><span style=display:flex><span><span style=color:#cf222e>from</span> <span style=color:#24292e>turtle</span> <span style=color:#cf222e>import</span> <span style=color:#0550ae>*</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>done<span style=color:#1f2328>()</span></span></span></code></pre></td></tr></table></div></div><p>Op regel 1 wordt Turtle geladen. Deze regel is nodig om de Turtle commando&rsquo;s te kunnen gebruiken.<br>Op de 3e regel wordt met Turtle commando <code>forward</code> een lijn getrokken met lengte 100.<br>Tenslotte zorgt <code>done</code> op regel 5 er voor dat het scherm waarop getekend is, open blijft.</p><p><strong>Opdracht 1</strong>: Verander de lengte eens en kijk wat er gebeurt.<br><strong>Opdracht 2</strong>: Maak de lengte eens negatief. Waar gaat de lijn heen?</p><h2 id=polygonen>Polygonen</h2><p>Een andere naam voor een polygoon is een veelhoek. Voorbeelden van eenvoudige veelhoeken zijn een driehoek, vierkant en
-vijfhoek.</p><h3 id=een-driehoek-tekenen>Een driehoek tekenen</h3><p><img src=imgs/driehoek.png alt=driehoek></p><p>Met drie lijnen kun je een driehoek tekenen. Dit kan er als volgt uitzien:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code class=language-python data-lang=python><span style=display:flex><span><span style=color:#cf222e>from</span> <span style=color:#24292e>turtle</span> <span style=color:#cf222e>import</span> <span style=color:#0550ae>*</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>right<span style=color:#1f2328>(</span><span style=color:#0550ae>120</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>right<span style=color:#1f2328>(</span><span style=color:#0550ae>120</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>right<span style=color:#1f2328>(</span><span style=color:#0550ae>120</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>done<span style=color:#1f2328>()</span></span></span></code></pre></td></tr></table></div></div><p>Het commando <code>right</code> op regels 4, 6 en 8 zorgt ervoor dat de pen naar rechts draait en wel met 120 graden.</p><p><strong>Opdracht 3</strong>: Voer regels 3 tot en met 8 eens stap voor stap uit en zie wat elke stap doet.</p><h3 id=tekenen-met-herhalingen>Tekenen met herhalingen</h3><p>In het vorige voorbeeld zag je 3 keer een herhaling van een <code>forward</code> en <code>right</code> commando. Dit kun je ook met een
-herhaling beschrijven in Python:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">7
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code class=language-python data-lang=python><span style=display:flex><span><span style=color:#cf222e>from</span> <span style=color:#24292e>turtle</span> <span style=color:#cf222e>import</span> <span style=color:#0550ae>*</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span><span style=color:#cf222e>for</span> i <span style=color:#0550ae>in</span> <span style=color:#6639ba>range</span><span style=color:#1f2328>(</span><span style=color:#0550ae>3</span><span style=color:#1f2328>):</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    forward<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>120</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>done<span style=color:#1f2328>()</span></span></span></code></pre></td></tr></table></div></div><p>Op regel 3 zorgt commando <code>for i in range(3)</code> ervoor dat regels 4 en 5 driemaal herhaald worden.</p><p><strong>Opdracht 4</strong>: Verander de range (het getal 3) eens naar 1, 2, 3 of 4? Wat gebeurt er?<br><strong>Opdracht 5</strong>: Maak de hoek (het getal 120) eens groter of kleiner en kijk wat er gebeurt.</p><h3 id=tekenen-met-een-functie>Tekenen met een functie</h3><p>Je hebt over herhalingen geleerd. Je kunt herhalingen nog makkelijker maken door een functie te gebruiken.<br>Een functie is een stukje code met een naam. Door die naam kun je de functie overal in je code gebruiken.
+<!doctype html><html lang=nl-nl><head><meta charset=utf-8><title>Python - Art</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=mobile-web-app-capable content="yes"><link rel=stylesheet href=/css/style.min.fea81a17112866565c89fa3c48a7b21eac113bedc36050ec436f3e995bdfbc00.css><link rel=icon href=/imgs/icon-512x512.png><meta property="og:title" content="CoderDojo Nijmegen - Python - Art"><meta property="og:type" content="website"><meta property="og:image" content="https://coderdojo-nijmegen.nl/imgs/logo_coderdojo_nijmegen-zwart.png"><meta property="og:url" content="https://coderdojo-nijmegen.nl/instructies/python-art/"><meta property="og:description" content="We gaan kunst maken met Python Turtle."></head><body><a class=skip-link href=#main-content>Ga naar de inhoud</a><header class=teal-background><nav aria-label=Hoofdnavigatie><button class=menu-toggle id=js-menu-toggle type=button aria-label=Menu aria-expanded=false aria-controls=js-menu hidden>
+<svg width="28" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M2 5h24M2 12h24M2 19h24"/></svg>
+</button>
+<logo><a href=/><img src=/imgs/logo_coderdojo_nijmegen.png alt="logo CoderDojo"></a></logo><ul id=js-menu class=menu><li><a href=/nieuws/>nieuws</a></li><li><a href=/dojos/>dojos</a></li><li><a href=/instructies/>instructies</a></li><li><a href=/onderwerpen/>onderwerpen</a></li><li><a href=/meehelpen/>meehelpen</a></li><li><a href=/team/>team</a></li><li><a href=/stichting/>stichting</a></li><li><a href=/zoeken/>zoeken</a></li></ul></nav></header><main id=main-content tabindex=-1><breadcrumbs><ul><li><a href=/>home</a></li><li>/ <a href=/instructies>instructies</a></li><li>/ <a href=/instructies/python-art>python-art</a></li></ul></breadcrumbs><h1>Python - Art</h1><article class="instructie met-toc"><aside class=toc><header><h2>Inhoud</h2></header><nav id=TableOfContents><ul><li><a href=#introductie>Introductie</a></li><li><a href=#lijnen>Lijnen</a></li><li><a href=#polygonen>Polygonen</a><ul><li><a href=#een-driehoek-tekenen>Een driehoek tekenen</a></li><li><a href=#tekenen-met-herhalingen>Tekenen met herhalingen</a></li><li><a href=#tekenen-met-een-functie>Tekenen met een functie</a></li></ul></li><li><a href=#cirkels>Cirkels</a></li><li><a href=#lissajous>Lissajous</a><ul><li><a href=#sinus>Sinus</a></li><li><a href=#lissajous-1>Lissajous</a></li></ul></li><li><a href=#tot-slot>Tot slot</a></li></ul></nav></aside><div class=instructie-inhoud><p>We gaan kunst maken met Python Turtle.</p><h2 id=introductie>Introductie</h2><p>We gebruiken voor deze instructies Thonny, een eenvoudige editor voor Python scripts.<br>Je kunt deze <a href=https://thonny.org/>hier</a> downloaden en vervolgens installeren.</p><p>In Thonny kun je op twee manieren code uitvoeren.</p><ol><li>Door de code die je hebt geschreven - je <em>script</em> - uit te voeren in de <em>editor</em>, dit is het bovenste deel van Thonny. Uitvoeren van je script doe je door op de groene startknop te klikken of de F5-toets in te drukken. De eerste keer dat je dit doet vraagt Thonny je om het script op de computer op te slaan.</li><li>In de <em>shell</em>, het onderste deel van Thonny. Hier kun je je code regel voor regel uitproberen door na het typen van een regel op Enter te drukken. Tip: regels code die je eerder in de shell hebt getypt kun je opnieuw gebruiken door pijltje omhoog te gebruiken.</li></ol><p>Mocht je nog geen ervaring hebben met Thonny en Turtle, kijk dan ook eens naar onze
+<a href=/instructies/python-turtle/>Python Turtle</a> instructies.</p><p>Je kunt ook kunst maken met Scratch. Kijk daarvoor naar de <a href=/instructies/scratch-art/>Scratch Art</a> instructies.</p><p>In deze instructie behandelen we kunst met lijnen, cirkels, polygonen (zoals een driehoek en vierkant) en een lissajous.</p><h2 id=lijnen>Lijnen</h2><p>We beginnen eenvoudig met het tekenen van een enkele lijn:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=hl><span class=lnt>3
+</span></span><span class=lnt>4
+</span><span class=lnt>5
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>from</span> <span class=nn>turtle</span> <span class=kn>import</span> <span class=o>*</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class="line hl"><span class=cl><span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>done</span><span class=p>()</span></span></span></code></pre></td></tr></table></div></div><p>Op regel 1 wordt Turtle geladen. Deze regel is nodig om de Turtle commando&rsquo;s te kunnen gebruiken.<br>Op de 3e regel wordt met Turtle commando <code>forward</code> een lijn getrokken met lengte 100.<br>Tenslotte zorgt <code>done</code> op regel 5 er voor dat het scherm waarop getekend is, open blijft.</p><p><strong>Opdracht 1</strong>: Verander de lengte eens en kijk wat er gebeurt.<br><strong>Opdracht 2</strong>: Maak de lengte eens negatief. Waar gaat de lijn heen?</p><h2 id=polygonen>Polygonen</h2><p>Een andere naam voor een polygoon is een veelhoek. Voorbeelden van eenvoudige veelhoeken zijn een driehoek, vierkant en
+vijfhoek.</p><h3 id=een-driehoek-tekenen>Een driehoek tekenen</h3><p><img src=imgs/driehoek.png alt=driehoek></p><p>Met drie lijnen kun je een driehoek tekenen. Dit kan er als volgt uitzien:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=hl><span class=lnt> 3
+</span></span><span class=hl><span class=lnt> 4
+</span></span><span class=hl><span class=lnt> 5
+</span></span><span class=hl><span class=lnt> 6
+</span></span><span class=hl><span class=lnt> 7
+</span></span><span class=hl><span class=lnt> 8
+</span></span><span class=lnt> 9
+</span><span class=lnt>10
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>from</span> <span class=nn>turtle</span> <span class=kn>import</span> <span class=o>*</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class="line hl"><span class=cl><span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class="line hl"><span class=cl><span class=n>right</span><span class=p>(</span><span class=mi>120</span><span class=p>)</span>
+</span></span><span class="line hl"><span class=cl><span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class="line hl"><span class=cl><span class=n>right</span><span class=p>(</span><span class=mi>120</span><span class=p>)</span>
+</span></span><span class="line hl"><span class=cl><span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class="line hl"><span class=cl><span class=n>right</span><span class=p>(</span><span class=mi>120</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>done</span><span class=p>()</span></span></span></code></pre></td></tr></table></div></div><p>Het commando <code>right</code> op regels 4, 6 en 8 zorgt ervoor dat de pen naar rechts draait en wel met 120 graden.</p><p><strong>Opdracht 3</strong>: Voer regels 3 tot en met 8 eens stap voor stap uit en zie wat elke stap doet.</p><h3 id=tekenen-met-herhalingen>Tekenen met herhalingen</h3><p>In het vorige voorbeeld zag je 3 keer een herhaling van een <code>forward</code> en <code>right</code> commando. Dit kun je ook met een
+herhaling beschrijven in Python:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=hl><span class=lnt>3
+</span></span><span class=hl><span class=lnt>4
+</span></span><span class=hl><span class=lnt>5
+</span></span><span class=lnt>6
+</span><span class=lnt>7
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>from</span> <span class=nn>turtle</span> <span class=kn>import</span> <span class=o>*</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class="line hl"><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>3</span><span class=p>):</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>forward</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>120</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>done</span><span class=p>()</span></span></span></code></pre></td></tr></table></div></div><p>Op regel 3 zorgt commando <code>for i in range(3)</code> ervoor dat regels 4 en 5 driemaal herhaald worden.</p><p><strong>Opdracht 4</strong>: Verander de range (het getal 3) eens naar 1, 2, 3 of 4? Wat gebeurt er?<br><strong>Opdracht 5</strong>: Maak de hoek (het getal 120) eens groter of kleiner en kijk wat er gebeurt.</p><h3 id=tekenen-met-een-functie>Tekenen met een functie</h3><p>Je hebt over herhalingen geleerd. Je kunt herhalingen nog makkelijker maken door een functie te gebruiken.<br>Een functie is een stukje code met een naam. Door die naam kun je de functie overal in je code gebruiken.
 Verder kun je getallen meegeven om het gedrag van de functie aan te
-passen.</p><p>Hier een voorbeeld van de code voor de functie <code>vorm</code>:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">12
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">13
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">14
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">15
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">16
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">17
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">18
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code class=language-python data-lang=python><span style=display:flex><span><span style=color:#cf222e>from</span> <span style=color:#24292e>turtle</span> <span style=color:#cf222e>import</span> <span style=color:#0550ae>*</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span><span style=color:#cf222e>def</span> <span style=color:#6639ba>vorm</span><span style=color:#1f2328>(</span>x<span style=color:#1f2328>,</span> y<span style=color:#1f2328>,</span> rib<span style=color:#1f2328>,</span> hoeken<span style=color:#1f2328>,</span> rotatie<span style=color:#0550ae>=</span><span style=color:#0550ae>0</span><span style=color:#1f2328>):</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    goto<span style=color:#1f2328>(</span>x<span style=color:#1f2328>,</span> y<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    right<span style=color:#1f2328>(</span>rotatie<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    <span style=color:#cf222e>for</span> _ <span style=color:#0550ae>in</span> <span style=color:#6639ba>range</span><span style=color:#1f2328>(</span>hoeken<span style=color:#1f2328>):</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>        forward<span style=color:#1f2328>(</span>rib<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>        right<span style=color:#1f2328>(</span><span style=color:#0550ae>180</span> <span style=color:#0550ae>-</span> <span style=color:#1f2328>((</span>hoeken <span style=color:#0550ae>-</span> <span style=color:#0550ae>2</span><span style=color:#1f2328>)</span> <span style=color:#0550ae>*</span> <span style=color:#0550ae>180</span> <span style=color:#0550ae>/</span> hoeken<span style=color:#1f2328>))</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>-</span>rotatie<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>vorm<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>100</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>4</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>45</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>vorm<span style=color:#1f2328>(</span><span style=color:#0550ae>30</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>300</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>80</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>5</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>60</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>done<span style=color:#1f2328>()</span></span></span></code></pre></td></tr></table></div></div><p>Je hoeft niet te weten hoe een functie precies werkt, maar wel hoe je deze moet gebruiken.</p><p>Functie <code>vorm</code> heeft de volgende <em>parameters</em>:</p><ul><li><strong>x</strong>: de horizontale plek in het plaatje. 0 is in het midden. - getallen zijn naar links en + getallen naar rechts.</li><li><strong>y</strong>: de verticale plek in het plaatje. 0 is in het midden. - getallen zijn naar beneden en + getallen naar boven.</li><li><strong>rib</strong>: een vierkant bestaat uit vier lijnen. Deze lijnen heten ribben. Parameter <code>rib</code> is een getal groter dan 0
+passen.</p><p>Hier een voorbeeld van de code voor de functie <code>vorm</code>:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=hl><span class=lnt> 4
+</span></span><span class=hl><span class=lnt> 5
+</span></span><span class=hl><span class=lnt> 6
+</span></span><span class=hl><span class=lnt> 7
+</span></span><span class=hl><span class=lnt> 8
+</span></span><span class=hl><span class=lnt> 9
+</span></span><span class=hl><span class=lnt>10
+</span></span><span class=hl><span class=lnt>11
+</span></span><span class=hl><span class=lnt>12
+</span></span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=hl><span class=lnt>15
+</span></span><span class=hl><span class=lnt>16
+</span></span><span class=lnt>17
+</span><span class=lnt>18
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>from</span> <span class=nn>turtle</span> <span class=kn>import</span> <span class=o>*</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class="line hl"><span class=cl><span class=k>def</span> <span class=nf>vorm</span><span class=p>(</span><span class=n>x</span><span class=p>,</span> <span class=n>y</span><span class=p>,</span> <span class=n>rib</span><span class=p>,</span> <span class=n>hoeken</span><span class=p>,</span> <span class=n>rotatie</span><span class=o>=</span><span class=mi>0</span><span class=p>):</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>goto</span><span class=p>(</span><span class=n>x</span><span class=p>,</span> <span class=n>y</span><span class=p>)</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=n>rotatie</span><span class=p>)</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>pendown</span><span class=p>()</span>
+</span></span><span class="line hl"><span class=cl>    <span class=k>for</span> <span class=n>_</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=n>hoeken</span><span class=p>):</span>
+</span></span><span class="line hl"><span class=cl>        <span class=n>forward</span><span class=p>(</span><span class=n>rib</span><span class=p>)</span>
+</span></span><span class="line hl"><span class=cl>        <span class=n>right</span><span class=p>(</span><span class=mi>180</span> <span class=o>-</span> <span class=p>((</span><span class=n>hoeken</span> <span class=o>-</span> <span class=mi>2</span><span class=p>)</span> <span class=o>*</span> <span class=mi>180</span> <span class=o>/</span> <span class=n>hoeken</span><span class=p>))</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=o>-</span><span class=n>rotatie</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class="line hl"><span class=cl><span class=n>vorm</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>0</span><span class=p>,</span> <span class=mi>100</span><span class=p>,</span> <span class=mi>4</span><span class=p>,</span> <span class=mi>45</span><span class=p>)</span>
+</span></span><span class="line hl"><span class=cl><span class=n>vorm</span><span class=p>(</span><span class=mi>30</span><span class=p>,</span> <span class=mi>300</span><span class=p>,</span> <span class=mi>80</span><span class=p>,</span> <span class=mi>5</span><span class=p>,</span> <span class=mi>60</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>done</span><span class=p>()</span></span></span></code></pre></td></tr></table></div></div><p>Je hoeft niet te weten hoe een functie precies werkt, maar wel hoe je deze moet gebruiken.</p><p>Functie <code>vorm</code> heeft de volgende <em>parameters</em>:</p><ul><li><strong>x</strong>: de horizontale plek in het plaatje. 0 is in het midden. - getallen zijn naar links en + getallen naar rechts.</li><li><strong>y</strong>: de verticale plek in het plaatje. 0 is in het midden. - getallen zijn naar beneden en + getallen naar boven.</li><li><strong>rib</strong>: een vierkant bestaat uit vier lijnen. Deze lijnen heten ribben. Parameter <code>rib</code> is een getal groter dan 0
 dat bepaalt hoe lang elke zijde van de veelhoek is.</li><li><strong>hoeken</strong>: een driehoek heeft 3 hoeken (duh!). Met parameter <code>hoeken</code> kun je aangeven hoeveel hoeken de veelhoek
 moet hebben.</li><li><strong>rotatie</strong>: meestal wordt een vierkant recht getekend dus de bovenste en onderste rib horizontaal en de linker- en
 rechterrib verticaal. Met de parameter <code>rotatie</code> kun je het vierkant (of andere veelhoek) kantelen.</li></ul><p>Op regels 15 en 16 staan voorbeelden van het gebruik van de functie <code>vorm</code>. De eerste is een vierkant midden in het
-plaatje. Het tweede een gekantelde vijfhoek boven in het plaatje.</p><p><strong>Opdracht 6</strong>: Maak eens een achthoek met een rib van 120.<br><strong>Opdracht 7</strong>: Herhaal de aanroep van de <code>vorm</code> functie eens een paar keer met iedere keer andere waarden.</p><p>Je kunt de polygonen ook inkleuren:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">12
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">13
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">14
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">15
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">16
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">17
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">18
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">19
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">20
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">21
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">22
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">23
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">24
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">25
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code class=language-python data-lang=python><span style=display:flex><span><span style=color:#cf222e>from</span> <span style=color:#24292e>turtle</span> <span style=color:#cf222e>import</span> <span style=color:#0550ae>*</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>def</span> <span style=color:#6639ba>vorm</span><span style=color:#1f2328>(</span>x<span style=color:#1f2328>,</span> y<span style=color:#1f2328>,</span> rib<span style=color:#1f2328>,</span> hoeken<span style=color:#1f2328>,</span> rotatie<span style=color:#0550ae>=</span><span style=color:#0550ae>0</span><span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>    goto<span style=color:#1f2328>(</span>x<span style=color:#1f2328>,</span> y<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span>rotatie<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    <span style=color:#cf222e>for</span> _ <span style=color:#0550ae>in</span> <span style=color:#6639ba>range</span><span style=color:#1f2328>(</span>hoeken<span style=color:#1f2328>):</span>
-</span></span><span style=display:flex><span>        forward<span style=color:#1f2328>(</span>rib<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>        right<span style=color:#1f2328>(</span><span style=color:#0550ae>180</span> <span style=color:#0550ae>-</span> <span style=color:#1f2328>((</span>hoeken <span style=color:#0550ae>-</span> <span style=color:#0550ae>2</span><span style=color:#1f2328>)</span> <span style=color:#0550ae>*</span> <span style=color:#0550ae>180</span> <span style=color:#0550ae>/</span> hoeken<span style=color:#1f2328>))</span>
-</span></span><span style=display:flex><span>    penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>-</span>rotatie<span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>vorm<span style=color:#1f2328>(</span><span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>0</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>120</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>8</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>45</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>fillcolor<span style=color:#1f2328>(</span><span style=color:#0a3069>&#34;red&#34;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>begin_fill<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>vorm<span style=color:#1f2328>(</span><span style=color:#0550ae>-</span><span style=color:#0550ae>19</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>-</span><span style=color:#0550ae>46</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>80</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>8</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>45</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>end_fill<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>goto<span style=color:#1f2328>(</span><span style=color:#0550ae>-</span><span style=color:#0550ae>120</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>-</span><span style=color:#0550ae>175</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>color<span style=color:#1f2328>(</span><span style=color:#0a3069>&#34;white&#34;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>write<span style=color:#1f2328>(</span><span style=color:#0a3069>&#34;STOP&#34;</span><span style=color:#1f2328>,</span> font<span style=color:#0550ae>=</span><span style=color:#1f2328>(</span><span style=color:#0a3069>&#39;Arial&#39;</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>36</span><span style=color:#1f2328>,</span> <span style=color:#0a3069>&#39;bold&#39;</span><span style=color:#1f2328>))</span>
-</span></span><span style=display:flex><span>hideturtle<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>done<span style=color:#1f2328>()</span></span></span></code></pre></td></tr></table></div></div><p>Voor het inkleuren van de figuur gaat het eigenlijk alleen maar om regels 17, 18 en 20.<br>Met <code>fillcolor</code> kies je de kleur. Na <code>begin_fill</code> wordt een volgend figuur dat getekend wordt ingekleurd. Om te voorkomen
-dat een daarop volgend figuur ook wordt ingekleurd, gebruik je <code>end_fill</code>.</p><p><strong>Opdracht 8</strong>: Neem de code over en voer deze uit. Er zit een verrassing in! 😉</p><h2 id=cirkels>Cirkels</h2><p>Naast rechte lijnen, kun je met Turtle ook cirkels tekenen. Daarvoor is het commando <code>circle</code>:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code class=language-python data-lang=python><span style=display:flex><span><span style=color:#cf222e>from</span> <span style=color:#24292e>turtle</span> <span style=color:#cf222e>import</span> <span style=color:#0550ae>*</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>circle<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>done<span style=color:#1f2328>()</span></span></span></code></pre></td></tr></table></div></div><p>Het getal 100 op lijn 3 staat voor de diameter van de cirkel.</p><p><strong>Opdracht 9</strong>: Maak de cirkel eens groter.</p><p>Als je cirkels combineert met herhalingen en rotaties, dan kun je mooie figuren als deze maken:</p><p><img src=imgs/cirkels.png alt=cirkels></p><p>De code die hierbij hoort, is:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">2
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">3
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">4
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">5
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">7
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code class=language-python data-lang=python><span style=display:flex><span><span style=color:#cf222e>from</span> <span style=color:#24292e>turtle</span> <span style=color:#cf222e>import</span> <span style=color:#0550ae>*</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span><span style=color:#cf222e>for</span> i <span style=color:#0550ae>in</span> <span style=color:#6639ba>range</span><span style=color:#1f2328>(</span><span style=color:#0550ae>12</span><span style=color:#1f2328>):</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    circle<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>30</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>done<span style=color:#1f2328>()</span></span></span></code></pre></td></tr></table></div></div><p>Door met het aantal (getal 12) en de hoek tussen de cirkels (getal 30) te spelen, kun je het figuur er anders uit
+plaatje. Het tweede een gekantelde vijfhoek boven in het plaatje.</p><p><strong>Opdracht 6</strong>: Maak eens een achthoek met een rib van 120.<br><strong>Opdracht 7</strong>: Herhaal de aanroep van de <code>vorm</code> functie eens een paar keer met iedere keer andere waarden.</p><p>Je kunt de polygonen ook inkleuren:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=hl><span class=lnt>17
+</span></span><span class=hl><span class=lnt>18
+</span></span><span class=lnt>19
+</span><span class=hl><span class=lnt>20
+</span></span><span class=lnt>21
+</span><span class=lnt>22
+</span><span class=lnt>23
+</span><span class=lnt>24
+</span><span class=lnt>25
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>from</span> <span class=nn>turtle</span> <span class=kn>import</span> <span class=o>*</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>def</span> <span class=nf>vorm</span><span class=p>(</span><span class=n>x</span><span class=p>,</span> <span class=n>y</span><span class=p>,</span> <span class=n>rib</span><span class=p>,</span> <span class=n>hoeken</span><span class=p>,</span> <span class=n>rotatie</span><span class=o>=</span><span class=mi>0</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=n>goto</span><span class=p>(</span><span class=n>x</span><span class=p>,</span> <span class=n>y</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=n>rotatie</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=k>for</span> <span class=n>_</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=n>hoeken</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>        <span class=n>forward</span><span class=p>(</span><span class=n>rib</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>        <span class=n>right</span><span class=p>(</span><span class=mi>180</span> <span class=o>-</span> <span class=p>((</span><span class=n>hoeken</span> <span class=o>-</span> <span class=mi>2</span><span class=p>)</span> <span class=o>*</span> <span class=mi>180</span> <span class=o>/</span> <span class=n>hoeken</span><span class=p>))</span>
+</span></span><span class=line><span class=cl>    <span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=o>-</span><span class=n>rotatie</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>vorm</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>0</span><span class=p>,</span> <span class=mi>120</span><span class=p>,</span> <span class=mi>8</span><span class=p>,</span> <span class=mi>45</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class="line hl"><span class=cl><span class=n>fillcolor</span><span class=p>(</span><span class=s2>&#34;red&#34;</span><span class=p>)</span>
+</span></span><span class="line hl"><span class=cl><span class=n>begin_fill</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>vorm</span><span class=p>(</span><span class=o>-</span><span class=mi>19</span><span class=p>,</span> <span class=o>-</span><span class=mi>46</span><span class=p>,</span> <span class=mi>80</span><span class=p>,</span> <span class=mi>8</span><span class=p>,</span> <span class=mi>45</span><span class=p>)</span>
+</span></span><span class="line hl"><span class=cl><span class=n>end_fill</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>goto</span><span class=p>(</span><span class=o>-</span><span class=mi>120</span><span class=p>,</span> <span class=o>-</span><span class=mi>175</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>color</span><span class=p>(</span><span class=s2>&#34;white&#34;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>write</span><span class=p>(</span><span class=s2>&#34;STOP&#34;</span><span class=p>,</span> <span class=n>font</span><span class=o>=</span><span class=p>(</span><span class=s1>&#39;Arial&#39;</span><span class=p>,</span> <span class=mi>36</span><span class=p>,</span> <span class=s1>&#39;bold&#39;</span><span class=p>))</span>
+</span></span><span class=line><span class=cl><span class=n>hideturtle</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>done</span><span class=p>()</span></span></span></code></pre></td></tr></table></div></div><p>Voor het inkleuren van de figuur gaat het eigenlijk alleen maar om regels 17, 18 en 20.<br>Met <code>fillcolor</code> kies je de kleur. Na <code>begin_fill</code> wordt een volgend figuur dat getekend wordt ingekleurd. Om te voorkomen
+dat een daarop volgend figuur ook wordt ingekleurd, gebruik je <code>end_fill</code>.</p><p><strong>Opdracht 8</strong>: Neem de code over en voer deze uit. Er zit een verrassing in! 😉</p><h2 id=cirkels>Cirkels</h2><p>Naast rechte lijnen, kun je met Turtle ook cirkels tekenen. Daarvoor is het commando <code>circle</code>:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=hl><span class=lnt>3
+</span></span><span class=lnt>4
+</span><span class=lnt>5
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>from</span> <span class=nn>turtle</span> <span class=kn>import</span> <span class=o>*</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class="line hl"><span class=cl><span class=n>circle</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>done</span><span class=p>()</span></span></span></code></pre></td></tr></table></div></div><p>Het getal 100 op lijn 3 staat voor de diameter van de cirkel.</p><p><strong>Opdracht 9</strong>: Maak de cirkel eens groter.</p><p>Als je cirkels combineert met herhalingen en rotaties, dan kun je mooie figuren als deze maken:</p><p><img src=imgs/cirkels.png alt=cirkels></p><p>De code die hierbij hoort, is:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=hl><span class=lnt>3
+</span></span><span class=hl><span class=lnt>4
+</span></span><span class=hl><span class=lnt>5
+</span></span><span class=lnt>6
+</span><span class=lnt>7
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>from</span> <span class=nn>turtle</span> <span class=kn>import</span> <span class=o>*</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class="line hl"><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>12</span><span class=p>):</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>circle</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>30</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>done</span><span class=p>()</span></span></span></code></pre></td></tr></table></div></div><p>Door met het aantal (getal 12) en de hoek tussen de cirkels (getal 30) te spelen, kun je het figuur er anders uit
 laten zien.</p><p><strong>Opdracht 10</strong>: Als je de hoek kleiner maakt, bijvoorbeeld 20, heb je dan genoeg cirkels om het figuur helemaal
 rond te maken? Welk getal moet je aanpassen om het figuur weer compleet te krijgen? Moet dit groter of kleiner
-worden?</p><p>Door met kleuren te spelen, wordt de figuur nog mooier:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code class=language-python data-lang=python><span style=display:flex><span><span style=color:#cf222e>from</span> <span style=color:#24292e>turtle</span> <span style=color:#cf222e>import</span> <span style=color:#0550ae>*</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>kleuren <span style=color:#0550ae>=</span> <span style=color:#1f2328>[</span><span style=color:#0a3069>&#34;red&#34;</span><span style=color:#1f2328>,</span> <span style=color:#0a3069>&#34;cyan&#34;</span><span style=color:#1f2328>,</span> <span style=color:#0a3069>&#34;green&#34;</span><span style=color:#1f2328>,</span> <span style=color:#0a3069>&#34;yellow&#34;</span><span style=color:#1f2328>,</span> <span style=color:#0a3069>&#34;purple&#34;</span><span style=color:#1f2328>,</span> <span style=color:#0a3069>&#34;orange&#34;</span><span style=color:#1f2328>,</span> <span style=color:#0a3069>&#34;blue&#34;</span><span style=color:#1f2328>]</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>bgcolor<span style=color:#1f2328>(</span><span style=color:#0a3069>&#34;black&#34;</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>for</span> i <span style=color:#0550ae>in</span> <span style=color:#6639ba>range</span><span style=color:#1f2328>(</span><span style=color:#0550ae>12</span><span style=color:#1f2328>):</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    color<span style=color:#1f2328>(</span>kleuren<span style=color:#1f2328>[</span>i <span style=color:#0550ae>%</span> <span style=color:#0550ae>7</span><span style=color:#1f2328>])</span>
-</span></span><span style=display:flex><span>    circle<span style=color:#1f2328>(</span><span style=color:#0550ae>100</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>    right<span style=color:#1f2328>(</span><span style=color:#0550ae>30</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>done<span style=color:#1f2328>()</span></span></span></code></pre></td></tr></table></div></div><p>Op regel 3 worden de kleuren die we willen gebruiken in een lijstje gezet. Je kunt niet zomaar elke kleur gebruiken en
+worden?</p><p>Door met kleuren te spelen, wordt de figuur nog mooier:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=hl><span class=lnt> 3
+</span></span><span class=hl><span class=lnt> 4
+</span></span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=hl><span class=lnt> 7
+</span></span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>from</span> <span class=nn>turtle</span> <span class=kn>import</span> <span class=o>*</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class="line hl"><span class=cl><span class=n>kleuren</span> <span class=o>=</span> <span class=p>[</span><span class=s2>&#34;red&#34;</span><span class=p>,</span> <span class=s2>&#34;cyan&#34;</span><span class=p>,</span> <span class=s2>&#34;green&#34;</span><span class=p>,</span> <span class=s2>&#34;yellow&#34;</span><span class=p>,</span> <span class=s2>&#34;purple&#34;</span><span class=p>,</span> <span class=s2>&#34;orange&#34;</span><span class=p>,</span> <span class=s2>&#34;blue&#34;</span><span class=p>]</span>
+</span></span><span class="line hl"><span class=cl><span class=n>bgcolor</span><span class=p>(</span><span class=s2>&#34;black&#34;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>12</span><span class=p>):</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>color</span><span class=p>(</span><span class=n>kleuren</span><span class=p>[</span><span class=n>i</span> <span class=o>%</span> <span class=mi>7</span><span class=p>])</span>
+</span></span><span class=line><span class=cl>    <span class=n>circle</span><span class=p>(</span><span class=mi>100</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>right</span><span class=p>(</span><span class=mi>30</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>done</span><span class=p>()</span></span></span></code></pre></td></tr></table></div></div><p>Op regel 3 worden de kleuren die we willen gebruiken in een lijstje gezet. Je kunt niet zomaar elke kleur gebruiken en
 Python snapt geen Nederlands. Voor een overzicht van de kleuren die mogelijk zijn, kun je even kijken naar onze <a href=/instructies/python-turtle/#kleuren-overzicht>Python
 Turtle instructies</a>.<br>Op regel 4 maken we de achtergrond zwart. Hierdoor komen de kleuren in het lijstje beter uit.<br>Op regel 7 wordt een kleur gekozen uit het lijstje en geactiveerd.</p><p><strong>Opdracht 11</strong>: Neem de code over en kies eens wat andere kleuren. Je kunt ook het lijstje korter of langer maken, maar
 dan moet het getal 7 op regel 7 aangepast worden, zodat het gelijk is aan het aantal kleuren in de lijst.</p><h2 id=lissajous>Lissajous</h2><p>Met lijnen, polygonen en cirkels kun je al mooie plaatjes maken. Met een
-<a href=https://nl.wikipedia.org/wiki/Lissajousfiguur>Lissajous</a> wordt het nóg interessanter.</p><p>Met een wiskundige formule worden twee golven gecombineerd:</p><p><img src=imgs/golf.gif alt="Sinussen en cirkel"></p><h3 id=sinus>Sinus</h3><p>Allereerst tekenen we een sinus-golf:</p><p><img src=imgs/sinus.png alt=Sinus-golf></p><p>Dat doe je met deze code:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code class=language-python data-lang=python><span style=display:flex><span><span style=color:#cf222e>from</span> <span style=color:#24292e>turtle</span> <span style=color:#cf222e>import</span> <span style=color:#0550ae>*</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span><span style=color:#cf222e>from</span> <span style=color:#24292e>math</span> <span style=color:#cf222e>import</span> sin
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>penup<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span>goto<span style=color:#1f2328>(</span><span style=color:#0550ae>-</span><span style=color:#0550ae>400</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>0</span><span style=color:#1f2328>)</span>
-</span></span><span style=display:flex><span>pendown<span style=color:#1f2328>()</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>for</span> i <span style=color:#0550ae>in</span> <span style=color:#6639ba>range</span><span style=color:#1f2328>(</span><span style=color:#0550ae>-</span><span style=color:#0550ae>400</span><span style=color:#1f2328>,</span> <span style=color:#0550ae>400</span><span style=color:#1f2328>):</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    goto<span style=color:#1f2328>(</span>i<span style=color:#1f2328>,</span> <span style=color:#0550ae>100</span> <span style=color:#0550ae>*</span> sin<span style=color:#1f2328>((</span>i <span style=color:#0550ae>+</span> <span style=color:#0550ae>400</span><span style=color:#1f2328>)</span> <span style=color:#0550ae>/</span> <span style=color:#0550ae>50</span><span style=color:#1f2328>))</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>done<span style=color:#1f2328>()</span></span></span></code></pre></td></tr></table></div></div><p><strong>Let op: zorg dat je regel 2 overneemt, anders wordt het <code>sinus</code> commando niet herkend.</strong></p><p>Het commando <code>sin</code> zorgt hier voor de golfvorm. Afhankelijk van het getal dat je als parameter mee geeft, gaat de golf
-sneller of langzamer.</p><p><strong>Opdracht 12</strong>: Vervang getal 50 op regel 8 eens door een groter of kleiner getal. Wat gebeurt er?<br><strong>Opdracht 13</strong>: Vervang getal 100 op regel 8 eens door een groter of kleiner getal. Wat gebeurt er?</p><h3 id=lissajous-1>Lissajous</h3><p>Als we twee sinussen in één formule combineren, dan kun je een Lissajous tekenen. Kijk eens naar de volgende code:</p><div class=highlight><div style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><table style=border-spacing:0;padding:0;margin:0;border:0><tr><td style=vertical-align:top;padding:0;margin:0;border:0><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 1
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 2
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 3
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 4
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 5
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 6
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 7
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 8
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f"> 9
-</span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">10
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">11
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">12
-</span></span><span style=background-color:#e5e5e5><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">13
-</span></span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">14
-</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f">15
-</span></code></pre></td><td style=vertical-align:top;padding:0;margin:0;border:0;width:100%><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;display:grid><code class=language-python data-lang=python><span style=display:flex><span><span style=color:#cf222e>from</span> <span style=color:#24292e>turtle</span> <span style=color:#cf222e>import</span> <span style=color:#0550ae>*</span>
-</span></span><span style=display:flex><span><span style=color:#cf222e>from</span> <span style=color:#24292e>math</span> <span style=color:#cf222e>import</span> sin
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>a <span style=color:#0550ae>=</span> <span style=color:#0550ae>4</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>b <span style=color:#0550ae>=</span> <span style=color:#0550ae>3</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>x <span style=color:#0550ae>=</span> <span style=color:#0550ae>0</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>y <span style=color:#0550ae>=</span> <span style=color:#0550ae>0</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>s <span style=color:#0550ae>=</span> <span style=color:#0550ae>300</span>
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span><span style=color:#cf222e>for</span> i <span style=color:#0550ae>in</span> <span style=color:#6639ba>range</span><span style=color:#1f2328>(</span><span style=color:#0550ae>1000</span><span style=color:#1f2328>):</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    goto<span style=color:#1f2328>(</span>s <span style=color:#0550ae>*</span> sin<span style=color:#1f2328>(</span>x<span style=color:#0550ae>/</span><span style=color:#0550ae>150</span><span style=color:#1f2328>),</span> s <span style=color:#0550ae>*</span> sin<span style=color:#1f2328>(</span>y<span style=color:#0550ae>/</span><span style=color:#0550ae>150</span><span style=color:#1f2328>))</span>
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    x <span style=color:#0550ae>+=</span> a
-</span></span><span style=display:flex;background-color:#e5e5e5><span>    y <span style=color:#0550ae>+=</span> b
-</span></span><span style=display:flex><span>
-</span></span><span style=display:flex><span>done<span style=color:#1f2328>()</span></span></span></code></pre></td></tr></table></div></div><p>Op regel 11 zie je de combinatie van twee sinussen in het <code>goto</code> commando. Met dit commando verschuif je de pen
+<a href=https://nl.wikipedia.org/wiki/Lissajousfiguur>Lissajous</a> wordt het nóg interessanter.</p><p>Met een wiskundige formule worden twee golven gecombineerd:</p><p><img src=imgs/golf.gif alt="Sinussen en cirkel"></p><h3 id=sinus>Sinus</h3><p>Allereerst tekenen we een sinus-golf:</p><p><img src=imgs/sinus.png alt=Sinus-golf></p><p>Dat doe je met deze code:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=hl><span class=lnt> 2
+</span></span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=hl><span class=lnt> 8
+</span></span><span class=lnt> 9
+</span><span class=lnt>10
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>from</span> <span class=nn>turtle</span> <span class=kn>import</span> <span class=o>*</span>
+</span></span><span class="line hl"><span class=cl><span class=kn>from</span> <span class=nn>math</span> <span class=kn>import</span> <span class=n>sin</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>goto</span><span class=p>(</span><span class=o>-</span><span class=mi>400</span><span class=p>,</span> <span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>pendown</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=o>-</span><span class=mi>400</span><span class=p>,</span> <span class=mi>400</span><span class=p>):</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>goto</span><span class=p>(</span><span class=n>i</span><span class=p>,</span> <span class=mi>100</span> <span class=o>*</span> <span class=n>sin</span><span class=p>((</span><span class=n>i</span> <span class=o>+</span> <span class=mi>400</span><span class=p>)</span> <span class=o>/</span> <span class=mi>50</span><span class=p>))</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>done</span><span class=p>()</span></span></span></code></pre></td></tr></table></div></div><p><strong>Let op: zorg dat je regel 2 overneemt, anders wordt het <code>sinus</code> commando niet herkend.</strong></p><p>Het commando <code>sin</code> zorgt hier voor de golfvorm. Afhankelijk van het getal dat je als parameter mee geeft, gaat de golf
+sneller of langzamer.</p><p><strong>Opdracht 12</strong>: Vervang getal 50 op regel 8 eens door een groter of kleiner getal. Wat gebeurt er?<br><strong>Opdracht 13</strong>: Vervang getal 100 op regel 8 eens door een groter of kleiner getal. Wat gebeurt er?</p><h3 id=lissajous-1>Lissajous</h3><p>Als we twee sinussen in één formule combineren, dan kun je een Lissajous tekenen. Kijk eens naar de volgende code:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=hl><span class=lnt> 4
+</span></span><span class=hl><span class=lnt> 5
+</span></span><span class=hl><span class=lnt> 6
+</span></span><span class=hl><span class=lnt> 7
+</span></span><span class=hl><span class=lnt> 8
+</span></span><span class=lnt> 9
+</span><span class=hl><span class=lnt>10
+</span></span><span class=hl><span class=lnt>11
+</span></span><span class=hl><span class=lnt>12
+</span></span><span class=hl><span class=lnt>13
+</span></span><span class=lnt>14
+</span><span class=lnt>15
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>from</span> <span class=nn>turtle</span> <span class=kn>import</span> <span class=o>*</span>
+</span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>math</span> <span class=kn>import</span> <span class=n>sin</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class="line hl"><span class=cl><span class=n>a</span> <span class=o>=</span> <span class=mi>4</span>
+</span></span><span class="line hl"><span class=cl><span class=n>b</span> <span class=o>=</span> <span class=mi>3</span>
+</span></span><span class="line hl"><span class=cl><span class=n>x</span> <span class=o>=</span> <span class=mi>0</span>
+</span></span><span class="line hl"><span class=cl><span class=n>y</span> <span class=o>=</span> <span class=mi>0</span>
+</span></span><span class="line hl"><span class=cl><span class=n>s</span> <span class=o>=</span> <span class=mi>300</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class="line hl"><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>1000</span><span class=p>):</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>goto</span><span class=p>(</span><span class=n>s</span> <span class=o>*</span> <span class=n>sin</span><span class=p>(</span><span class=n>x</span><span class=o>/</span><span class=mi>150</span><span class=p>),</span> <span class=n>s</span> <span class=o>*</span> <span class=n>sin</span><span class=p>(</span><span class=n>y</span><span class=o>/</span><span class=mi>150</span><span class=p>))</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>x</span> <span class=o>+=</span> <span class=n>a</span>
+</span></span><span class="line hl"><span class=cl>    <span class=n>y</span> <span class=o>+=</span> <span class=n>b</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>done</span><span class=p>()</span></span></span></code></pre></td></tr></table></div></div><p>Op regel 11 zie je de combinatie van twee sinussen in het <code>goto</code> commando. Met dit commando verschuif je de pen
 over het plaatje. Met de eerste parameter horizontaal en met de tweede verticaal. Door voor beiden een sinus te
 gebruiken, schuift de pen zowel horizontaal en verticaal.</p><p><img src=imgs/4-3-lissajous.png alt="4 - 3 lissajous"></p><p><strong>Opdracht 14</strong>: Neem de code over en voer het uit. Zie je hetzelfde plaatje als hierboven?<br><strong>Opdracht 15</strong>: Maak de waarde voor s (regel 8) eens kleiner? Wat gebeurt er? En als je het groter maakt?<br><strong>Opdracht 16</strong>: Variabelen <em>a</em> en <em>b</em> bepalen de vorm van de Lissajous. Probeer eens andere waarden, zoals bijvoorbeeld
 <em>a</em> = 18 en <em>b</em> = 19. Hoe ziet dat er uit? En als <em>a</em> en <em>b</em> 4 zijn? Of 1 en 2?</p><h2 id=tot-slot>Tot slot</h2><p>Zoals je ziet kun je met Python Turtle leuke kunststukjes maken. Gebruik je fantasie, maar vooral: durf te proberen met

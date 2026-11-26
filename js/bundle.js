@@ -1,44 +1,24 @@
-let mainNav = document.getElementById("js-menu");
-let navBarToggle = document.getElementById("js-menu-toggle");
+const mainNav = document.getElementById("js-menu");
+const navBarToggle = document.getElementById("js-menu-toggle");
+
+navBarToggle.hidden = false;
+mainNav.classList.add("menu-collapsible");
+
+function setMenuOpen(open) {
+  mainNav.classList.toggle("active", open);
+  navBarToggle.setAttribute("aria-expanded", String(open));
+}
 
 navBarToggle.addEventListener("click", function() {
-  mainNav.classList.toggle("active");
+  setMenuOpen(navBarToggle.getAttribute("aria-expanded") !== "true");
 });
-;
-var show = function(elem) {
-    elem.style.display = "block";
-}
 
-var hide = function(elem) {
-    elem.style.display = "none";
-}
-
-var toggle = function(elem) {
-    if (window.getComputedStyle(elem).display == "block") {
-        hide(elem);
-    } else {
-        show(elem);
-    }
-}
-
-document.addEventListener('click', function(event) {
-    if (!(event.target.classList.contains("toggle_header") || event.target.classList.contains("toggle_header_open"))) return;
-    var parentElement = event.target.parentElement;
-    var parentElementChildren = parentElement.children;
-    for (var i = 0; i < parentElementChildren.length; i ++) {
-        var childElement = parentElementChildren[i];
-        if (!(childElement.classList.contains("toggle_header") || childElement.classList.contains("toggle_header_open"))) {
-            toggle(childElement);
-        }
-    }
-    if (event.target.classList.contains("toggle_header")) {
-        event.target.classList.remove("toggle_header");
-        event.target.classList.add("toggle_header_open");
-    } else {
-        event.target.classList.remove("toggle_header_open");
-        event.target.classList.add("toggle_header");
-    }
-}, false);
+document.addEventListener("keydown", function(event) {
+  if (event.key === "Escape" && mainNav.classList.contains("active")) {
+    setMenuOpen(false);
+    navBarToggle.focus();
+  }
+});
 
 ;
 /**
