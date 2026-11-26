@@ -16,11 +16,12 @@ De dagelijkse leiding is in handen van de Champion, op dit moment Bas. Verder he
 <div class="team-mentors">
 <ul class="mentor-list">
     <li>Bas</li>
+    <li>Bram</li>
     <li>Claudia</li>
     <li>Edwin</li>
     <li>Joachim</li>
+    <li>Martan</li>
     <li>Maud-Marit</li>
-    <li>Natasha</li>
     <li>Oscar</li>
     <li>Rik</li>
     <li>Sijmen</li>
