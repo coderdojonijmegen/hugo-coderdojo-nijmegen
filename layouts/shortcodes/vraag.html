@@ -1,0 +1,13 @@
+{{- $type := .Get "type" -}}
+{{- $answer := strings.TrimSpace (default "" (.Get "antwoord")) -}}
+{{- $content := .Page.RenderString (dict "display" "block") .Inner -}}
+{{- $choices := findRE `<input[^>]*type="checkbox"[^>]*>` $content -}}
+{{- $correct := findRE `\schecked(?:=""|="checked")?(?:[\s/>])` (delimit $choices " ") -}}
+{{- if not (and .Page.Params.guided (in (slice "single" "multiple" "text") $type)) -}}
+    {{- errorf "vraag requires guided: true and type single, multiple or text at %s" .Position -}}
+{{- else if or (and (eq $type "text") (not $answer)) (and (ne $type "text") (lt (len $choices) 2)) (and (eq $type "single") (ne (len $correct) 1)) (and (eq $type "multiple") (lt (len $correct) 2)) -}}
+    {{- errorf "vraag requires an antwoord for text, two choices with one correct answer for single, or at least two correct choices for multiple at %s" .Position -}}
+{{- end -}}
+<div class="guided-question" data-question-type="{{ $type }}"{{ if eq $type "text" }} data-answer="{{ $answer }}"{{ end }}>
+    {{- replaceRE `(<input[^>]*?)\schecked(?:=""|="checked")?([\s/>])` "${1} data-correct=\"true\"${2}" $content | safeHTML -}}
+</div>

@@ -2,6 +2,7 @@ baseURL = "/"
 languageCode = "nl-nl"
 title = "CoderDojo Nijmegen"
 ignoreLogs = ['error-remote-getjson']
+ignoreFiles = ['(?i)(^|[/\\])(agents|readme)\.md$']
 
 [menu]
 

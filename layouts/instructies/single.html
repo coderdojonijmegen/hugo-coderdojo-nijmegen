@@ -9,4 +9,9 @@
     </div>
 </article>
 
+{{ if eq .Params.guided true }}
+    {{ $guided := resources.Get "js/guided-instruction.js" }}
+    <script defer src="{{ $guided.RelPermalink }}"></script>
+{{ end }}
+
 {{ partial "footer" . }}
