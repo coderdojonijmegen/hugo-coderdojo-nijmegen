@@ -47,6 +47,7 @@
 
         for (const { heading: stepHeading, content } of subjectSteps) {
             const panel = document.createElement("div");
+            stepHeading.hidden = true;
             panel.hidden = true;
             panel.append(...content);
             body.append(stepHeading, panel);
@@ -72,11 +73,24 @@
     const next = document.createElement("button");
     next.className = "guided-action";
     next.type = "button";
+    let activeStep;
 
-    function showStep({ panel, details, summary, body }) {
+    function showStep(step) {
+        const { heading, panel, details, summary, body } = step;
+        if (activeStep) {
+            activeStep.heading.hidden = true;
+            activeStep.panel.hidden = true;
+            if (activeStep.details !== details) {
+                activeStep.details.open = false;
+                activeStep.body.hidden = true;
+                activeStep.summary.setAttribute("aria-disabled", "true");
+            }
+        }
+        activeStep = step;
         body.hidden = false;
         summary.removeAttribute("aria-disabled");
         details.open = true;
+        heading.hidden = false;
         panel.hidden = false;
     }
 
@@ -187,7 +201,6 @@
             heading.focus();
         }
     }
-    for (let index = 0; index < restoredIndex; index++) revealStep(index, false, true);
     revealStep(restoredIndex, false, restoredCompletion);
 
     function revealLinkedStep(hash) {
@@ -198,6 +211,7 @@
             return;
         }
         const target = document.getElementById(id);
+        if (target?.closest("[hidden]")) return;
         const details = target?.closest(".guided-subject");
         if (details && !details.firstElementChild.hasAttribute("aria-disabled") && !details.open) {
             details.open = true;
