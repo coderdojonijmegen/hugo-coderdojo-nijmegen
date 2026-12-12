@@ -1315,11 +1315,7 @@ komt van alles kijken bij de organisatie van een dojo. Heb je interesse? Stuur d
  &lt;script src="ninja-chat.js"&gt;&lt;/script&gt;
 
 &lt;/body&gt;
-&lt;/html&gt;</description></item><item><title/><link>/instructies/javascript-snake/readme/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/instructies/javascript-snake/readme/</guid><description>&lt;h1 id="javascript-snake"&gt;Javascript Snake&lt;/h1&gt;
-&lt;p&gt;De &lt;a href="_index.md"&gt;instructie&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;img src="snake.png" alt="Snake"&gt;&lt;/p&gt;
-&lt;h2 id="licentie"&gt;Licentie&lt;/h2&gt;
-&lt;p&gt;Deze instructies worden, net als alle andere instructies van CoderDojo Nijmegen, aangeboden onder een &lt;a href="http://creativecommons.org/licenses/by-nc-sa/4.0/"&gt;Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licentie&lt;/a&gt;.&lt;/p&gt;</description></item><item><title/><link>/instructies/javascript-snake/snake/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/instructies/javascript-snake/snake/</guid><description>&lt;!DOCTYPE html&gt;
+&lt;/html&gt;</description></item><item><title/><link>/instructies/javascript-snake/snake/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/instructies/javascript-snake/snake/</guid><description>&lt;!DOCTYPE html&gt;
 &lt;html lang="en"&gt;
 &lt;head&gt;
  &lt;meta charset="UTF-8"&gt;
