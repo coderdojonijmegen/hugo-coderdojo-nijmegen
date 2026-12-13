@@ -4,7 +4,7 @@
 <h1>{{ .Params.title }}</h1>
 <article class="instructie{{ if and (gt .WordCount 100) (.Params.toc) }} met-toc{{ end }}">
     {{ partial "toc" . }}
-    <div class="instructie-inhoud">
+    <div class="instructie-inhoud{{ if eq .Params.guided true }} guided-divider-heading{{ end }}">
         {{ .Content }}
     </div>
 </article>

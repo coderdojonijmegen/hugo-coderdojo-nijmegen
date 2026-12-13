@@ -1,6 +1,7 @@
 (() => {
     const instruction = document.querySelector(".instructie-inhoud");
     if (!instruction) return;
+    const dividerHeadings = instruction.classList.contains("guided-divider-heading");
     const elements = Array.from(instruction.children);
     const stepsIndex = elements.findIndex(
         (element) => element.tagName === "H2" && element.textContent.trim() === "Stappen",
@@ -45,12 +46,19 @@
         heading.before(details);
         details.append(summary, body);
         summary.append(heading);
+        if (dividerHeadings) {
+            const hint = document.createElement("span");
+            hint.className = "guided-subject-hint";
+            hint.setAttribute("aria-hidden", "true");
+            summary.append(hint);
+        }
         body.append(...introduction);
 
         for (const { heading: stepHeading, content } of subjectSteps) {
             const panel = document.createElement("div");
             stepHeading.hidden = true;
             panel.hidden = true;
+            panel.id = `guided-panel-${steps.length}`;
             panel.append(...content);
             body.append(stepHeading, panel);
             steps.push({ heading: stepHeading, panel, details, summary, body });
@@ -136,7 +144,23 @@
             heading.hidden = false;
 
             const link = heading.querySelector(":scope > .guided-step-link");
-            if (visible) {
+            if (dividerHeadings) {
+                let button = link;
+                if (!button) {
+                    button = document.createElement("button");
+                    button.className = "guided-step-link";
+                    button.type = "button";
+                    button.append(...heading.childNodes);
+                    button.setAttribute("aria-controls", panel.id);
+                    button.addEventListener("click", () => {
+                        if (panel.hidden) revealStep(index, false);
+                        else panel.hidden = true;
+                        button.setAttribute("aria-expanded", String(!panel.hidden));
+                    });
+                    heading.append(button);
+                }
+                button.setAttribute("aria-expanded", String(visible));
+            } else if (visible) {
                 if (link) link.replaceWith(...link.childNodes);
             } else if (!link) {
                 const button = document.createElement("button");
