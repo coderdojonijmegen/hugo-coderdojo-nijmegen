@@ -711,6 +711,12 @@ footer {
     }
 }
 
+.guided-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
 .guided-action {
     background: $purple;
     color: white;
@@ -735,6 +741,52 @@ footer {
     }
 }
 
+.guided-action.guided-action-secondary {
+    background: white;
+    color: $purple;
+
+    &:hover:not(:disabled) {
+        background: mix($purple, white, 8%);
+    }
+}
+
+.guided-restart-dialog {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: calc(100% - 2rem);
+    max-width: 34rem;
+    max-height: calc(100% - 2rem);
+    overflow: auto;
+    padding: 1.5rem;
+    border: 0;
+    border-radius: 0.75rem;
+    background: white;
+    color: $fontColor;
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.25);
+
+    > h2 {
+        margin-top: 0;
+    }
+
+    &::backdrop {
+        background: rgba(0, 0, 0, 0.3);
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(5px);
+    }
+}
+
+.guided-step-link {
+    background: none;
+    border: 0;
+    color: $purple;
+    cursor: pointer;
+    font: inherit;
+    text-align: start;
+    text-decoration: underline;
+}
+
+.guided-success,
 .guided-celebration,
 .guided-question {
     background: mix($teal, white, 12%);
@@ -744,6 +796,7 @@ footer {
     padding: 1rem;
 }
 
+p.guided-success,
 p.guided-celebration {
     color: $purple;
     font-weight: bold;
