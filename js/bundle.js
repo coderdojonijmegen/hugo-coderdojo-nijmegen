@@ -49,7 +49,7 @@ var translationsAll=function(){'use strict';function e(e){return e&&e["default"]
     var docView
     var svg
     // Parse the source code
-    doc = scratchblocks.parse(codeBlock.innerHTML, {languages: ['en','nl']})
+    doc = scratchblocks.parse(codeBlock.textContent, {languages: ['en','nl']})
 
     // // Create a DocView with your chosen style
     docView = scratchblocks.newView(doc, {
