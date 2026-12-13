@@ -94,7 +94,13 @@
     const additionalIndex = elements.findIndex(
         (element, index) => index > stepsIndex && element.tagName === "H2",
     );
-    const additionalContent = additionalIndex === -1 ? [] : elements.slice(additionalIndex);
+    let licenseSection = false;
+    const additionalContent = additionalIndex === -1 ? [] : elements.slice(additionalIndex).filter((element) => {
+        if (element.tagName === "H2") {
+            licenseSection = element.textContent.trim() === "Licentie";
+        }
+        return !licenseSection;
+    });
     const additionalIds = new Set(additionalContent.flatMap((element) => [
         element.id,
         ...Array.from(element.querySelectorAll("[id]"), (child) => child.id),
