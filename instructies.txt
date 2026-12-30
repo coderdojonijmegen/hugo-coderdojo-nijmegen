@@ -30,3 +30,4 @@ coderdojonijmegen/javascript-snake content/instructies/javascript-snake
 coderdojonijmegen/sonic-pi content/instructies/sonic-pi
 coderdojonijmegen/python-codecarbon content/instructies/python-codecarbon
 coderdojonijmegen/scratch-kerstslee content/instructies/scratch-kerstslee
+coderdojonijmegen/scratch-vuurwerk content/instructies/scratch-vuurwerk
