@@ -1,0 +1,89 @@
+<!doctype html><html lang=nl-nl><head><meta charset=utf-8><title>Scratch - Vuurwerk tekenen</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=mobile-web-app-capable content="yes"><link rel=stylesheet href=/css/style.min.f256a0cdbd59054292b9cb4a802f9ed51d1f98922a19a96cbf9a2f930a1139ec.css><link rel=icon href=/imgs/icon-512x512.png><meta property="og:title" content="CoderDojo Nijmegen - Scratch - Vuurwerk tekenen"><meta property="og:type" content="website"><meta property="og:image" content="https://coderdojo-nijmegen.nl/imgs/logo_coderdojo_nijmegen-zwart.png"><meta property="og:url" content="https://coderdojo-nijmegen.nl/instructies/scratch-vuurwerk/"><meta property="og:description" content="Teken vuurwerk in Scratch. Laat het groeien en vervagen en maak een nieuwjaarskaart met een vuurwerkshow in je eigen kleuren."></head><body><a class=skip-link href=#main-content>Ga naar de inhoud</a><header class=teal-background><nav aria-label=Hoofdnavigatie><button class=menu-toggle id=js-menu-toggle type=button aria-label=Menu aria-expanded=false aria-controls=js-menu hidden>
+<svg width="28" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M2 5h24M2 12h24M2 19h24"/></svg>
+</button>
+<logo><a href=/><img src=/imgs/logo_coderdojo_nijmegen.png alt="logo CoderDojo"></a></logo><ul id=js-menu class=menu><li><a href=/nieuws/>nieuws</a></li><li><a href=/dojos/>dojos</a></li><li><a href=/instructies/>instructies</a></li><li><a href=/onderwerpen/>onderwerpen</a></li><li><a href=/meehelpen/>meehelpen</a></li><li><a href=/team/>team</a></li><li><a href=/stichting/>stichting</a></li><li><a href=/zoeken/>zoeken</a></li></ul></nav></header><main id=main-content tabindex=-1><breadcrumbs><ul><li><a href=/>home</a></li><li>/ <a href=/instructies>instructies</a></li><li>/ <a href=/instructies/scratch-vuurwerk>scratch-vuurwerk</a></li></ul></breadcrumbs><h1>Scratch - Vuurwerk tekenen</h1><article class="instructie met-toc"><aside class=toc><header><h2>Inhoud</h2></header><nav id=TableOfContents><ul><li><a href=#wat-heb-je-nodig>Wat heb je nodig?</a></li><li><a href=#stappen>Stappen</a><ul><li><a href=#teken-de-stralen>Teken de stralen</a></li><li><a href=#laat-het-vuurwerk-groeien>Laat het vuurwerk groeien</a></li><li><a href=#laat-het-vuurwerk-vervagen>Laat het vuurwerk vervagen</a></li><li><a href=#maak-een-vuurwerkshow>Maak een vuurwerkshow</a></li></ul></li><li><a href=#uitdagingen>Uitdagingen</a></li><li><a href=#licentie>Licentie</a></li></ul></nav></aside><div class="instructie-inhoud guided-divider-heading"><p>Teken vuurwerk in Scratch. Laat het groeien en vervagen en maak een nieuwjaarskaart met een vuurwerkshow in je eigen kleuren.</p><p>Je begint met één straal. Door de pen telkens een stukje te draaien, teken je een heel vuurwerk. Daarna teken je het steeds een beetje groter en laat je het langzaam verdwijnen. Als laatste laat je Scratch zelf kiezen waar het volgende vuurwerk verschijnt.</p><h2 id=wat-heb-je-nodig>Wat heb je nodig?</h2><ul><li>Een computer met een browser en de <a href=https://scratch.mit.edu/projects/editor/>Scratch-editor</a>.</li><li>Het <a href=vuurwerk-start.sb3>startproject</a> met een sterrenhemel, een tekensprite en een gouden nieuwjaarsgroet.</li><li>Ongeveer twee uur. Na <strong>Laat de stralen één voor één verschijnen</strong> heb je al een klein vuurwerk dat je kunt laten zien.</li></ul><p>Heb je nog nooit een variabele of een eigen blok gemaakt? Die maken we samen tijdens de stappen.</p><h2 id=stappen>Stappen</h2><h3 id=teken-de-stralen>Teken de stralen</h3><h4 id=teken-één-straal>Teken één straal</h4><p>Download het startproject. Open de Scratch-editor en kies <strong>Bestand → Laden vanaf je computer</strong>. Selecteer de sprite <strong>Vuurwerk</strong>. Klik linksonder op <strong>Voeg een uitbreiding toe</strong> en kies <strong>Pen</strong>. Nu kun je de groene penblokken gebruiken.</p><p>Bouw deze stapel blokken bij <strong>Vuurwerk</strong>. Met <strong>verdwijn</strong> verstop je de sprite. De lijn die hij tekent blijft zichtbaar. Klik op het kleurvak van <strong>maak penkleur</strong> en kies lichtblauw.</p><div class=scratch>wanneer op @greenFlag wordt geklikt
+verdwijn
+maak penkleur [#71d5ff]
+maak pendikte (2)
+wis alles
+pen op
+richt naar (0) graden
+ga naar x: (0) y: (40)
+pen neer
+neem (50) stappen
+pen op</div><p><strong>Test het:</strong> klik op de groene vlag. Zie je één lijn omhoog vanuit de lucht? Probeer even 25 stappen. Zet de lengte daarna terug op 50.</p><h4 id=teken-drie-stralen-uit-hetzelfde-punt>Teken drie stralen uit hetzelfde punt</h4><p>Laat de blokken boven de eerste lijn staan, tot en met <strong>richt naar 0 graden</strong>. Zet de vier blokken vanaf <strong>ga naar x: 0 y: 40</strong> binnen <strong>herhaal 3</strong>. Voeg onderaan in de lus een draai naar rechts toe. Met de pen omhoog kan de sprite terug naar het beginpunt zonder een lijn te trekken.</p><div class=scratch>herhaal (3)
+ga naar x: (0) y: (40)
+pen neer
+neem (50) stappen
+pen op
+draai @turnRight (30) graden
+einde</div><p><strong>Test het:</strong> klik op de groene vlag. Zie je drie stralen die op dezelfde plek beginnen?</p><h4 id=laat-de-stralen-één-voor-één-verschijnen>Laat de stralen één voor één verschijnen</h4><p>Verander <strong>herhaal 3</strong> in <strong>herhaal 12</strong>. Zet na de draai, nog binnen de lus, <strong>wacht 0.1 sec.</strong>. Met twaalf draaien van 30 graden ga je één keer helemaal rond.</p><p><strong>Test het:</strong> klik op de groene vlag. Zie je het vuurwerk straal voor straal verschijnen?</p><h3 id=laat-het-vuurwerk-groeien>Laat het vuurwerk groeien</h3><h4 id=teken-een-klein-en-een-groot-vuurwerk>Teken een klein en een groot vuurwerk</h4><p>Maak bij <strong>Mijn blokken</strong> een eigen blok. Bouw de naam op met de tekst <strong>teken vuurwerk op x:</strong>, een getalinvoer <strong>x</strong>, het label <strong>y:</strong>, een getalinvoer <strong>y</strong>, het label <strong>lengte:</strong> en een getalinvoer <strong>lengte</strong>. De knop <strong>Voeg een invoer toe: getal of tekst</strong> maakt een invoer. Met <strong>Voeg een label toe</strong> voeg je tekst tussen de invoeren toe.</p><p>Vink linksonder <strong>Voer uit zonder het scherm te verversen</strong> aan en klik op <strong>OK</strong>. Scratch laat het beeld pas zien als alle twaalf stralen getekend zijn.</p><p><img src=images/maak-een-blok.png alt="Het venster Maak een blok met de invoeren x, y en lengte. Linksonder is Voer uit zonder het scherm te verversen aangevinkt."></p><p>Verplaats <strong>wis alles</strong>, <strong>pen op</strong>, <strong>richt naar 0 graden</strong> en de lus onder het nieuwe <strong>definieer</strong>-blok. Haal de wachttijd uit de lus. Sleep de roze invoeren uit het <strong>definieer</strong>-blok naar de juiste vakjes.</p><div class=scratch>definieer teken vuurwerk op x: (x) y: (y) lengte: (lengte)
+wis alles
+pen op
+richt naar (0) graden
+herhaal (12)
+ga naar x: (x) y: (y)
+pen neer
+neem (lengte) stappen
+pen op
+draai @turnRight (30) graden
+einde</div><p>Onder de groene vlag staan nu <strong>verdwijn</strong>, <strong>maak penkleur</strong> en <strong>maak pendikte</strong>. Voeg de drie onderste blokken uit het voorbeeld toe. Pak het gewone roze <strong>teken vuurwerk</strong>-blok uit <strong>Mijn blokken</strong>.</p><div class=scratch>wanneer op @greenFlag wordt geklikt
+verdwijn
+maak penkleur [#71d5ff]
+maak pendikte (2)
+teken vuurwerk op x: (0) y: (40) lengte: (10) :: custom
+wacht (1) sec.
+teken vuurwerk op x: (0) y: (40) lengte: (50) :: custom</div><p><strong>Test het:</strong> klik op de groene vlag. Zie je eerst een klein vuurwerk en één seconde later een groot vuurwerk op dezelfde plek?</p><h4 id=maak-tien-tussenstapjes>Maak tien tussenstapjes</h4><p>Maak bij <strong>Variabelen</strong> de variabele <strong>stap</strong>. Kies <strong>Alleen voor deze sprite</strong>. Een variabele bewaart een getal dat kan veranderen. We gebruiken <strong>stap</strong> om bij te houden welk beeld we tekenen.</p><p>Vervang alles onder <strong>maak pendikte</strong> door de blokken hieronder. Laat je <strong>definieer teken vuurwerk</strong>-stapel staan. Het groene rekenblok <strong>( ) * ( )</strong> vind je bij <strong>Functies</strong>. Sleep <strong>stap</strong> in het eerste vakje. De wachttijd staat tussen twee tekenbeurten, zodat je de groei kunt zien.</p><div class=scratch>maak [stap v] (0)
+herhaal (10)
+verander [stap v] met (1)
+teken vuurwerk op x: (0) y: (40) lengte: ((stap) * (5)) :: custom
+wacht (0.05) sec.
+einde</div><p><strong>Test het:</strong> klik op de groene vlag. Zie je de stralen groeien van 5 naar 50 stappen? Je kunt <strong>stap</strong> op het speelveld laten staan om mee te tellen. Haal daarna bij <strong>Variabelen</strong> het vinkje weg.</p><p>Verschijnen de stralen nog één voor één? Klik met de rechtermuisknop op het roze <strong>teken vuurwerk</strong>-blok en kies <strong>Bewerk</strong>. Controleer of <strong>Voer uit zonder het scherm te verversen</strong> is aangevinkt. Klik op <strong>OK</strong> en test opnieuw.</p><h3 id=laat-het-vuurwerk-vervagen>Laat het vuurwerk vervagen</h3><h4 id=gebruik-stap-opnieuw-om-te-vervagen>Gebruik stap opnieuw om te vervagen</h4><p>Laat je eerste <strong>herhaal 10</strong>-blok staan. Deze lus laat de stralen groeien. Klik onder de hele groeilus een nieuw <strong>maak stap 0</strong>-blok vast. Klik daaronder een tweede <strong>herhaal 10</strong>-blok vast. Die tweede lus laat de stralen verdwijnen.</p><p>Gebruik in de tweede lus steeds lengte 50. Kies <strong>doorzichtigheid</strong> in het keuzemenu van <strong>maak pen kleur 50</strong> en vul <strong>stap × 10</strong> in. De doorzichtigheid loopt op van 10 tot 100.</p><p>Zet ook direct onder <strong>maak pendikte</strong> een blok dat de doorzichtigheid op 0 zet. Daarmee begint het vuurwerk bij elke klik op de vlag weer zichtbaar. Hieronder staat de volledige stapel onder de groene vlag.</p><div class=scratch>wanneer op @greenFlag wordt geklikt
+verdwijn
+maak penkleur [#71d5ff]
+maak pendikte (2)
+maak pen [doorzichtigheid v] (0)
+maak [stap v] (0)
+herhaal (10)
+verander [stap v] met (1)
+teken vuurwerk op x: (0) y: (40) lengte: ((stap) * (5)) :: custom
+wacht (0.05) sec.
+einde
+maak [stap v] (0)
+herhaal (10)
+verander [stap v] met (1)
+maak pen [doorzichtigheid v] ((stap) * (10))
+teken vuurwerk op x: (0) y: (40) lengte: (50) :: custom
+wacht (0.15) sec.
+einde</div><p><strong>Test het:</strong> klik op de groene vlag en kijk naar het vuurwerk. Zodra het is uitgegroeid, verdwijnen de stralen geleidelijk. Wacht tot ze helemaal weg zijn en klik dan nog eens op de vlag. Als het goed is, zie je het vuurwerk opnieuw groeien.</p><div class=guided-question data-question-type=single><p>Aan het eind van de tweede lus is de doorzichtigheid 100. Wat zie je dan op het speelveld?</p><ul><li><input disabled type=checkbox> Het vuurwerk blijft op volle grootte staan.</li><li><input data-correct=true disabled type=checkbox> Het vuurwerk is verdwenen.</li><li><input disabled type=checkbox> Je ziet een klein vuurwerk op dezelfde plek.</li></ul></div><h3 id=maak-een-vuurwerkshow>Maak een vuurwerkshow</h3><h4 id=kies-zelf-de-plek-en-kleur>Kies zelf de plek en kleur</h4><p>Maak een tweede eigen blok met de naam <strong>toon vuurwerk op x:</strong>, invoer <strong>x</strong>, label <strong>y:</strong>, invoer <strong>y</strong>, label <strong>kleur:</strong> en invoer <strong>kleur</strong>. Laat <strong>Voer uit zonder het scherm te verversen</strong> uitgevinkt. Zo blijven de tussenstapjes zichtbaar.</p><p>Verplaats alle blokken onder <strong>maak pendikte</strong> naar dit nieuwe <strong>definieer</strong>-blok. Plaats meteen onder <strong>definieer</strong> een extra blok <strong>maak pen kleur</strong> met het keuzemenu. Sleep de roze invoer <strong>kleur</strong> in het getalvak van dat blok. Vervang in beide <strong>teken vuurwerk</strong>-blokken de getallen 0 en 40 door de roze <strong>x</strong> en <strong>y</strong> uit <strong>definieer toon vuurwerk</strong>.</p><div class=scratch>definieer toon vuurwerk op x: (x) y: (y) kleur: (kleur)
+maak pen [kleur v] (kleur)
+maak pen [doorzichtigheid v] (0)
+maak [stap v] (0)
+herhaal (10)
+verander [stap v] met (1)
+teken vuurwerk op x: (x) y: (y) lengte: ((stap) * (5)) :: custom
+wacht (0.05) sec.
+einde
+maak [stap v] (0)
+herhaal (10)
+verander [stap v] met (1)
+maak pen [doorzichtigheid v] ((stap) * (10))
+teken vuurwerk op x: (x) y: (y) lengte: (50) :: custom
+wacht (0.15) sec.
+einde</div><p>Zet onder <strong>maak pendikte</strong> een gewoon <strong>toon vuurwerk</strong>-blok.</p><div class=scratch>wanneer op @greenFlag wordt geklikt
+verdwijn
+maak penkleur [#71d5ff]
+maak pendikte (2)
+toon vuurwerk op x: (-120) y: (60) kleur: (12) :: custom</div><p><strong>Test het:</strong> klik op de groene vlag. Verschijnt het vuurwerk links? Verander x van -120 naar 120 en kleur van 12 naar 60. Klik opnieuw en kijk wat er verandert.</p><h4 id=laat-scratch-kiezen>Laat Scratch kiezen</h4><p>Zet het <strong>toon vuurwerk</strong>-blok in een <strong>herhaal</strong>-blok zonder getal. Vul de drie vakjes met de groene blokken hieronder.</p><div class=scratch>wanneer op @greenFlag wordt geklikt
+verdwijn
+maak penkleur [#71d5ff]
+maak pendikte (2)
+herhaal
+toon vuurwerk op x: () y: () kleur: () :: custom
+einde</div><p>Pak drie keer <strong>willekeurig getal tussen</strong> bij <strong>Functies</strong>. Vul de getallen in zoals hieronder. Sleep het bovenste blok in <strong>x</strong>, het middelste in <strong>y</strong> en het onderste in <strong>kleur</strong>.</p><div class=scratch>(willekeurig getal tussen (-165) en (165))
+(willekeurig getal tussen (0) en (100))
+(willekeurig getal tussen (0) en (99))</div><p><strong>Test het:</strong> klik één keer op de groene vlag. Zie je na het eerste vuurwerk vanzelf een volgende op een andere plek of in een andere kleur? Klik op de rode stopknop om de show te stoppen.</p><h4 id=zet-je-nieuwjaarsgroet-aan>Zet je nieuwjaarsgroet aan</h4><p>Selecteer de sprite <strong>Gelukkig 2027!</strong>. Klik bij <strong>Toon</strong> op het open oog om de gouden tekst zichtbaar te maken.</p><p><strong>Test het:</strong> start de show opnieuw. Zie je dat <strong>Gelukkig 2027!</strong> blijft staan als het vuurwerk vervaagt? De tekst is een sprite en de stralen zijn getekend met de pen.</p><p>Bewaar je kaart via <strong>Bestand → Opslaan op je computer</strong>. Je kunt je eigen werk vergelijken met het <a href=vuurwerk.sb3>afgeronde voorbeeld</a>.</p><h2 id=uitdagingen>Uitdagingen</h2><ul><li>Verander het aantal herhalingen en de draai. Probeer <strong>18 stralen van 20 graden</strong>. Hoe ziet je vuurwerk er nu uit?</li><li>Maak een stipje bij het uiteinde van iedere straal. Gebruik in <strong>teken vuurwerk</strong> na <strong>pen op</strong> en vóór de draai <strong>neem 6 stappen</strong>, <strong>pen neer</strong>, <strong>neem 2 stappen</strong> en <strong>pen op</strong>. Zie je de losse vonkjes?</li><li>Verander alleen de wachttijd in de vervaaglus van 0.15 naar 0.3 seconde. Start je show opnieuw. Welk deel duurt nu langer?</li></ul><h2 id=licentie>Licentie</h2><p>Deze instructies worden, net als alle andere instructies van CoderDojo Nijmegen, aangeboden onder een <a href=http://creativecommons.org/licenses/by-nc-sa/4.0/>Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licentie</a>.</p></div></article><script defer src=/js/guided-instruction.js></script></main><footer><div id=colofon><div><p>Stichting CoderDojo Nijmegen</p>Nijhoffstraat 5<br>6524 AT Nijmegen<br><br><a href=/privacy>privacybeleid</a></div><div><img src=/imgs/coderdojo-nijmegen-anbi.png alt="ANBI logo"></div><div><p>hosting door:</p><a href=https://github.com/coderdojonijmegen/ target=_blank rel="noopener noreferrer"><img src=/imgs/GitHub_Logo_White.png alt="Hosting door GitHub Pages"></a></div><div><p>gesteund door:</p><a href=http://www.stitpro.nl/ target=_blank rel="noopener noreferrer"><img src=/imgs/stitpro-bw.png alt="Stitpro logo"></a></div></div><div class=copyright>CoderDojo Nijmegen &copy; 2026</div><div class=social><a href=https://www.facebook.com/pages/CoderDojo-Nijmegen/400380873445793 target=_blank rel="noopener noreferrer"><img src=/imgs/facebook.png alt=Facebook></a>
+<a href=https://twitter.com/CoderDojo024 target=_blank rel="noopener noreferrer"><img src=/imgs/twitter.png alt=Twitter></a>
+<a href=https://www.linkedin.com/company/stichting-coderdojo-nijmegen/ target=_blank rel="noopener noreferrer"><img src=/imgs/linkedin.png alt=LinkedIn></a>
+<a href=https://www.eventbrite.nl/o/stichting-coderdojo-nijmegen-12043791497 target=_blank rel="noopener noreferrer"><img src=/imgs/eventbrite.png alt=Eventbrite></a>
+<a href=https://github.com/coderdojonijmegen target=_blank rel="noopener noreferrer"><img src=/imgs/github.png alt=GitHub></a></div></footer><script src=/js/bundle.js></script></body></html>
