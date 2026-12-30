@@ -500,10 +500,13 @@ footer {
 }
 
 .scratch {
-    svg {
-        transform: scale(1.0) !important;
-    }
     overflow-x: auto;
+
+    > svg {
+        display: block;
+        height: auto;
+        max-width: 100%;
+    }
 }
 .caption {
     font-size: smaller;

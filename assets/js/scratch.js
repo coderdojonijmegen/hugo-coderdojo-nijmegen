@@ -1,31 +1,14 @@
-  function parseBlocks(codeBlock) {
-    var doc
-    var docView
-    var svg
-    // Parse the source code
-    doc = scratchblocks.parse(codeBlock.textContent, {languages: ['en','nl']})
+for (const codeBlock of document.querySelectorAll(".scratch")) {
+    const doc = scratchblocks.parse(codeBlock.textContent, { languages: ["en", "nl"] });
+    const svg = scratchblocks.newView(doc, { style: "scratch3" }).render();
+    const width = Number(svg.getAttribute("width"));
+    const height = Number(svg.getAttribute("height"));
 
-    // // Create a DocView with your chosen style
-    docView = scratchblocks.newView(doc, {
-      style: 'scratch3', // Or 'scratch2'
-    })
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+    svg.setAttribute("width", width * 0.75);
+    svg.setAttribute("height", height * 0.75);
+    // Let long scripts scroll before their labels get too small to read.
+    svg.style.minWidth = `${width * 0.625}px`;
 
-    // Render to an SVG
-    svg = docView.render()
-
-    // Scratch 3 is zoomed out by default, so you probably want to do the same
-    svg.style.transform = 'scale(0.5)';
-    svg.style.width = 'auto';
-    svg.style.height = 'auto';
-
-    // Add that SVG to your page, etc
-    svg.style.transformOrigin = '0 0';
-    return svg
-  }
-  var codeblocks = document.getElementsByClassName("scratch")
-  var parsedBlock
-  for (i = 0; i < codeblocks.length; i++) {
-    parsedBlock = parseBlocks(codeblocks[i])
-    codeblocks[i].innerHTML = ""
-    codeblocks[i].appendChild(parsedBlock)
-  }
+    codeBlock.replaceChildren(svg);
+}
