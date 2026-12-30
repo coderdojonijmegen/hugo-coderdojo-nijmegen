@@ -1,23 +1,10 @@
-<!doctype html><html lang=nl-nl><head><meta charset=utf-8><title>Python - Vuurwerk</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=mobile-web-app-capable content="yes"><link rel=stylesheet href=/css/style.min.f256a0cdbd59054292b9cb4a802f9ed51d1f98922a19a96cbf9a2f930a1139ec.css><link rel=icon href=/imgs/icon-512x512.png><meta property="og:title" content="CoderDojo Nijmegen - Python - Vuurwerk"><meta property="og:type" content="website"><meta property="og:image" content="https://coderdojo-nijmegen.nl/imgs/logo_coderdojo_nijmegen-zwart.png"><meta property="og:url" content="https://coderdojo-nijmegen.nl/instructies/python-vuurwerk/"><meta property="og:description" content="Dit is de eerste dojo in het nieuwe jaar 2025 en we maken deze keer vuurwerk!"></head><body><a class=skip-link href=#main-content>Ga naar de inhoud</a><header class=teal-background><nav aria-label=Hoofdnavigatie><button class=menu-toggle id=js-menu-toggle type=button aria-label=Menu aria-expanded=false aria-controls=js-menu hidden>
+<!doctype html><html lang=nl-nl><head><meta charset=utf-8><title>Python - Vuurwerk</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=mobile-web-app-capable content="yes"><link rel=stylesheet href=/css/style.min.f256a0cdbd59054292b9cb4a802f9ed51d1f98922a19a96cbf9a2f930a1139ec.css><link rel=icon href=/imgs/icon-512x512.png><meta property="og:title" content="CoderDojo Nijmegen - Python - Vuurwerk"><meta property="og:type" content="website"><meta property="og:image" content="https://coderdojo-nijmegen.nl/imgs/logo_coderdojo_nijmegen-zwart.png"><meta property="og:url" content="https://coderdojo-nijmegen.nl/instructies/python-vuurwerk/"><meta property="og:description" content="Programmeer een vuurwerkshow voor 2027 met Python. Laat vuurpijlen opstijgen, uiteenspatten en je eigen nieuwjaarswens oplichten."></head><body><a class=skip-link href=#main-content>Ga naar de inhoud</a><header class=teal-background><nav aria-label=Hoofdnavigatie><button class=menu-toggle id=js-menu-toggle type=button aria-label=Menu aria-expanded=false aria-controls=js-menu hidden>
 <svg width="28" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M2 5h24M2 12h24M2 19h24"/></svg>
 </button>
-<logo><a href=/><img src=/imgs/logo_coderdojo_nijmegen.png alt="logo CoderDojo"></a></logo><ul id=js-menu class=menu><li><a href=/nieuws/>nieuws</a></li><li><a href=/dojos/>dojos</a></li><li><a href=/instructies/>instructies</a></li><li><a href=/onderwerpen/>onderwerpen</a></li><li><a href=/meehelpen/>meehelpen</a></li><li><a href=/team/>team</a></li><li><a href=/stichting/>stichting</a></li><li><a href=/zoeken/>zoeken</a></li></ul></nav></header><main id=main-content tabindex=-1><breadcrumbs><ul><li><a href=/>home</a></li><li>/ <a href=/instructies>instructies</a></li><li>/ <a href=/instructies/python-vuurwerk>python-vuurwerk</a></li></ul></breadcrumbs><h1>Python - Vuurwerk</h1><article class="instructie met-toc"><aside class=toc><header><h2>Inhoud</h2></header><nav id=TableOfContents><ul><li><a href=#thonny-installeren>Thonny installeren</a></li><li><a href=#-vuurwerk-maken>🎆 Vuurwerk maken!</a><ul><li><a href=#1-we-maken-een-venster>1. We maken een venster</a></li><li><a href=#2-maak-een-zwarte-punt-die-later-de-vuurpijl-wordt>2. Maak een zwarte punt die later de vuurpijl wordt</a></li><li><a href=#3-de-vuurpijl-beweegt-omhoog>3. De vuurpijl beweegt omhoog</a></li><li><a href=#4-de-vuurpijl-omhoog-laten-bewegen>4. De vuurpijl omhoog laten bewegen</a></li><li><a href=#5-en-nu-de-vuurpijl-echt-zien-bewegen>5. En nu de vuurpijl echt zien bewegen</a></li><li><a href=#6-een-pijl-beweegt-meestal-niet-recht-naar-boven>6. Een pijl beweegt meestal niet recht naar boven</a></li><li><a href=#7-meer-vuurpijlen>7. Meer vuurpijlen</a></li><li><a href=#8-fijn-die-voorbereiding-maar-nu-wil-ik-meerdere-pijlen>8. Fijn die voorbereiding, maar nu wil ik meerdere pijlen!</a></li><li><a href=#9-nu-echt-meerdere-pijlen>9. Nu echt meerdere pijlen!</a></li><li><a href=#10-dit-lijkt-helemaal-niet-op-vuurwerk>10. Dit lijkt helemaal niet op vuurwerk!</a></li><li><a href=#11-meer-pijlen-ik-wil-meer-pijlen>11. Meer pijlen! Ik wil meer pijlen!</a></li><li><a href=#12-maar-vuurpijlen-vallen-toch-weer-naar-beneden>12. Maar vuurpijlen vallen toch weer naar beneden?</a></li><li><a href=#13-doe-maar-verschillende-pijlen>13. Doe maar verschillende pijlen</a></li><li><a href=#14-deze-pijlen-ploffen-niet-uit-elkaar->14. Deze pijlen ploffen niet uit elkaar&mldr; ☹️</a></li><li><a href=#15-waar-blijft-de-nieuwjaarswens>15. Waar blijft de nieuwjaarswens?</a></li><li><a href=#het-eindresultaat>Het eindresultaat</a></li></ul></li></ul></nav></aside><div class=instructie-inhoud><p>Dit is de eerste dojo in het nieuwe jaar 2025 en we maken deze keer vuurwerk!</p><p><img src=happy-new-year.gif alt="Happy new year"></p><p>Bij oud en nieuw hoort vuurwerk, dus deze keer maken we zelf ons vuurwerk met Python en de Turtle-bibliotheek.</p><p>Deze instructie is vrij uitgebreid en maakt gebruik van technieken die onbekend zijn voor beginners. Maar als je de
-code goed kopiëert en plakt, dan moet het lukken iets werkends te krijgen zelfs als je niet meteen begrijpt hoe het
-werkt.<br>En vraag vooral de mentoren om hulp! 😉</p><h2 id=thonny-installeren>Thonny installeren</h2><div class=included><p>We gebruiken voor deze instructie Thonny. Deze moet je installeren als je die nog niet
+<logo><a href=/><img src=/imgs/logo_coderdojo_nijmegen.png alt="logo CoderDojo"></a></logo><ul id=js-menu class=menu><li><a href=/nieuws/>nieuws</a></li><li><a href=/dojos/>dojos</a></li><li><a href=/instructies/>instructies</a></li><li><a href=/onderwerpen/>onderwerpen</a></li><li><a href=/meehelpen/>meehelpen</a></li><li><a href=/team/>team</a></li><li><a href=/stichting/>stichting</a></li><li><a href=/zoeken/>zoeken</a></li></ul></nav></header><main id=main-content tabindex=-1><breadcrumbs><ul><li><a href=/>home</a></li><li>/ <a href=/instructies>instructies</a></li><li>/ <a href=/instructies/python-vuurwerk>python-vuurwerk</a></li></ul></breadcrumbs><h1>Python - Vuurwerk</h1><article class="instructie met-toc"><aside class=toc><header><h2>Inhoud</h2></header><nav id=TableOfContents><ul><li><a href=#wat-heb-je-nodig>Wat heb je nodig?</a></li><li><a href=#stappen>Stappen</a><ul><li><a href=#teken-en-beweeg-een-vuurpijl>Teken en beweeg een vuurpijl</a></li><li><a href=#laat-meerdere-vuurpijlen-vliegen>Laat meerdere vuurpijlen vliegen</a></li><li><a href=#bouw-een-vuurwerkshow>Bouw een vuurwerkshow</a></li><li><a href=#maak-de-vuurwerkshow-af>Maak de vuurwerkshow af</a></li></ul></li><li><a href=#uitdagingen>Uitdagingen</a></li><li><a href=#licentie>Licentie</a></li></ul></nav></aside><div class="instructie-inhoud guided-divider-heading"><p>Programmeer een vuurwerkshow voor 2027 met Python. Laat vuurpijlen opstijgen, uiteenspatten en je eigen nieuwjaarswens oplichten.</p><p>Met Python en Turtle teken je eerst een stip die omhoog beweegt. Daar maak je een vuurpijl van. Daarna vul je de lucht met kleurrijke vonken en zet je je nieuwjaarswens in beeld.</p><p><img src=plaatjes/gelukkig-2027.gif alt="Vuurwerk met de gouden nieuwjaarswens Gelukkig 2027!"></p><h2 id=wat-heb-je-nodig>Wat heb je nodig?</h2><ul><li>Een computer met Thonny en Python 3. Turtle hoort bij Python.</li><li>Een plek om je Python-bestand op te slaan.</li></ul><div class=included><p>We gebruiken voor deze instructie Thonny. Deze moet je installeren als je die nog niet
 hebt.<br>Heb je die al wel en weet je hoe je er mee om moet gaan, ga dan verder met het volgende hoofdstuk.</p><h3 id=downloaden>Downloaden</h3><p>Tijdens de dojo kun je het installatiebestand sneller downloaden van de CoderDojo server:<br><a class=button href=https://installers.server.coderdojo-nijmegen.nl>download</a></p><p>Thonny is ook beschikbaar vanaf <a href=https://thonny.org>Thonny.org</a> voor Windows, MacOS en Linux.</p><details class=more-info><summary>Meer over installatie en gebruik</summary><h3 id=installatie>Installatie</h3><p>Installeer het gedownloade bestand door het uit te voeren. Volg de instructies tijdens de installatie.</p><h3 id=gebruik>Gebruik</h3><p>Thonny is misschien in het Engels, maar ondersteunt ook Nederlands.</p><p>Ga daarvoor in het menu naar &ldquo;Tools&rdquo; - &ldquo;Options&rdquo;. Op tab &ldquo;General&rdquo; vind je &ldquo;Language&rdquo; en kun je
 Nederlands kiezen. Je moet Thonny even opnieuw opstarten om de Nederlandse teksten te
-zien.</p><p><img src=/installatie/plaatjes/thonny-taal-instellingen.png alt="Thonny taal instellingen"></p></details></div><h2 id=-vuurwerk-maken>🎆 Vuurwerk maken!</h2><p>We beginnen met het maken van een vuurpijl die de lucht in schiet. Dat gaan we in stappen doen.</p><h3 id=1-we-maken-een-venster>1. We maken een venster</h3><p>Neem het volgende over in Thonny:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
-</span><span class=lnt>2
-</span><span class=lnt>3
-</span><span class=lnt>4
-</span><span class=lnt>5
-</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
-</span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=n>venster</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Screen</span><span class=p>()</span>
-</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>setup</span><span class=p>(</span><span class=mi>800</span><span class=p>,</span> <span class=mi>800</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>tracer</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
-</span></span></code></pre></td></tr></table></div></div><p><img src=plaatjes/thonny-scherm.png alt="Thonny scherm"></p><p>Druk op het groene knopje (of F5) om het programma uit te proberen.
-<img src=plaatjes/thonny-uitvoerknop.png alt="Thonny uitvoerknop"></p><p><strong>Let op!</strong></p><ul><li>Het kan zijn dat het Turtle-venster opent áchter Thonny. In dat geval moet je zelf van venster wisselen. Je kunt ook de twee vensters naast elkaar zetten.</li><li>Gebruik de rode stopknop in Thonny als je het venster niet met het kruisje rechtsboven kunt afsluiten.</li></ul><h3 id=2-maak-een-zwarte-punt-die-later-de-vuurpijl-wordt>2. Maak een zwarte punt die later de vuurpijl wordt</h3><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+zien.</p><p><img src=/installatie/plaatjes/thonny-taal-instellingen.png alt="Thonny taal instellingen"></p></details></div><h2 id=stappen>Stappen</h2><p>Elke stap bevat een volledig Python-voorbeeld. Vervang je vorige code door dat voorbeeld en druk op <strong>F5</strong> om het uit te proberen. De kortere stukjes code laten zien wat er is veranderd of wat je zelf kunt proberen. Sluit het Turtle-venster voordat je verdergaat. Gebruik de rode stopknop in Thonny als het venster niet op het kruisje reageert.</p><h3 id=teken-en-beweeg-een-vuurpijl>Teken en beweeg een vuurpijl</h3><h4 id=open-een-turtle-venster>Open een Turtle-venster</h4><p>Maak een nieuw bestand in Thonny en sla het op als <code>vuurwerk.py</code>. Neem de code hieronder over.</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
 </span><span class=lnt>2
 </span><span class=lnt>3
 </span><span class=lnt>4
@@ -31,30 +18,10 @@ zien.</p><p><img src=/installatie/plaatjes/thonny-taal-instellingen.png alt="Tho
 </span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>setup</span><span class=p>(</span><span class=mi>800</span><span class=p>,</span> <span class=mi>800</span><span class=p>)</span>
 </span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>tracer</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
 </span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=n>vuurpijl</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Turtle</span><span class=p>()</span>
-</span></span><span class=line><span class=cl><span class=n>vuurpijl</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
-</span></span></code></pre></td></tr></table></div></div><p>Voer het programma uit. Zie je de zwarte punt?</p><h4 id=opdrachten>Opdrachten</h4><ol><li>Pas één of beide getallen in <code>venster.setup(800, 800)</code> eens aan. Wat gebeurt er?</li><li>Wat gebeurt er met de zwarte punt als je de 5 in <code>vuurpijl.dot(5)</code> verandert naar 10? Of naar 1?</li></ol><h3 id=3-de-vuurpijl-beweegt-omhoog>3. De vuurpijl beweegt omhoog</h3><p>Laten we eens kijken of we de punt naar boven kunnen laten bewegen.</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
-</span><span class=lnt> 2
-</span><span class=lnt> 3
-</span><span class=lnt> 4
-</span><span class=lnt> 5
-</span><span class=lnt> 6
-</span><span class=lnt> 7
-</span><span class=lnt> 8
-</span><span class=lnt> 9
-</span><span class=lnt>10
-</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
-</span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=n>venster</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Screen</span><span class=p>()</span>
-</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>setup</span><span class=p>(</span><span class=mi>800</span><span class=p>,</span> <span class=mi>800</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>tracer</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
-</span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=n>vuurpijl</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Turtle</span><span class=p>()</span>
-</span></span><span class=line><span class=cl><span class=n>vuurpijl</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=n>vuurpijl</span><span class=o>.</span><span class=n>setposition</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>50</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=n>vuurpijl</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
-</span></span></code></pre></td></tr></table></div></div><p>Als je dit uitvoert, zie je twee punten met een dunne lijn er tussen.</p><h4 id=opdrachten-1>Opdrachten</h4><p><code>setposition</code> betekent: doe iets op deze locatie. De twee getallen zijn de horizontale positie en de verticale positie. Het eerste getal is het aantal pixels rechts van het midden van het scherm en het tweede getal is het aantal pixels bóven het midden.</p><ol><li>Zet de punten eens rechts in het venster. Of juist links.</li><li>Hoe kun je de positie van de punten omhoog of omlaag veranderen?</li></ol><h3 id=4-de-vuurpijl-omhoog-laten-bewegen>4. De vuurpijl omhoog laten bewegen</h3><p>Maar twee punten met een lijn ertussen is niet helemaal wat we willen. Eigenlijk willen we dat de punt beweegt!
-Laten we de punt eerst stap voor stap omhoog verplaatsen:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>mainloop</span><span class=p>()</span>
+</span></span></code></pre></td></tr></table></div></div><p><img src=plaatjes/thonny-scherm.png alt="Thonny scherm"></p><p>Druk op het groene knopje (of F5) om het programma uit te proberen.
+<img src=plaatjes/thonny-uitvoerknop.png alt="Thonny uitvoerknop"></p><p>Zie je een leeg Turtle-venster? Kijk ook even achter Thonny als het venster niet meteen verschijnt.</p><h4 id=teken-een-stip>Teken een stip</h4><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
 </span><span class=lnt> 2
 </span><span class=lnt> 3
 </span><span class=lnt> 4
@@ -73,12 +40,41 @@ Laten we de punt eerst stap voor stap omhoog verplaatsen:</p><div class=highligh
 </span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>tracer</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl><span class=n>vuurpijl</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Turtle</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl</span><span class=o>.</span><span class=n>hideturtle</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
 </span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>10</span><span class=p>):</span>
-</span></span><span class=line><span class=cl>    <span class=n>vuurpijl</span><span class=o>.</span><span class=n>clear</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>    <span class=n>vuurpijl</span><span class=o>.</span><span class=n>setposition</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>15</span> <span class=o>*</span> <span class=n>i</span><span class=p>)</span>
-</span></span><span class=line><span class=cl>    <span class=n>vuurpijl</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
-</span></span></code></pre></td></tr></table></div></div><p>Zie je dat de punt naar boven is verplaatst?</p><ul><li>Met <code>for i in range(10):</code> herhalen we de 3 ingesprongen regels eronder 10 keer.</li><li><code>vuurpijl.clear()</code> verwijdert de laatst getekende punt, zodat je alleen de nieuwe, verschoven punt ziet.</li><li><code>vuurpijl.setposition(0, 15 * i)</code> plaatst de punt:<ul><li><code>0</code> is de horizontale positie, dus hij blijft in het midden van het venster,</li><li><code>15 * i</code> bepaalt de verticale positie: in deze for-loop gaat we 10 keer 15 pixels omhoog.</li></ul></li></ul><h4 id=opdrachten-2>Opdrachten</h4><ol><li>Wat gebeurt er als je de horizontale positie verandert? Dus als je de 0 in <code>vuurpijl.setposition(0, 15 * i)</code> verandert in bijvoorbeeld 40 of -40?</li><li>En als je 15 in <code>vuurpijl.setposition(0, 15 * i)</code> groter of kleiner of juist negatief maakt?</li></ol><h3 id=5-en-nu-de-vuurpijl-echt-zien-bewegen>5. En nu de vuurpijl echt zien bewegen</h3><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>mainloop</span><span class=p>()</span>
+</span></span></code></pre></td></tr></table></div></div><p>Voer het programma uit. Zie je de zwarte punt?</p><p><strong>Probeer het</strong></p><p>Probeer <code>venster.setup(600, 800)</code> en <code>vuurpijl.dot(10)</code>. Voer de code nog eens uit met <code>vuurpijl.dot(1)</code>.</p><div class=guided-question data-question-type=multiple><p>Welke veranderingen zie je? Kies alle juiste antwoorden.</p><ul><li><input data-correct=true disabled type=checkbox> Met <code>setup(600, 800)</code> wordt het venster smaller.</li><li><input disabled type=checkbox> Met <code>setup(600, 800)</code> wordt het venster lager.</li><li><input data-correct=true disabled type=checkbox> Met <code>dot(10)</code> wordt de stip groter.</li><li><input disabled type=checkbox> Met <code>dot(1)</code> schuift de stip naar rechts.</li></ul></div><h4 id=verplaats-de-stip-naar-boven>Verplaats de stip naar boven</h4><p>Laten we eens kijken of we de punt naar boven kunnen laten bewegen.</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>venster</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Screen</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>setup</span><span class=p>(</span><span class=mi>800</span><span class=p>,</span> <span class=mi>800</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>tracer</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Turtle</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl</span><span class=o>.</span><span class=n>hideturtle</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl</span><span class=o>.</span><span class=n>setposition</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>50</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>mainloop</span><span class=p>()</span>
+</span></span></code></pre></td></tr></table></div></div><p>Als je dit uitvoert, zie je twee punten met een dunne lijn er tussen.</p><p><strong>Probeer het</strong></p><p><code>setposition</code> betekent: doe iets op deze locatie. De twee getallen zijn de horizontale positie en de verticale positie. Het eerste getal is het aantal pixels rechts van het midden van het scherm en het tweede getal is het aantal pixels bóven het midden.</p><p>Zet de tweede stip eerst eens rechts en daarna links van het midden. Verander ook de hoogte.</p><div class=guided-question data-question-type=single><p>Je wilt de tweede stip hoger zetten. Welk getal in <code>setposition(0, 50)</code> maak je groter?</p><ul><li><input disabled type=checkbox> Het eerste getal, 0</li><li><input data-correct=true disabled type=checkbox> Het tweede getal, 50</li></ul></div><h4 id=verplaats-de-stip-in-een-lus>Verplaats de stip in een lus</h4><p>Maar twee punten met een lijn ertussen is niet helemaal wat we willen. Eigenlijk willen we dat de punt beweegt!
+Laten we de punt eerst stap voor stap omhoog verplaatsen:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
 </span><span class=lnt> 2
 </span><span class=lnt> 3
 </span><span class=lnt> 4
@@ -94,6 +90,41 @@ Laten we de punt eerst stap voor stap omhoog verplaatsen:</p><div class=highligh
 </span><span class=lnt>14
 </span><span class=lnt>15
 </span><span class=lnt>16
+</span><span class=lnt>17
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>venster</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Screen</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>setup</span><span class=p>(</span><span class=mi>800</span><span class=p>,</span> <span class=mi>800</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>tracer</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Turtle</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl</span><span class=o>.</span><span class=n>hideturtle</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl</span><span class=o>.</span><span class=n>penup</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>10</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=n>vuurpijl</span><span class=o>.</span><span class=n>clear</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>vuurpijl</span><span class=o>.</span><span class=n>setposition</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>15</span> <span class=o>*</span> <span class=n>i</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>vuurpijl</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>mainloop</span><span class=p>()</span>
+</span></span></code></pre></td></tr></table></div></div><p>Zie je dat de punt naar boven is verplaatst?</p><ul><li>Met <code>for i in range(10):</code> herhalen we de 3 ingesprongen regels eronder 10 keer.</li><li><code>vuurpijl.clear()</code> verwijdert de laatst getekende punt, zodat je alleen de nieuwe, verschoven punt ziet.</li><li><code>vuurpijl.setposition(0, 15 * i)</code> plaatst de punt:<ul><li><code>0</code> is de horizontale positie, dus hij blijft in het midden van het venster,</li><li><code>15 * i</code> bepaalt de verticale positie: de lus tekent de stip achtereenvolgens op hoogte 0, 15, 30 en zo verder.</li></ul></li></ul><p><strong>Probeer het</strong></p><p>Verander in <code>vuurpijl.setposition(0, 15 * i)</code> eerst de 0 in 40 of -40. Zet die daarna terug op 0 en probeer 5 en -15 in plaats van 15.</p><div class=guided-question data-question-type=multiple><p>Waar eindigt de stip na de lus? Kies alle juiste antwoorden.</p><ul><li><input data-correct=true disabled type=checkbox> Met 40 als eerste getal eindigt hij rechts van het midden.</li><li><input disabled type=checkbox> Met -40 als eerste getal eindigt hij ook rechts van het midden.</li><li><input data-correct=true disabled type=checkbox> Met <code>5 * i</code> eindigt hij minder hoog dan met <code>15 * i</code>.</li><li><input data-correct=true disabled type=checkbox> Met <code>-15 * i</code> eindigt hij onder het midden.</li></ul></div><h4 id=bekijk-de-beweging>Bekijk de beweging</h4><p>Voer dit voorbeeld uit en kijk naar de vuurpijl.</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=lnt>17
 </span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
 </span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>time</span> <span class=kn>import</span> <span class=n>sleep</span>
 </span></span><span class=line><span class=cl>
@@ -110,7 +141,8 @@ Laten we de punt eerst stap voor stap omhoog verplaatsen:</p><div class=highligh
 </span></span><span class=line><span class=cl>    <span class=n>vuurpijl</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
 </span></span><span class=line><span class=cl>    <span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>sleep</span><span class=p>(</span><span class=mf>0.1</span><span class=p>)</span>
-</span></span></code></pre></td></tr></table></div></div><p>Je kunt de pijl nu echt zien bewegen, doordat</p><ul><li>er meer stappen worden gezet en</li><li>er tussen iedere stap even wordt gewacht door het commando <code>sleep(0.1)</code>.</li></ul><h4 id=opdrachten-3>Opdrachten</h4><ol><li>Wat gebeurt er als je het aantal stappen verandert door 100 in <code>range(100)</code> vervangt door 50 of juist 150?</li><li>Of wanneer je het getal in <code>sleep(0.1)</code> verkleint naar 0.02 of juist vergroot naar 0.2?</li><li>Of wanneer je het getal 3 in <code>vuurpijl.setposition(0, 3*i)</code> verandert naar 2 of 5?</li></ol><h3 id=6-een-pijl-beweegt-meestal-niet-recht-naar-boven>6. Een pijl beweegt meestal niet recht naar boven</h3><p>We hebben in stap 4 gezien dat het aanpassen van de 0 in <code>vuurpijl.setposition(0, 3*i)</code> de horizontale positie van de
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>mainloop</span><span class=p>()</span>
+</span></span></code></pre></td></tr></table></div></div><p>Je kunt de pijl nu echt zien bewegen, doordat</p><ul><li>er meer stappen worden gezet en</li><li>er tussen iedere stap even wordt gewacht door het commando <code>sleep(0.1)</code>.</li></ul><p><strong>Probeer het</strong></p><p>Probeer één verandering per keer. Gebruik 50 of 150 in <code>range()</code>, 0.02 of 0.2 in <code>sleep()</code>, of 2 of 5 in plaats van 3 in <code>setposition()</code>. Zet na elke test de oude waarde terug.</p><div class=guided-question data-question-type=multiple><p>Welke veranderingen kloppen? Kies alle juiste antwoorden.</p><ul><li><input data-correct=true disabled type=checkbox> Met <code>range(50)</code> zet de vuurpijl minder stappen omhoog.</li><li><input data-correct=true disabled type=checkbox> Met <code>sleep(0.02)</code> is de pauze tussen de stappen korter.</li><li><input disabled type=checkbox> Met <code>sleep(0.2)</code> maakt de vuurpijl grotere sprongen.</li><li><input data-correct=true disabled type=checkbox> Met <code>2 * i</code> in plaats van <code>3 * i</code> stijgt de vuurpijl minder ver per stap.</li></ul></div><h4 id=laat-de-vuurpijl-schuin-vliegen>Laat de vuurpijl schuin vliegen</h4><p>Je zag eerder dat het aanpassen van de 0 in <code>vuurpijl.setposition(0, 3*i)</code> de horizontale positie van de
 pijl verandert. Maar een pijl beweegt meestal niet recht naar boven, maar eerder wat schuin:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
 </span><span class=lnt> 2
 </span><span class=lnt> 3
@@ -127,6 +159,7 @@ pijl verandert. Maar een pijl beweegt meestal niet recht naar boven, maar eerder
 </span><span class=lnt>14
 </span><span class=lnt>15
 </span><span class=lnt>16
+</span><span class=lnt>17
 </span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
 </span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>time</span> <span class=kn>import</span> <span class=n>sleep</span>
 </span></span><span class=line><span class=cl>
@@ -143,8 +176,8 @@ pijl verandert. Maar een pijl beweegt meestal niet recht naar boven, maar eerder
 </span></span><span class=line><span class=cl>    <span class=n>vuurpijl</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
 </span></span><span class=line><span class=cl>    <span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>sleep</span><span class=p>(</span><span class=mf>0.1</span><span class=p>)</span>
-</span></span></code></pre></td></tr></table></div></div><p>Je ziet nu dat de pijl zich naar rechtsboven verplaatst. Dit komt doordat we 0 met i hebben vervangen in
-<code>vuurpijl.setposition(0, 5*i)</code>.</p><h4 id=opdrachten-4>Opdrachten</h4><ol><li>Wat gebeurt er nu als je <code>-i</code> gebruikt?</li><li>Of <code>-2 * i</code>?</li></ol><h3 id=7-meer-vuurpijlen>7. Meer vuurpijlen</h3><p>Om zometeen makkelijker meerdere vuurpijlen af te kunnen steken, gaan we nu de code anders indelen. We gaan <code>objecten</code> en <code>classes</code> gebruiken:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>mainloop</span><span class=p>()</span>
+</span></span></code></pre></td></tr></table></div></div><p>De pijl vliegt schuin naar rechtsboven en verdwijnt boven uit het venster. De horizontale positie is nu <code>i</code> in <code>vuurpijl.setposition(i, 5*i)</code>, dus die neemt bij elke stap toe.</p><p><strong>Probeer het</strong></p><p>Probeer <code>-i</code> en daarna <code>-2 * i</code> als eerste getal in <code>setposition()</code>. Laat <code>5 * i</code> staan.</p><div class=guided-question data-question-type=single><p>Wat doet de vuurpijl met <code>-2 * i</code> in plaats van <code>-i</code>?</p><ul><li><input data-correct=true disabled type=checkbox> Hij gaat per stap twee keer zo ver naar links en even ver omhoog.</li><li><input disabled type=checkbox> Hij gaat per stap twee keer zo ver naar rechts en even ver omhoog.</li><li><input disabled type=checkbox> Hij gaat per stap even ver naar links en twee keer zo ver omhoog.</li></ul></div><h3 id=laat-meerdere-vuurpijlen-vliegen>Laat meerdere vuurpijlen vliegen</h3><h4 id=maak-een-bouwplan-voor-vuurpijlen>Maak een bouwplan voor vuurpijlen</h4><p>Om zometeen makkelijker meerdere vuurpijlen af te kunnen steken, gaan we nu de code anders indelen. We gaan <code>objecten</code> en <code>classes</code> gebruiken:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
 </span><span class=lnt> 2
 </span><span class=lnt> 3
 </span><span class=lnt> 4
@@ -172,6 +205,7 @@ pijl verandert. Maar een pijl beweegt meestal niet recht naar boven, maar eerder
 </span><span class=lnt>26
 </span><span class=lnt>27
 </span><span class=lnt>28
+</span><span class=lnt>29
 </span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
 </span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>time</span> <span class=kn>import</span> <span class=n>sleep</span>
 </span></span><span class=line><span class=cl>
@@ -187,7 +221,7 @@ pijl verandert. Maar een pijl beweegt meestal niet recht naar boven, maar eerder
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=mi>0</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span> <span class=o>=</span> <span class=mi>1</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span> <span class=o>=</span> <span class=mi>3</span>
-</span></span><span class=line><span class=cl>        
+</span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>beweeg</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span>
@@ -200,10 +234,9 @@ pijl verandert. Maar een pijl beweegt meestal niet recht naar boven, maar eerder
 </span></span><span class=line><span class=cl>    <span class=n>vuurpijl</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>sleep</span><span class=p>(</span><span class=mf>0.02</span><span class=p>)</span>
-</span></span></code></pre></td></tr></table></div></div><p>Als je dit hebt uitgevoerd, zie je dat het nog steeds hetzelfde doet als bij stap 7. Dus wat is er nu eigenlijk
-veranderd en waarom?</p><ul><li>Allereerst is de code voor de vuurpijl in een &ldquo;class&rdquo; gestopt. Een class beschrijft de eigenschappen en het gedrag van de vuurpijl.<ul><li>In de functie <code>__init__(self)</code> worden een aantal begin eigenschappen bepaald, zoals de horizontale en verticale plaats en snelheid.</li><li>In de functie <code>beweeg(self)</code> staat het gedrag van de vuurpijl. Iedere keer dat <code>beweeg()</code> wordt aangeroepen, worden de horizontale en verticale plaats bepaald door er de horizontale en verticale <em>snelheden</em> bij op te tellen.</li><li>Dan krijgt de vuurpijl een positie met <code>self.turtle.setposition(self.plaats_horizontaal, self.plaats_verticaal)</code> en tenslotte getekend met
-<code>self.turtle.dot(5)</code>.</li></ul></li><li>Dan maken we een &ldquo;instantie&rdquo; van de class Vuurpijl: <code>vuurpijl = Vuurpijl()</code>. <code>vuurpijl</code> is nu een object van class <code>Vuurpijl</code> en heeft het gedrag van <code>Vuurpijl</code>. Door functie <code>vuurpijl.beweeg()</code> aan te roepen, gaat de vuurpijl bewegen.</li></ul><h4 id=opdrachten-5>Opdrachten</h4><ol><li>Speel eens met de waarden van <code>self.plaats_horizontaal</code>, <code>self.plaats_verticaal</code>, <code>self.snelheid_horizontaal</code>,
-<code>self.snelheid_verticaal</code>?</li><li>Kun je de pijl ook van rechtsboven in het venster naar linksonder laten bewegen? Wat moet daarvoor veranderen?</li></ol><h3 id=8-fijn-die-voorbereiding-maar-nu-wil-ik-meerdere-pijlen>8. Fijn die voorbereiding, maar nu wil ik meerdere pijlen!</h3><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>mainloop</span><span class=p>()</span>
+</span></span></code></pre></td></tr></table></div></div><p>Voer de code uit. De vuurpijl vliegt weer schuin omhoog. Deze keer bepaalt de class hoe de vuurpijl beweegt.</p><ul><li>Allereerst is de code voor de vuurpijl in een &ldquo;class&rdquo; gestopt. Een class beschrijft de eigenschappen en het gedrag van de vuurpijl.<ul><li>In de functie <code>__init__(self)</code> worden een aantal begin eigenschappen bepaald, zoals de horizontale en verticale plaats en snelheid.</li><li>In de functie <code>beweeg(self)</code> staat het gedrag van de vuurpijl. Iedere keer dat <code>beweeg()</code> wordt aangeroepen, worden de horizontale en verticale plaats bepaald door er de horizontale en verticale <em>snelheden</em> bij op te tellen.</li><li>Dan krijgt de vuurpijl een positie met <code>self.turtle.setposition(self.plaats_horizontaal, self.plaats_verticaal)</code> en tenslotte getekend met
+<code>self.turtle.dot(5)</code>.</li></ul></li><li>Dan maken we een &ldquo;instantie&rdquo; van de class Vuurpijl: <code>vuurpijl = Vuurpijl()</code>. <code>vuurpijl</code> is nu een object van class <code>Vuurpijl</code> en heeft het gedrag van <code>Vuurpijl</code>. Door functie <code>vuurpijl.beweeg()</code> aan te roepen, gaat de vuurpijl bewegen.</li></ul><p><strong>Probeer het</strong></p><p>Pas de beginpositie en snelheid aan om de vuurpijl rechtsboven te laten starten en naar linksonder te laten bewegen.</p><div class=guided-question data-question-type=multiple><p>Welke instellingen heb je daarvoor nodig? Kies alle juiste antwoorden.</p><ul><li><input data-correct=true disabled type=checkbox> Een positieve horizontale en verticale beginpositie.</li><li><input disabled type=checkbox> Een negatieve horizontale en verticale beginpositie.</li><li><input data-correct=true disabled type=checkbox> Een negatieve horizontale en verticale snelheid.</li><li><input disabled type=checkbox> Een negatieve horizontale snelheid en een positieve verticale snelheid.</li></ul></div><h4 id=maak-twee-vuurpijlen-met-hetzelfde-bouwplan>Maak twee vuurpijlen met hetzelfde bouwplan</h4><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
 </span><span class=lnt> 2
 </span><span class=lnt> 3
 </span><span class=lnt> 4
@@ -233,6 +266,7 @@ veranderd en waarom?</p><ul><li>Allereerst is de code voor de vuurpijl in een &l
 </span><span class=lnt>28
 </span><span class=lnt>29
 </span><span class=lnt>30
+</span><span class=lnt>31
 </span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
 </span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>time</span> <span class=kn>import</span> <span class=n>sleep</span>
 </span></span><span class=line><span class=cl>
@@ -248,7 +282,7 @@ veranderd en waarom?</p><ul><li>Allereerst is de code voor de vuurpijl in een &l
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=mi>0</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span> <span class=o>=</span> <span class=mi>1</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span> <span class=o>=</span> <span class=mi>3</span>
-</span></span><span class=line><span class=cl>        
+</span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>beweeg</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span>
@@ -263,7 +297,8 @@ veranderd en waarom?</p><ul><li>Allereerst is de code voor de vuurpijl in een &l
 </span></span><span class=line><span class=cl>    <span class=n>vuurpijl2</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>sleep</span><span class=p>(</span><span class=mf>0.02</span><span class=p>)</span>
-</span></span></code></pre></td></tr></table></div></div><p>Zie je <code>vuurpijl1</code> en <code>vuurpijl2</code>? Dat is alles wat er nodig is om twee vuurpijlen te maken. Superhandig!</p><p>Maar zíe je ze ook?? Hoe zou het komen dat je er maar één ziet?</p><h3 id=9-nu-echt-meerdere-pijlen>9. Nu echt meerdere pijlen!</h3><p>Doordat bij stap 8 de twee pijlen beiden op dezelfde plaats beginnen en precies dezelfde kant op gaan met dezelfde snelheid, kun je niet zien dat het er echt 2 zijn.</p><p>Om dat op te lossen, kunnen we de code aanpassen zodat we iedere pijl een eigen horizontale en verticale snelheid kunnen geven:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>mainloop</span><span class=p>()</span>
+</span></span></code></pre></td></tr></table></div></div><p>In de code staan <code>vuurpijl1</code> en <code>vuurpijl2</code>. Voer het voorbeeld uit en tel hoeveel stippen je ziet.</p><div class=guided-question data-question-type=single><p>Waarom zie je maar één stip terwijl de code twee vuurpijlen maakt?</p><ul><li><input data-correct=true disabled type=checkbox> Ze vliegen precies over elkaar heen.</li><li><input disabled type=checkbox> De tweede vuurpijl heeft een andere kleur.</li><li><input disabled type=checkbox> De tweede vuurpijl beweegt omlaag.</li></ul></div><h4 id=geef-drie-vuurpijlen-verschillende-snelheden>Geef drie vuurpijlen verschillende snelheden</h4><p>In de vorige stap begonnen de twee pijlen op dezelfde plek en vlogen ze met dezelfde snelheid in dezelfde richting. Daardoor zag je één stip.</p><p>Om dat op te lossen, kunnen we de code aanpassen zodat we iedere pijl een eigen horizontale en verticale snelheid kunnen geven:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
 </span><span class=lnt> 2
 </span><span class=lnt> 3
 </span><span class=lnt> 4
@@ -295,6 +330,7 @@ veranderd en waarom?</p><ul><li>Allereerst is de code voor de vuurpijl in een &l
 </span><span class=lnt>30
 </span><span class=lnt>31
 </span><span class=lnt>32
+</span><span class=lnt>33
 </span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
 </span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>time</span> <span class=kn>import</span> <span class=n>sleep</span>
 </span></span><span class=line><span class=cl>
@@ -310,7 +346,7 @@ veranderd en waarom?</p><ul><li>Allereerst is de code voor de vuurpijl in een &l
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=mi>0</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span> <span class=o>=</span> <span class=n>snelheid_horizontaal</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span> <span class=o>=</span> <span class=n>snelheid_verticaal</span>
-</span></span><span class=line><span class=cl>        
+</span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>beweeg</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span>
@@ -327,7 +363,8 @@ veranderd en waarom?</p><ul><li>Allereerst is de code voor de vuurpijl in een &l
 </span></span><span class=line><span class=cl>    <span class=n>vuurpijl3</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>sleep</span><span class=p>(</span><span class=mf>0.02</span><span class=p>)</span>
-</span></span></code></pre></td></tr></table></div></div><p><img src=plaatjes/3-vuurpijlen.gif alt="3 vuurpijlen"></p><p>Wat is er veranderd?</p><ul><li>Functie <code>__init__</code> heeft de argumenten <code>snelheid_horizontaal</code> en <code>snelheid_verticaal</code> gekregen, waardoor je iedere vuurpijl een andere richting en snelheid kunt geven.</li><li>Er zijn nu drie vuurpijlen met verschillende snelheden. Je ziet dat de eerste pijl een horizontale snelheid -1 heeft. Die beweegt daardoor naar links. De tweede pijl heeft een snelheid van 0 en beweegt recht naar boven, en pijl drie met horizontale snelheid 1 beweegt naar rechts.</li></ul><h4 id=opdrachten-6>Opdrachten</h4><p>Speel eens met de waarden voor de vuurpijlen en kijk wat er gebeurt.</p><p>Wat gebeurt er als je dit gebruikt? (Vergeet niet <code>vuurpijl4</code> ook te laten bewegen.)</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>mainloop</span><span class=p>()</span>
+</span></span></code></pre></td></tr></table></div></div><p><img src=plaatjes/3-vuurpijlen.gif alt="3 vuurpijlen"></p><p>Wat is er veranderd?</p><ul><li>Functie <code>__init__</code> heeft de argumenten <code>snelheid_horizontaal</code> en <code>snelheid_verticaal</code> gekregen, waardoor je iedere vuurpijl een andere richting en snelheid kunt geven.</li><li>Er zijn nu drie vuurpijlen met verschillende snelheden. Je ziet dat de eerste pijl een horizontale snelheid -1 heeft. Die beweegt daardoor naar links. De tweede pijl heeft een snelheid van 0 en beweegt recht naar boven, en pijl drie met horizontale snelheid 1 beweegt naar rechts.</li></ul><p><strong>Probeer het</strong></p><p>Speel eens met de waarden voor de vuurpijlen en kijk wat er gebeurt.</p><p>Vervang daarna de drie vuurpijlen in het voorbeeld door de vier hieronder. Voeg in de lus ook <code>vuurpijl4.beweeg()</code> toe en voer de code uit.</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
 </span><span class=lnt>2
 </span><span class=lnt>3
 </span><span class=lnt>4
@@ -335,180 +372,7 @@ veranderd en waarom?</p><ul><li>Allereerst is de code voor de vuurpijl in een &l
 </span></span><span class=line><span class=cl><span class=n>vuurpijl2</span> <span class=o>=</span> <span class=n>Vuurpijl</span><span class=p>(</span><span class=o>-</span><span class=mi>1</span><span class=p>,</span> <span class=mi>3</span><span class=p>)</span>
 </span></span><span class=line><span class=cl><span class=n>vuurpijl3</span> <span class=o>=</span> <span class=n>Vuurpijl</span><span class=p>(</span><span class=mi>1</span><span class=p>,</span> <span class=o>-</span><span class=mi>3</span><span class=p>)</span>
 </span></span><span class=line><span class=cl><span class=n>vuurpijl4</span> <span class=o>=</span> <span class=n>Vuurpijl</span><span class=p>(</span><span class=o>-</span><span class=mi>1</span><span class=p>,</span> <span class=o>-</span><span class=mi>3</span><span class=p>)</span>
-</span></span></code></pre></td></tr></table></div></div><h3 id=10-dit-lijkt-helemaal-niet-op-vuurwerk>10. Dit lijkt helemaal niet op vuurwerk!</h3><p>Klopt! We hebben wat voorbereidend werk moeten doen en nu gaan we eens kijken of we het meer op vuurwerk kunnen laten lijken.</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
-</span><span class=lnt> 2
-</span><span class=lnt> 3
-</span><span class=lnt> 4
-</span><span class=lnt> 5
-</span><span class=lnt> 6
-</span><span class=lnt> 7
-</span><span class=lnt> 8
-</span><span class=lnt> 9
-</span><span class=lnt>10
-</span><span class=lnt>11
-</span><span class=lnt>12
-</span><span class=lnt>13
-</span><span class=lnt>14
-</span><span class=lnt>15
-</span><span class=lnt>16
-</span><span class=lnt>17
-</span><span class=lnt>18
-</span><span class=lnt>19
-</span><span class=lnt>20
-</span><span class=lnt>21
-</span><span class=lnt>22
-</span><span class=lnt>23
-</span><span class=lnt>24
-</span><span class=lnt>25
-</span><span class=lnt>26
-</span><span class=lnt>27
-</span><span class=lnt>28
-</span><span class=lnt>29
-</span><span class=lnt>30
-</span><span class=lnt>31
-</span><span class=lnt>32
-</span><span class=lnt>33
-</span><span class=lnt>34
-</span><span class=lnt>35
-</span><span class=lnt>36
-</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
-</span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>time</span> <span class=kn>import</span> <span class=n>sleep</span>
-</span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=n>venster</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Screen</span><span class=p>()</span>
-</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>setup</span><span class=p>(</span><span class=mi>800</span><span class=p>,</span> <span class=mi>800</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>tracer</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>bgcolor</span><span class=p>(</span><span class=s2>&#34;black&#34;</span><span class=p>)</span>
-</span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=k>class</span> <span class=nc>Vuurpijl</span><span class=p>:</span>
-</span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=fm>__init__</span><span class=p>(</span><span class=bp>self</span><span class=p>,</span> <span class=n>snelheid_horizontaal</span><span class=p>,</span> <span class=n>snelheid_verticaal</span><span class=p>):</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Turtle</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>hideturtle</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>color</span><span class=p>(</span><span class=s2>&#34;gold&#34;</span><span class=p>)</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=mi>0</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=o>-</span><span class=mi>390</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span> <span class=o>=</span> <span class=n>snelheid_horizontaal</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span> <span class=o>=</span> <span class=n>snelheid_verticaal</span>
-</span></span><span class=line><span class=cl>        
-</span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>beweeg</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>clear</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>setposition</span><span class=p>(</span><span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span><span class=p>,</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span><span class=p>)</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
-</span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=n>vuurpijl1</span> <span class=o>=</span> <span class=n>Vuurpijl</span><span class=p>(</span><span class=mi>1</span><span class=p>,</span> <span class=mi>3</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=n>vuurpijl2</span> <span class=o>=</span> <span class=n>Vuurpijl</span><span class=p>(</span><span class=o>-</span><span class=mi>1</span><span class=p>,</span> <span class=mi>3</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=n>vuurpijl3</span> <span class=o>=</span> <span class=n>Vuurpijl</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>3</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=n>vuurpijl4</span> <span class=o>=</span> <span class=n>Vuurpijl</span><span class=p>(</span><span class=mf>0.5</span><span class=p>,</span> <span class=mi>3</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>200</span><span class=p>):</span>
-</span></span><span class=line><span class=cl>    <span class=n>vuurpijl1</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>    <span class=n>vuurpijl2</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>    <span class=n>vuurpijl3</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>    <span class=n>vuurpijl4</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>    <span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>    <span class=n>sleep</span><span class=p>(</span><span class=mf>0.02</span><span class=p>)</span>
-</span></span></code></pre></td></tr></table></div></div><p>Kijk:</p><p><img src=plaatjes/4-vuurpijlen-zwarte-achtergrond.gif alt="4 vuurpijlen op een zwarte achtergrond"></p><p>Wat is er veranderd?</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
-</span><span class=lnt>2
-</span><span class=lnt>3
-</span><span class=lnt>4
-</span><span class=lnt>5
-</span><span class=lnt>6
-</span><span class=lnt>7
-</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>bgcolor</span><span class=p>(</span><span class=s2>&#34;black&#34;</span><span class=p>)</span>
-</span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=k>class</span> <span class=nc>Vuurpijl</span><span class=p>:</span>
-</span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=fm>__init__</span><span class=p>(</span><span class=bp>self</span><span class=p>,</span> <span class=n>snelheid_horizontaal</span><span class=p>,</span> <span class=n>snelheid_verticaal</span><span class=p>):</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>color</span><span class=p>(</span><span class=s2>&#34;gold&#34;</span><span class=p>)</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=mi>0</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=o>-</span><span class=mi>390</span>
-</span></span></code></pre></td></tr></table></div></div><p>De achtergrondkleur is zwart gemaakt door <code>venster.bgcolor("black")</code> toe te voegen.<br>De pijlen zijn goudgeel geworden door <code>self.turtle.color("gold")</code> toe te voegen.</p><h4 id=opdrachten-7>Opdrachten</h4><ol><li>Kijk eens op <a href=https://wiki.tcl-lang.org/page/Color+Names%2C+running%2C+all+screens>deze pagina</a> en kies een andere
-kleur voor de achtergrond of de pijlen.</li></ol><h3 id=11-meer-pijlen-ik-wil-meer-pijlen>11. Meer pijlen! Ik wil meer pijlen!</h3><p>Met al het werk dat we hebben gedaan, kunnen we nu makkelijk nog meer pijlen toevoegen:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
-</span><span class=lnt> 2
-</span><span class=lnt> 3
-</span><span class=lnt> 4
-</span><span class=lnt> 5
-</span><span class=lnt> 6
-</span><span class=lnt> 7
-</span><span class=lnt> 8
-</span><span class=lnt> 9
-</span><span class=lnt>10
-</span><span class=lnt>11
-</span><span class=lnt>12
-</span><span class=lnt>13
-</span><span class=lnt>14
-</span><span class=lnt>15
-</span><span class=lnt>16
-</span><span class=lnt>17
-</span><span class=lnt>18
-</span><span class=lnt>19
-</span><span class=lnt>20
-</span><span class=lnt>21
-</span><span class=lnt>22
-</span><span class=lnt>23
-</span><span class=lnt>24
-</span><span class=lnt>25
-</span><span class=lnt>26
-</span><span class=lnt>27
-</span><span class=lnt>28
-</span><span class=lnt>29
-</span><span class=lnt>30
-</span><span class=lnt>31
-</span><span class=lnt>32
-</span><span class=lnt>33
-</span><span class=lnt>34
-</span><span class=lnt>35
-</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
-</span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>time</span> <span class=kn>import</span> <span class=n>sleep</span>
-</span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>random</span> <span class=kn>import</span> <span class=n>randint</span>
-</span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=n>venster</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Screen</span><span class=p>()</span>
-</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>setup</span><span class=p>(</span><span class=mi>800</span><span class=p>,</span> <span class=mi>800</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>tracer</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>bgcolor</span><span class=p>(</span><span class=s2>&#34;black&#34;</span><span class=p>)</span>
-</span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=k>class</span> <span class=nc>Vuurpijl</span><span class=p>:</span>
-</span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=fm>__init__</span><span class=p>(</span><span class=bp>self</span><span class=p>,</span> <span class=n>snelheid_horizontaal</span><span class=p>,</span> <span class=n>snelheid_verticaal</span><span class=p>):</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Turtle</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>hideturtle</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>color</span><span class=p>(</span><span class=s2>&#34;gold&#34;</span><span class=p>)</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=mi>0</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=o>-</span><span class=mi>390</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span> <span class=o>=</span> <span class=n>snelheid_horizontaal</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span> <span class=o>=</span> <span class=n>snelheid_verticaal</span>
-</span></span><span class=line><span class=cl>        
-</span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>beweeg</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>clear</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>setposition</span><span class=p>(</span><span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span><span class=p>,</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span><span class=p>)</span>
-</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
-</span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=n>vuurpijlen</span> <span class=o>=</span> <span class=p>[]</span>
-</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>_</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>10</span><span class=p>):</span>
-</span></span><span class=line><span class=cl>    <span class=n>vuurpijlen</span><span class=o>.</span><span class=n>append</span><span class=p>(</span><span class=n>Vuurpijl</span><span class=p>(</span><span class=n>randint</span><span class=p>(</span><span class=o>-</span><span class=mi>15</span><span class=p>,</span> <span class=mi>15</span><span class=p>)</span><span class=o>/</span><span class=mi>10</span><span class=p>,</span> <span class=n>randint</span><span class=p>(</span><span class=mi>20</span><span class=p>,</span> <span class=mi>30</span><span class=p>)</span><span class=o>/</span><span class=mi>10</span><span class=p>))</span>
-</span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>200</span><span class=p>):</span>
-</span></span><span class=line><span class=cl>    <span class=k>for</span> <span class=n>vuurpijl</span> <span class=ow>in</span> <span class=n>vuurpijlen</span><span class=p>:</span>
-</span></span><span class=line><span class=cl>        <span class=n>vuurpijl</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>    <span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>    <span class=n>sleep</span><span class=p>(</span><span class=mf>0.02</span><span class=p>)</span>
-</span></span></code></pre></td></tr></table></div></div><p><img src=plaatjes/10-vuurpijlen-verschillende-richtingen.gif alt="10 vuurpijlen in verschillende richtingen"></p><p>Hier zitten de belangrijke wijzigingen:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
-</span><span class=lnt>2
-</span><span class=lnt>3
-</span><span class=lnt>4
-</span><span class=lnt>5
-</span><span class=lnt>6
-</span><span class=lnt>7
-</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=n>vuurpijlen</span> <span class=o>=</span> <span class=p>[]</span>
-</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>_</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>10</span><span class=p>):</span>
-</span></span><span class=line><span class=cl>    <span class=n>vuurpijlen</span><span class=o>.</span><span class=n>append</span><span class=p>(</span><span class=n>Vuurpijl</span><span class=p>(</span><span class=n>randint</span><span class=p>(</span><span class=o>-</span><span class=mi>15</span><span class=p>,</span> <span class=mi>15</span><span class=p>)</span><span class=o>/</span><span class=mi>10</span><span class=p>,</span> <span class=n>randint</span><span class=p>(</span><span class=mi>20</span><span class=p>,</span> <span class=mi>30</span><span class=p>)</span><span class=o>/</span><span class=mi>10</span><span class=p>))</span>
-</span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>200</span><span class=p>):</span>
-</span></span><span class=line><span class=cl>    <span class=k>for</span> <span class=n>vuurpijl</span> <span class=ow>in</span> <span class=n>vuurpijlen</span><span class=p>:</span>
-</span></span><span class=line><span class=cl>        <span class=n>vuurpijl</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
-</span></span></code></pre></td></tr></table></div></div><ul><li>Allereerst maken we een lijst aan waarin we de vuurpijlen bewaren: <code>vuurpijlen = []</code></li><li>Met <code>for _ range(10):</code> voegen we tien pijlen toe aan het lijstje.</li><li>De functie <code>randint(-15, 15)</code> geeft steeds een ander getal tussen -15 en 15, dus eerst bijvoorbeeld 3, dan -4 en dan weer 9. Hierdoor kunnen we ervoor zorgen dat de pijlen met verschillende horizontale
-en verticale snelheden gaan bewegen.<br>We delen het resultaat door 10, omdat <code>randint</code> alleen maar gehele getallen teruggeeft, dus geen komma-getallen zoals 1.5. -15 tot +15 zou ook een veel te grote horizontale snelheid opleveren en de pijlen links en rechts uit het venster laten
-schieten. <code>randint(-15, 15)/10</code> levert getallen op tussen -1.5 en +1.5 en dat werkt beter.</li><li>Tenslotte halen we met <code>for vuurpijl in vuurpijlen:</code> één voor één de vuurpijlen uit het lijstje en roepen we voor elke vuurpijl de functie <code>vuurpijl.beweeg()</code> aan om elke pijl verder te laten bewegen.</li></ul><h4 id=opdrachten-8>Opdrachten</h4><ol><li>Kijk eens of je nog meer pijlen kunt maken. Wat gebeurt er als je er heel veel hebt?</li><li>Kun je de pijlen links/rechts uit het beeld laten vliegen?</li></ol><h3 id=12-maar-vuurpijlen-vallen-toch-weer-naar-beneden>12. Maar vuurpijlen vallen toch weer naar beneden?</h3><p>Dat klopt. De zwaartekracht zorgt ervoor dat de vuurpijlen afremmen, tot stilstand komen en dan weer naar beneden vallen:</p><p><img src=plaatjes/vuurpijlen-met-zwaartekracht.gif alt="vuurpijlen met zwaartekracht"></p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span></span></code></pre></td></tr></table></div></div><div class=guided-question data-question-type=multiple><p>Welke vuurpijlen vliegen omlaag? Kies alle juiste antwoorden.</p><ul><li><input disabled type=checkbox> <code>vuurpijl1</code></li><li><input disabled type=checkbox> <code>vuurpijl2</code></li><li><input data-correct=true disabled type=checkbox> <code>vuurpijl3</code></li><li><input data-correct=true disabled type=checkbox> <code>vuurpijl4</code></li></ul></div><h4 id=maak-een-nachtelijke-lucht>Maak een nachtelijke lucht</h4><p>Met een zwarte achtergrond en goudgele stippen lijkt het meer op vuurwerk.</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
 </span><span class=lnt> 2
 </span><span class=lnt> 3
 </span><span class=lnt> 4
@@ -547,6 +411,186 @@ schieten. <code>randint(-15, 15)/10</code> levert getallen op tussen -1.5 en +1.
 </span><span class=lnt>37
 </span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
 </span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>time</span> <span class=kn>import</span> <span class=n>sleep</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>venster</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Screen</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>setup</span><span class=p>(</span><span class=mi>800</span><span class=p>,</span> <span class=mi>800</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>tracer</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>bgcolor</span><span class=p>(</span><span class=s2>&#34;black&#34;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>class</span> <span class=nc>Vuurpijl</span><span class=p>:</span>
+</span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=fm>__init__</span><span class=p>(</span><span class=bp>self</span><span class=p>,</span> <span class=n>snelheid_horizontaal</span><span class=p>,</span> <span class=n>snelheid_verticaal</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Turtle</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>hideturtle</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>color</span><span class=p>(</span><span class=s2>&#34;gold&#34;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=mi>0</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=o>-</span><span class=mi>390</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span> <span class=o>=</span> <span class=n>snelheid_horizontaal</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span> <span class=o>=</span> <span class=n>snelheid_verticaal</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>beweeg</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>clear</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>setposition</span><span class=p>(</span><span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span><span class=p>,</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl1</span> <span class=o>=</span> <span class=n>Vuurpijl</span><span class=p>(</span><span class=mi>1</span><span class=p>,</span> <span class=mi>3</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl2</span> <span class=o>=</span> <span class=n>Vuurpijl</span><span class=p>(</span><span class=o>-</span><span class=mi>1</span><span class=p>,</span> <span class=mi>3</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl3</span> <span class=o>=</span> <span class=n>Vuurpijl</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>3</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>vuurpijl4</span> <span class=o>=</span> <span class=n>Vuurpijl</span><span class=p>(</span><span class=mf>0.5</span><span class=p>,</span> <span class=mi>3</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>200</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=n>vuurpijl1</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>vuurpijl2</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>vuurpijl3</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>vuurpijl4</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>sleep</span><span class=p>(</span><span class=mf>0.02</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>mainloop</span><span class=p>()</span>
+</span></span></code></pre></td></tr></table></div></div><p>Kijk:</p><p><img src=plaatjes/4-vuurpijlen-zwarte-achtergrond.gif alt="4 vuurpijlen op een zwarte achtergrond"></p><p>Wat is er veranderd?</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>bgcolor</span><span class=p>(</span><span class=s2>&#34;black&#34;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>class</span> <span class=nc>Vuurpijl</span><span class=p>:</span>
+</span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=fm>__init__</span><span class=p>(</span><span class=bp>self</span><span class=p>,</span> <span class=n>snelheid_horizontaal</span><span class=p>,</span> <span class=n>snelheid_verticaal</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>color</span><span class=p>(</span><span class=s2>&#34;gold&#34;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=mi>0</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=o>-</span><span class=mi>390</span>
+</span></span></code></pre></td></tr></table></div></div><p>De achtergrondkleur is zwart gemaakt door <code>venster.bgcolor("black")</code> toe te voegen.
+De pijlen zijn goudgeel geworden door <code>self.turtle.color("gold")</code> toe te voegen.</p><p><strong>Probeer het</strong></p><p>Kies zelf een andere kleur voor de achtergrond of de pijlen. Je vindt kleurnamen in de <a href=https://wiki.tcl-lang.org/page/Color+Names%2C+running%2C+all+screens>Tcl-kleurenlijst</a>.</p><div class=guided-question data-question-type=single><p>Welke aanroep pas je aan als je alleen de achtergrondkleur wilt veranderen?</p><ul><li><input data-correct=true disabled type=checkbox> <code>venster.bgcolor("black")</code></li><li><input disabled type=checkbox> <code>self.turtle.color("gold")</code></li><li><input disabled type=checkbox> <code>self.turtle.dot(5)</code></li></ul></div><h3 id=bouw-een-vuurwerkshow>Bouw een vuurwerkshow</h3><h4 id=schiet-tien-vuurpijlen-in-willekeurige-richtingen-af>Schiet tien vuurpijlen in willekeurige richtingen af</h4><p>Met al het werk dat we hebben gedaan, kunnen we nu makkelijk nog meer pijlen toevoegen:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=lnt>17
+</span><span class=lnt>18
+</span><span class=lnt>19
+</span><span class=lnt>20
+</span><span class=lnt>21
+</span><span class=lnt>22
+</span><span class=lnt>23
+</span><span class=lnt>24
+</span><span class=lnt>25
+</span><span class=lnt>26
+</span><span class=lnt>27
+</span><span class=lnt>28
+</span><span class=lnt>29
+</span><span class=lnt>30
+</span><span class=lnt>31
+</span><span class=lnt>32
+</span><span class=lnt>33
+</span><span class=lnt>34
+</span><span class=lnt>35
+</span><span class=lnt>36
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
+</span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>time</span> <span class=kn>import</span> <span class=n>sleep</span>
+</span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>random</span> <span class=kn>import</span> <span class=n>randint</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>venster</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Screen</span><span class=p>()</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>setup</span><span class=p>(</span><span class=mi>800</span><span class=p>,</span> <span class=mi>800</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>tracer</span><span class=p>(</span><span class=mi>0</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>bgcolor</span><span class=p>(</span><span class=s2>&#34;black&#34;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>class</span> <span class=nc>Vuurpijl</span><span class=p>:</span>
+</span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=fm>__init__</span><span class=p>(</span><span class=bp>self</span><span class=p>,</span> <span class=n>snelheid_horizontaal</span><span class=p>,</span> <span class=n>snelheid_verticaal</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Turtle</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>hideturtle</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>color</span><span class=p>(</span><span class=s2>&#34;gold&#34;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=mi>0</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=o>-</span><span class=mi>390</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span> <span class=o>=</span> <span class=n>snelheid_horizontaal</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span> <span class=o>=</span> <span class=n>snelheid_verticaal</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>beweeg</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>clear</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>setposition</span><span class=p>(</span><span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span><span class=p>,</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>vuurpijlen</span> <span class=o>=</span> <span class=p>[]</span>
+</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>_</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>10</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=n>vuurpijlen</span><span class=o>.</span><span class=n>append</span><span class=p>(</span><span class=n>Vuurpijl</span><span class=p>(</span><span class=n>randint</span><span class=p>(</span><span class=o>-</span><span class=mi>15</span><span class=p>,</span> <span class=mi>15</span><span class=p>)</span><span class=o>/</span><span class=mi>10</span><span class=p>,</span> <span class=n>randint</span><span class=p>(</span><span class=mi>20</span><span class=p>,</span> <span class=mi>30</span><span class=p>)</span><span class=o>/</span><span class=mi>10</span><span class=p>))</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>200</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=k>for</span> <span class=n>vuurpijl</span> <span class=ow>in</span> <span class=n>vuurpijlen</span><span class=p>:</span>
+</span></span><span class=line><span class=cl>        <span class=n>vuurpijl</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
+</span></span><span class=line><span class=cl>    <span class=n>sleep</span><span class=p>(</span><span class=mf>0.02</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>mainloop</span><span class=p>()</span>
+</span></span></code></pre></td></tr></table></div></div><p><img src=plaatjes/10-vuurpijlen-verschillende-richtingen.gif alt="10 vuurpijlen in verschillende richtingen"></p><p>Hier zitten de belangrijke wijzigingen:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=n>vuurpijlen</span> <span class=o>=</span> <span class=p>[]</span>
+</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>_</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>10</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=n>vuurpijlen</span><span class=o>.</span><span class=n>append</span><span class=p>(</span><span class=n>Vuurpijl</span><span class=p>(</span><span class=n>randint</span><span class=p>(</span><span class=o>-</span><span class=mi>15</span><span class=p>,</span> <span class=mi>15</span><span class=p>)</span><span class=o>/</span><span class=mi>10</span><span class=p>,</span> <span class=n>randint</span><span class=p>(</span><span class=mi>20</span><span class=p>,</span> <span class=mi>30</span><span class=p>)</span><span class=o>/</span><span class=mi>10</span><span class=p>))</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>i</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>200</span><span class=p>):</span>
+</span></span><span class=line><span class=cl>    <span class=k>for</span> <span class=n>vuurpijl</span> <span class=ow>in</span> <span class=n>vuurpijlen</span><span class=p>:</span>
+</span></span><span class=line><span class=cl>        <span class=n>vuurpijl</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
+</span></span></code></pre></td></tr></table></div></div><ul><li>Allereerst maken we een lijst aan waarin we de vuurpijlen bewaren: <code>vuurpijlen = []</code></li><li>Met <code>for _ in range(10):</code> voegen we tien pijlen toe aan het lijstje.</li><li>De functie <code>randint(-15, 15)</code> kiest bij elke aanroep een willekeurig geheel getal tussen -15 en 15. Hierdoor kunnen we ervoor zorgen dat de pijlen met verschillende horizontale
+en verticale snelheden gaan bewegen.
+We delen het resultaat door 10, omdat <code>randint</code> alleen maar gehele getallen teruggeeft, dus geen komma-getallen zoals 1.5. -15 tot +15 zou ook een veel te grote horizontale snelheid opleveren en de pijlen links en rechts uit het venster laten
+schieten. <code>randint(-15, 15)/10</code> levert getallen op tussen -1.5 en +1.5 en dat werkt beter.</li><li>Tenslotte halen we met <code>for vuurpijl in vuurpijlen:</code> één voor één de vuurpijlen uit het lijstje en roepen we voor elke vuurpijl de functie <code>vuurpijl.beweeg()</code> aan om elke pijl verder te laten bewegen.</li></ul><p><strong>Probeer het</strong></p><p>Probeer meer vuurpijlen toe te voegen. Geef ze daarna genoeg horizontale snelheid om links of rechts uit het beeld te kunnen vliegen.</p><div class=guided-question data-question-type=multiple><p>Welke veranderingen helpen bij die twee opdrachten? Kies alle juiste antwoorden.</p><ul><li><input data-correct=true disabled type=checkbox> Verander <code>range(10)</code> in de lus die pijlen toevoegt naar <code>range(20)</code> om er twintig te maken.</li><li><input disabled type=checkbox> Verander <code>range(200)</code> naar <code>range(100)</code> om er twintig te maken.</li><li><input data-correct=true disabled type=checkbox> Laat <code>/10</code> achter <code>randint(-15, 15)</code> weg om grotere horizontale snelheden mogelijk te maken.</li><li><input disabled type=checkbox> Verander <code>dot(5)</code> in <code>dot(10)</code> om de horizontale snelheid te vergroten.</li></ul></div><h4 id=voeg-zwaartekracht-toe>Voeg zwaartekracht toe</h4><p>Door de zwaartekracht gaan de vuurpijlen steeds langzamer omhoog, tot ze weer naar beneden vallen.</p><p><img src=plaatjes/vuurpijlen-met-zwaartekracht.gif alt="vuurpijlen met zwaartekracht"></p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=lnt>17
+</span><span class=lnt>18
+</span><span class=lnt>19
+</span><span class=lnt>20
+</span><span class=lnt>21
+</span><span class=lnt>22
+</span><span class=lnt>23
+</span><span class=lnt>24
+</span><span class=lnt>25
+</span><span class=lnt>26
+</span><span class=lnt>27
+</span><span class=lnt>28
+</span><span class=lnt>29
+</span><span class=lnt>30
+</span><span class=lnt>31
+</span><span class=lnt>32
+</span><span class=lnt>33
+</span><span class=lnt>34
+</span><span class=lnt>35
+</span><span class=lnt>36
+</span><span class=lnt>37
+</span><span class=lnt>38
+</span><span class=lnt>39
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
+</span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>time</span> <span class=kn>import</span> <span class=n>sleep</span>
 </span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>random</span> <span class=kn>import</span> <span class=n>randint</span>
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl><span class=n>venster</span> <span class=o>=</span> <span class=n>turtle</span><span class=o>.</span><span class=n>Screen</span><span class=p>()</span>
@@ -564,7 +608,7 @@ schieten. <code>randint(-15, 15)/10</code> levert getallen op tussen -1.5 en +1.
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span> <span class=o>=</span> <span class=n>snelheid_horizontaal</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span> <span class=o>=</span> <span class=n>snelheid_verticaal</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>zwaartekracht</span> <span class=o>=</span> <span class=mf>0.06</span>
-</span></span><span class=line><span class=cl>        
+</span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>beweeg</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span>
@@ -582,6 +626,8 @@ schieten. <code>randint(-15, 15)/10</code> levert getallen op tussen -1.5 en +1.
 </span></span><span class=line><span class=cl>        <span class=n>vuurpijl</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>sleep</span><span class=p>(</span><span class=mf>0.02</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>mainloop</span><span class=p>()</span>
 </span></span></code></pre></td></tr></table></div></div><p>Dit zijn de belangrijkste wijzigingen:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
 </span><span class=lnt>2
 </span><span class=lnt>3
@@ -591,11 +637,11 @@ schieten. <code>randint(-15, 15)/10</code> levert getallen op tussen -1.5 en +1.
 </span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=k>class</span> <span class=nc>Vuurpijl</span><span class=p>:</span>
 </span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=fm>__init__</span><span class=p>(</span><span class=bp>self</span><span class=p>,</span> <span class=n>snelheid_horizontaal</span><span class=p>,</span> <span class=n>snelheid_verticaal</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>zwaartekracht</span> <span class=o>=</span> <span class=mf>0.06</span>
-</span></span><span class=line><span class=cl>        
+</span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>beweeg</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span> <span class=o>-</span> <span class=bp>self</span><span class=o>.</span><span class=n>zwaartekracht</span>
 </span></span></code></pre></td></tr></table></div></div><p>Hier zie je een variabele met de zwaartekracht met waarde 0.06. Die waarde wordt elke keer dat we het vuurwerk tekenen van de verticale snelheid afgetrokken. Daardoor gaat de vuurpijl steeds langzamer omhoog om uiteindelijk weer
-naar beneden te vallen.</p><h4 id=opdrachten-9>Opdrachten</h4><ol><li>Wat gebeurt er als je de zwaartekracht vergroot? Bijvoorbeeld naar waarde 0.1?</li><li>Of verkleint naar bijvoorbeeld waarde 0.04?</li></ol><h3 id=13-doe-maar-verschillende-pijlen>13. Doe maar verschillende pijlen</h3><p>De pijlen gaan al verschillende richtingen op en hebben verschillende snelheden, maar verschillende kleuren zou ook
+naar beneden te vallen.</p><p><strong>Probeer het</strong></p><p>Vergelijk het voorbeeld met <code>self.zwaartekracht = 0.1</code> en daarna met <code>self.zwaartekracht = 0.04</code>. Kijk hoe lang de vuurpijlen blijven stijgen.</p><div class=guided-question data-question-type=multiple><p>Wat verandert er vergeleken met 0.06, bij dezelfde beginsnelheid? Kies alle juiste antwoorden.</p><ul><li><input data-correct=true disabled type=checkbox> Bij 0.1 neemt de verticale snelheid per stap sterker af.</li><li><input disabled type=checkbox> Bij 0.1 neemt de horizontale snelheid per stap sterker af.</li><li><input data-correct=true disabled type=checkbox> Bij 0.04 blijft de vuurpijl langer stijgen.</li></ul></div><h4 id=geef-elke-vuurpijl-een-kleur>Geef elke vuurpijl een kleur</h4><p>De pijlen gaan al verschillende richtingen op en hebben verschillende snelheden, maar verschillende kleuren zou ook
 leuk zijn!</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
 </span><span class=lnt> 2
 </span><span class=lnt> 3
@@ -637,6 +683,7 @@ leuk zijn!</p><div class=highlight><div class=chroma><table class=lntable><tr><t
 </span><span class=lnt>39
 </span><span class=lnt>40
 </span><span class=lnt>41
+</span><span class=lnt>42
 </span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=kn>import</span> <span class=nn>turtle</span>
 </span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>time</span> <span class=kn>import</span> <span class=n>sleep</span>
 </span></span><span class=line><span class=cl><span class=kn>from</span> <span class=nn>random</span> <span class=kn>import</span> <span class=n>randint</span>
@@ -657,7 +704,7 @@ leuk zijn!</p><div class=highlight><div class=chroma><table class=lntable><tr><t
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span> <span class=o>=</span> <span class=n>snelheid_horizontaal</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span> <span class=o>=</span> <span class=n>snelheid_verticaal</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>zwaartekracht</span> <span class=o>=</span> <span class=mf>0.06</span>
-</span></span><span class=line><span class=cl>        
+</span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>beweeg</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_verticaal</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>=</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span> <span class=o>+</span> <span class=bp>self</span><span class=o>.</span><span class=n>snelheid_horizontaal</span>
@@ -665,7 +712,7 @@ leuk zijn!</p><div class=highlight><div class=chroma><table class=lntable><tr><t
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>clear</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>setposition</span><span class=p>(</span><span class=bp>self</span><span class=o>.</span><span class=n>plaats_horizontaal</span><span class=p>,</span> <span class=bp>self</span><span class=o>.</span><span class=n>plaats_verticaal</span><span class=p>)</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>dot</span><span class=p>(</span><span class=mi>5</span><span class=p>)</span>
-</span></span><span class=line><span class=cl>    
+</span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl><span class=k>def</span> <span class=nf>zomaar_een_kleur</span><span class=p>():</span>
 </span></span><span class=line><span class=cl>    <span class=k>return</span> <span class=n>randint</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>255</span><span class=p>),</span> <span class=n>randint</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>255</span><span class=p>),</span> <span class=n>randint</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>255</span><span class=p>)</span>
 </span></span><span class=line><span class=cl>
@@ -678,8 +725,11 @@ leuk zijn!</p><div class=highlight><div class=chroma><table class=lntable><tr><t
 </span></span><span class=line><span class=cl>        <span class=n>vuurpijl</span><span class=o>.</span><span class=n>beweeg</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>venster</span><span class=o>.</span><span class=n>update</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>sleep</span><span class=p>(</span><span class=mf>0.02</span><span class=p>)</span>
+</span></span><span class=line><span class=cl><span class=n>venster</span><span class=o>.</span><span class=n>mainloop</span><span class=p>()</span>
 </span></span></code></pre></td></tr></table></div></div><div class=verdieping><p><strong>R G B</strong></p><p>Beeldschermen kunnen eigenlijk maar drie kleuren maken: rood, groen en blauw. Door die kleuren te mengen kun je alle andere kleuren maken.</p><p>In deze tabel zie je links de hoeveelheden van iedere kleur en rechts welke kleur het mengsel oplevert. Voor
-iedere kleur kun je een waarde van 0 tot en met 255 gebruiken:</p><style>td{border:1px solid grey}</style><table style=width:100%;text-align:center;border-collapse:collapse><thead><tr><th style=background-color:red>R</th><th style=background-color:#0f0>G</th><th style=background-color:#00f;color:#fff>B</th><th>de mengkleur</th></tr></thead><body><tr><td>0</td><td>0</td><td>0</td><td style=background-color:#000></td></tr><tr><td>255</td><td>0</td><td>0</td><td style=background-color:red></td></tr><tr><td>255</td><td>255</td><td>0</td><td style=background-color:#ff0></td></tr><tr><td>0</td><td>255</td><td>0</td><td style=background-color:#0f0></td></tr><tr><td>0</td><td>255</td><td>255</td><td style=background-color:#0ff></td></tr><tr><td>0</td><td>0</td><td>255</td><td style=background-color:#00f></td></tr><tr><td>255</td><td>0</td><td>255</td><td style=background-color:#f0f></td></tr><tr><td>255</td><td>128</td><td>255</td><td style=background-color:#ff7fff></td></tr><tr><td>128</td><td>128</td><td>128</td><td style=background-color:#7f7f7f></td></tr><tr><td>255</td><td>255</td><td>255</td><td style=background-color:#fff></td></tr></body></table><p>Als je geen van de kleuren gebruikt, krijg je zwart!<br>Gebruik je ze allemaal maximaal, dan krijg je wit!<br><strong>Samen kun je daarmee ruim 16 miljoen verschillende kleuren maken!</strong></p></div><p>Wat is er veranderd in de code?</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+iedere kleur kun je een waarde van 0 tot en met 255 gebruiken:</p><style>td{border:1px solid grey}</style><table style=width:100%;text-align:center;border-collapse:collapse><thead><tr><th style=background-color:red>R</th><th style=background-color:#0f0>G</th><th style=background-color:#00f;color:#fff>B</th><th>de mengkleur</th></tr></thead><body><tr><td>0</td><td>0</td><td>0</td><td style=background-color:#000></td></tr><tr><td>255</td><td>0</td><td>0</td><td style=background-color:red></td></tr><tr><td>255</td><td>255</td><td>0</td><td style=background-color:#ff0></td></tr><tr><td>0</td><td>255</td><td>0</td><td style=background-color:#0f0></td></tr><tr><td>0</td><td>255</td><td>255</td><td style=background-color:#0ff></td></tr><tr><td>0</td><td>0</td><td>255</td><td style=background-color:#00f></td></tr><tr><td>255</td><td>0</td><td>255</td><td style=background-color:#f0f></td></tr><tr><td>255</td><td>128</td><td>255</td><td style=background-color:#ff7fff></td></tr><tr><td>128</td><td>128</td><td>128</td><td style=background-color:#7f7f7f></td></tr><tr><td>255</td><td>255</td><td>255</td><td style=background-color:#fff></td></tr></body></table><p>Als je geen van de kleuren gebruikt, krijg je zwart!
+Gebruik je ze allemaal maximaal, dan krijg je wit!
+<strong>Samen kun je daarmee ruim 16 miljoen verschillende kleuren maken!</strong></p></div><p>Wat is er veranderd in de code?</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
 </span><span class=lnt> 2
 </span><span class=lnt> 3
 </span><span class=lnt> 4
@@ -693,15 +743,15 @@ iedere kleur kun je een waarde van 0 tot en met 255 gebruiken:</p><style>td{bord
 </span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=fm>__init__</span><span class=p>(</span><span class=bp>self</span><span class=p>,</span> <span class=n>kleur</span><span class=p>,</span> <span class=n>snelheid_horizontaal</span><span class=p>,</span> <span class=n>snelheid_verticaal</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>        <span class=bp>self</span><span class=o>.</span><span class=n>turtle</span><span class=o>.</span><span class=n>color</span><span class=p>(</span><span class=o>*</span><span class=n>kleur</span><span class=p>)</span>
 </span></span><span class=line><span class=cl>
-</span></span><span class=line><span class=cl>    
+</span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl><span class=k>def</span> <span class=nf>zomaar_een_kleur</span><span class=p>():</span>
 </span></span><span class=line><span class=cl>    <span class=k>return</span> <span class=n>randint</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>255</span><span class=p>),</span> <span class=n>randint</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>255</span><span class=p>),</span> <span class=n>randint</span><span class=p>(</span><span class=mi>0</span><span class=p>,</span> <span class=mi>255</span><span class=p>)</span>
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl><span class=k>for</span> <span class=n>_</span> <span class=ow>in</span> <span class=nb>range</span><span class=p>(</span><span class=mi>10</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>    <span class=n>vuurpijlen</span><span class=o>.</span><span class=n>append</span><span class=p>(</span><span class=n>Vuurpijl</span><span class=p>(</span><span class=n>zomaar_een_kleur</span><span class=p>(),</span> <span class=n>randint</span><span class=p>(</span><span class=o>-</span><span class=mi>15</span><span class=p>,</span> <span class=mi>15</span><span class=p>)</span><span class=o>/</span><span class=mi>10</span><span class=p>,</span> <span class=mi>6</span> <span class=o>+</span> <span class=n>randint</span><span class=p>(</span><span class=mi>20</span><span class=p>,</span> <span class=mi>30</span><span class=p>)</span><span class=o>/</span><span class=mi>10</span><span class=p>))</span>
 </span></span></code></pre></td></tr></table></div></div><ul><li>Met parameter <code>kleur</code> in <code>def __init__(self, kleur, snelheid_horizontaal, snelheid_verticaal):</code> geven we een kleur aan de vuurpijl.</li><li>We willen voor iedere vuurpijl een andere kleur, dus maakt <code>def zomaar_een_kleur():</code> iedere keer als
-je het aanroept een andere mengkleur. Zoals eerder gezegd, maakt <code>randint(0, 255)</code> zomaar een getal en in dit geval tussen 0 en 255.</li><li>Als we tenslotte de pijl maken met <code>vuurpijlen.append(Vuurpijl(zomaar_een_kleur(), randint(-15, 15)/10, 6 + randint(20, 30)/10))</code>
-gebruiken we het resultaat van <code>zomaar_een_kleur()</code>. Daardoor heeft iedere vuurpijl een andere kleur.</li></ul><h4 id=opdracht>Opdracht</h4><p>Voer het programma meerdere keren uit. Klopt het dat de kleuren iedere keer anders zijn?</p><h3 id=14-deze-pijlen-ploffen-niet-uit-elkaar->14. Deze pijlen ploffen niet uit elkaar&mldr; ☹️</h3><p>Of toch wel, maar dan moet je nog wel heel wat aan de code veranderen&mldr;</p><p>Kopiëer en plak deze code maar in Thonny en je zult het zien!</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+je het aanroept een willekeurige mengkleur. <code>randint(0, 255)</code> kiest voor elke kleurcomponent een geheel getal tussen 0 en 255.</li><li>Als we tenslotte de pijl maken met <code>vuurpijlen.append(Vuurpijl(zomaar_een_kleur(), randint(-15, 15)/10, 6 + randint(20, 30)/10))</code>
+gebruiken we het resultaat van <code>zomaar_een_kleur()</code>. Daardoor kunnen de kleuren per vuurpijl verschillen.</li></ul><p><strong>Probeer het</strong></p><p>Voer het programma meerdere keren uit en vergelijk de kleuren.</p><div class=guided-question data-question-type=single><p>Waarom kunnen de kleuren bij elke uitvoering verschillen?</p><ul><li><input data-correct=true disabled type=checkbox> <code>randint(0, 255)</code> kiest willekeurige hoeveelheden rood, groen en blauw.</li><li><input disabled type=checkbox> <code>venster.colormode(255)</code> verandert de kleuren steeds in dezelfde volgorde.</li><li><input disabled type=checkbox> De verticale snelheid bepaalt hoeveel rood, groen en blauw een pijl krijgt.</li></ul></div><h3 id=maak-de-vuurwerkshow-af>Maak de vuurwerkshow af</h3><h4 id=laat-de-vuurpijlen-uiteenspatten>Laat de vuurpijlen uiteenspatten</h4><p>Vervang je code door dit voorbeeld. Let op wat er gebeurt zodra een vuurpijl bovenaan komt.</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
 </span><span class=lnt> 2
 </span><span class=lnt> 3
 </span><span class=lnt> 4
@@ -833,7 +883,7 @@ gebruiken we het resultaat van <code>zomaar_een_kleur()</code>. Daardoor heeft i
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>is_vanaf_de_grond</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>        <span class=k>return</span> <span class=bp>self</span><span class=o>.</span><span class=n>vanaf_de_grond</span>
-</span></span><span class=line><span class=cl>    
+</span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>kleur</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>        <span class=k>return</span> <span class=bp>self</span><span class=o>.</span><span class=n>color</span>
 </span></span><span class=line><span class=cl>
@@ -873,7 +923,7 @@ gebruiken we het resultaat van <code>zomaar_een_kleur()</code>. Daardoor heeft i
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl><span class=k>if</span> <span class=vm>__name__</span> <span class=o>==</span> <span class=s2>&#34;__main__&#34;</span><span class=p>:</span>
 </span></span><span class=line><span class=cl>    <span class=n>main</span><span class=p>()</span>
-</span></span></code></pre></td></tr></table></div></div><p>Iets te veel wijzigingen om uit te leggen, maar&mldr;</p><h3 id=15-waar-blijft-de-nieuwjaarswens>15. Waar blijft de nieuwjaarswens?</h3><p>Gaan we meteen aan werken:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span></span></code></pre></td></tr></table></div></div><p>Voer de code uit. Zie je hoe een vuurpijl vlak voor het vallen in vonken uiteenvalt? De methode <code>is_boven()</code> kijkt of de verticale snelheid negatief is. Op dat moment krijgt elke vonk een eigen richting.</p><div class=guided-question data-question-type=text data-answer=stukken><p>Welke variabele bepaalt hoeveel vonken er uit één vuurpijl komen? Typ alleen de naam.</p></div><h4 id=schrijf-je-nieuwjaarswens>Schrijf je nieuwjaarswens</h4><p>Voeg een nieuwjaarswens toe met een aparte Turtle. Voer het voorbeeld uit. Zie je <strong>Gelukkig 2027!</strong> terwijl de pijlen blijven uiteenspatten?</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
 </span><span class=lnt> 2
 </span><span class=lnt> 3
 </span><span class=lnt> 4
@@ -1013,7 +1063,7 @@ gebruiken we het resultaat van <code>zomaar_een_kleur()</code>. Daardoor heeft i
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>is_vanaf_de_grond</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>        <span class=k>return</span> <span class=bp>self</span><span class=o>.</span><span class=n>vanaf_de_grond</span>
-</span></span><span class=line><span class=cl>    
+</span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>    <span class=k>def</span> <span class=nf>kleur</span><span class=p>(</span><span class=bp>self</span><span class=p>):</span>
 </span></span><span class=line><span class=cl>        <span class=k>return</span> <span class=bp>self</span><span class=o>.</span><span class=n>color</span>
 </span></span><span class=line><span class=cl>
@@ -1040,7 +1090,7 @@ gebruiken we het resultaat van <code>zomaar_een_kleur()</code>. Daardoor heeft i
 </span></span><span class=line><span class=cl>    <span class=n>text</span><span class=o>.</span><span class=n>penup</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>text</span><span class=o>.</span><span class=n>setposition</span><span class=p>((</span><span class=mi>0</span><span class=p>,</span> <span class=o>-</span><span class=mi>200</span><span class=p>))</span>
 </span></span><span class=line><span class=cl>    <span class=n>text</span><span class=o>.</span><span class=n>pendown</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>    <span class=n>text</span><span class=o>.</span><span class=n>write</span><span class=p>(</span><span class=s2>&#34;Gelukkig 2025!&#34;</span><span class=p>,</span> <span class=n>font</span><span class=o>=</span><span class=p>(</span><span class=s2>&#34;serif&#34;</span><span class=p>,</span> <span class=mi>70</span><span class=p>,</span> <span class=s2>&#34;normal&#34;</span><span class=p>),</span> <span class=n>align</span><span class=o>=</span><span class=s2>&#34;center&#34;</span><span class=p>)</span>
+</span></span><span class=line><span class=cl>    <span class=n>text</span><span class=o>.</span><span class=n>write</span><span class=p>(</span><span class=s2>&#34;Gelukkig 2027!&#34;</span><span class=p>,</span> <span class=n>font</span><span class=o>=</span><span class=p>(</span><span class=s2>&#34;serif&#34;</span><span class=p>,</span> <span class=mi>70</span><span class=p>,</span> <span class=s2>&#34;normal&#34;</span><span class=p>),</span> <span class=n>align</span><span class=o>=</span><span class=s2>&#34;center&#34;</span><span class=p>)</span>
 </span></span><span class=line><span class=cl>
 </span></span><span class=line><span class=cl>    <span class=n>vuurpijlen</span> <span class=o>=</span> <span class=p>[]</span>
 </span></span><span class=line><span class=cl>    <span class=k>while</span> <span class=kc>True</span><span class=p>:</span>
@@ -1074,10 +1124,8 @@ gebruiken we het resultaat van <code>zomaar_een_kleur()</code>. Daardoor heeft i
 </span></span><span class=line><span class=cl>    <span class=n>text</span><span class=o>.</span><span class=n>penup</span><span class=p>()</span>
 </span></span><span class=line><span class=cl>    <span class=n>text</span><span class=o>.</span><span class=n>setposition</span><span class=p>((</span><span class=mi>0</span><span class=p>,</span> <span class=o>-</span><span class=mi>200</span><span class=p>))</span>
 </span></span><span class=line><span class=cl>    <span class=n>text</span><span class=o>.</span><span class=n>pendown</span><span class=p>()</span>
-</span></span><span class=line><span class=cl>    <span class=n>text</span><span class=o>.</span><span class=n>write</span><span class=p>(</span><span class=s2>&#34;Gelukkig 2025!&#34;</span><span class=p>,</span> <span class=n>font</span><span class=o>=</span><span class=p>(</span><span class=s2>&#34;serif&#34;</span><span class=p>,</span> <span class=mi>70</span><span class=p>,</span> <span class=s2>&#34;bold&#34;</span><span class=p>),</span> <span class=n>align</span><span class=o>=</span><span class=s2>&#34;center&#34;</span><span class=p>)</span>
-</span></span></code></pre></td></tr></table></div></div><h4 id=opdrachten-10>Opdrachten</h4><p>Met alles wat je in de voorgaande stappen hebt geleerd, kun je het volgende proberen.</p><ol><li>Verander de kleur van de tekst in rood of een andere kleur.</li><li>Kun je de tekst boven in het venster plaatsen?</li><li>Verander de tekst naar je eigen nieuwjaarswens. Als de tekst te groot wordt, kun je de letters kleiner maken door getal 70 op regel 7 te verlagen.</li></ol><h3 id=het-eindresultaat>Het eindresultaat</h3><p>We hebben vandaag veel gedaan en hopelijk heb je veel geleerd!</p><p>CoderDojo wenst je een&mldr;
-<img src=plaatjes/gelukkig-2025.gif alt="Gelukkig 2025!"></p><div class=section id=licentie><h1>Licentie</h1><p>Deze instructies worden, net als alle andere instructies van CoderDojo Nijmegen,
-aangeboden onder een <a class="reference external" href=http://creativecommons.org/licenses/by-nc-sa/4.0/>Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licentie</a>.</p><a rel=license href=http://creativecommons.org/licenses/by-nc-sa/4.0/><img alt="Creative Commons License" style=border-width:0 src=/imgs/CreativeCommons.png></a></div></div></article></main><footer><div id=colofon><div><p>Stichting CoderDojo Nijmegen</p>Nijhoffstraat 5<br>6524 AT Nijmegen<br><br><a href=/privacy>privacybeleid</a></div><div><img src=/imgs/coderdojo-nijmegen-anbi.png alt="ANBI logo"></div><div><p>hosting door:</p><a href=https://github.com/coderdojonijmegen/ target=_blank rel="noopener noreferrer"><img src=/imgs/GitHub_Logo_White.png alt="Hosting door GitHub Pages"></a></div><div><p>gesteund door:</p><a href=http://www.stitpro.nl/ target=_blank rel="noopener noreferrer"><img src=/imgs/stitpro-bw.png alt="Stitpro logo"></a></div></div><div class=copyright>CoderDojo Nijmegen &copy; 2026</div><div class=social><a href=https://www.facebook.com/pages/CoderDojo-Nijmegen/400380873445793 target=_blank rel="noopener noreferrer"><img src=/imgs/facebook.png alt=Facebook></a>
+</span></span><span class=line><span class=cl>    <span class=n>text</span><span class=o>.</span><span class=n>write</span><span class=p>(</span><span class=s2>&#34;Gelukkig 2027!&#34;</span><span class=p>,</span> <span class=n>font</span><span class=o>=</span><span class=p>(</span><span class=s2>&#34;serif&#34;</span><span class=p>,</span> <span class=mi>70</span><span class=p>,</span> <span class=s2>&#34;normal&#34;</span><span class=p>),</span> <span class=n>align</span><span class=o>=</span><span class=s2>&#34;center&#34;</span><span class=p>)</span>
+</span></span></code></pre></td></tr></table></div></div><p><strong>Probeer het</strong></p><p>Geef de tekst een eigen kleur, zet hem hoger en schrijf je eigen nieuwjaarswens. Maak de letters kleiner als je wens te breed is.</p><div class=guided-question data-question-type=multiple><p>Met welke aanpassingen lukt dat? Kies alle juiste antwoorden.</p><ul><li><input data-correct=true disabled type=checkbox> Verander <code>"gold"</code> in <code>text.color()</code> om de tekstkleur te wijzigen.</li><li><input data-correct=true disabled type=checkbox> Verander -200 in <code>text.setposition((0, -200))</code> naar 150 om de tekst hoger te zetten.</li><li><input data-correct=true disabled type=checkbox> Vervang <code>"Gelukkig 2027!"</code> in <code>text.write()</code> door je eigen wens.</li><li><input disabled type=checkbox> Verhoog het getal 70 in <code>text.write()</code> om de letters kleiner te maken.</li></ul></div><h2 id=uitdagingen>Uitdagingen</h2><ul><li>Verander <code>stukken</code> om elke vuurpijl in meer of minder vonken te laten uiteenspatten.</li><li>Pas <code>aantal_vuurpijlen</code> aan en kijk wat er met de show gebeurt.</li></ul><h2 id=licentie>Licentie</h2><p>Deze instructies worden, net als alle andere instructies van CoderDojo Nijmegen, aangeboden onder een <a href=http://creativecommons.org/licenses/by-nc-sa/4.0/>Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licentie</a>.</p></div></article><script defer src=/js/guided-instruction.js></script></main><footer><div id=colofon><div><p>Stichting CoderDojo Nijmegen</p>Nijhoffstraat 5<br>6524 AT Nijmegen<br><br><a href=/privacy>privacybeleid</a></div><div><img src=/imgs/coderdojo-nijmegen-anbi.png alt="ANBI logo"></div><div><p>hosting door:</p><a href=https://github.com/coderdojonijmegen/ target=_blank rel="noopener noreferrer"><img src=/imgs/GitHub_Logo_White.png alt="Hosting door GitHub Pages"></a></div><div><p>gesteund door:</p><a href=http://www.stitpro.nl/ target=_blank rel="noopener noreferrer"><img src=/imgs/stitpro-bw.png alt="Stitpro logo"></a></div></div><div class=copyright>CoderDojo Nijmegen &copy; 2026</div><div class=social><a href=https://www.facebook.com/pages/CoderDojo-Nijmegen/400380873445793 target=_blank rel="noopener noreferrer"><img src=/imgs/facebook.png alt=Facebook></a>
 <a href=https://twitter.com/CoderDojo024 target=_blank rel="noopener noreferrer"><img src=/imgs/twitter.png alt=Twitter></a>
 <a href=https://www.linkedin.com/company/stichting-coderdojo-nijmegen/ target=_blank rel="noopener noreferrer"><img src=/imgs/linkedin.png alt=LinkedIn></a>
 <a href=https://www.eventbrite.nl/o/stichting-coderdojo-nijmegen-12043791497 target=_blank rel="noopener noreferrer"><img src=/imgs/eventbrite.png alt=Eventbrite></a>
