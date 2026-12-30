@@ -11,12 +11,10 @@
     <link rel="icon" href="{{ "/imgs/icon-512x512.png" | relURL }}" />
     <meta property="og:title" content="CoderDojo Nijmegen - {{ .Title}}" />
     <meta property="og:type" content="website" />
-    {{ if .Params.banner }}
-        <meta property="og:image" content="{{ .Params.banner }}" />
-    {{ else }}
-        <meta property="og:image" content="https://coderdojo-nijmegen.nl/imgs/logo_coderdojo_nijmegen-zwart.png" />
-    {{ end }}
-    <meta property="og:url" content="https://coderdojo-nijmegen.nl{{ .RelPermalink }}" />
+    {{ $pageURL := urls.Parse (printf "https://coderdojo-nijmegen.nl%s" .RelPermalink) }}
+    {{ $banner := .Params.banner | default "/imgs/logo_coderdojo_nijmegen-zwart.png" | urls.Parse }}
+    <meta property="og:image" content="{{ $pageURL.ResolveReference $banner }}" />
+    <meta property="og:url" content="{{ $pageURL }}" />
     <meta property="og:description" content="{{ .Summary }}" />
 
 </head>
